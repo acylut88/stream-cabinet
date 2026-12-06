@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:56:16.289801+00:00",
+  "updated_at": "2026-12-07T15:11:17.347739+00:00",
   "cabinet_url": "https://stream-cabinet.podranok88.workers.dev/",
   "stream": {
     "id": 1,
@@ -15,7 +15,7 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 1395,
+      "balance": 1410,
       "earned_stream": 0,
       "stream_earned": 0,
       "zalp_left": 0,
@@ -32,7 +32,7 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 1350,
+      "balance": 1355,
       "earned_stream": 0,
       "stream_earned": 0,
       "zalp_left": 0,
@@ -94,6 +94,23 @@
     },
     {
       "rank": 6,
+      "nick": "_New_Emperor_",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 2,
+      "balance": 152,
+      "earned_stream": 0,
+      "stream_earned": 0,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 7,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
