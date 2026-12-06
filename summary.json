@@ -1,0 +1,81 @@
+{
+  "updated_at": "2026-12-07T08:05:05.703026+00:00",
+  "cabinet_url": "https://stream-cabinet.podranok88.workers.dev/",
+  "stream": {
+    "id": 999,
+    "global_cap_bonus": 120,
+    "global_cap_max": 450
+  },
+  "players": [
+    {
+      "rank": 1,
+      "nick": "Тест_Командир",
+      "tier": 6,
+      "tier_name": "Генералитет",
+      "level": 12,
+      "balance": 430,
+      "earned_stream": 180,
+      "zalp_left": 4,
+      "zalp_max": 6,
+      "honor_available": false,
+      "valor_points": 27,
+      "valor_title": "Стальной Фронт"
+    },
+    {
+      "rank": 2,
+      "nick": "Тест_Майор",
+      "tier": 4,
+      "tier_name": "Старший офицерский состав",
+      "level": 9,
+      "balance": 310,
+      "earned_stream": 140,
+      "zalp_left": 2,
+      "zalp_max": 4,
+      "honor_available": true,
+      "valor_points": 11,
+      "valor_title": "Железная Стойка"
+    },
+    {
+      "rank": 3,
+      "nick": "Тест_Лейтенант",
+      "tier": 2,
+      "tier_name": "Младший офицерский состав",
+      "level": 5,
+      "balance": 190,
+      "earned_stream": 90,
+      "zalp_left": 1,
+      "zalp_max": 2,
+      "honor_available": false,
+      "valor_points": 4,
+      "valor_title": "Закаленный Новичок"
+    },
+    {
+      "rank": 4,
+      "nick": "Тест_Боец",
+      "tier": 1,
+      "tier_name": "Сержантский состав",
+      "level": 2,
+      "balance": 75,
+      "earned_stream": 40,
+      "zalp_left": 1,
+      "zalp_max": 1,
+      "honor_available": true,
+      "valor_points": 1,
+      "valor_title": ""
+    },
+    {
+      "rank": 5,
+      "nick": "Тест_Рядовой",
+      "tier": 0,
+      "tier_name": "Рядовой",
+      "level": 1,
+      "balance": 20,
+      "earned_stream": 20,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    }
+  ]
+}
