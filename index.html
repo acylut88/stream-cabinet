@@ -354,14 +354,14 @@
       <table>
         <thead>
           <tr>
-            <th>#</th>
-            <th>Боец</th>
-            <th>Звание</th>
-            <th>Уровень</th>
-            <th>Банк АП</th>
-            <th>За стрим</th>
-            <th>«!залп»</th>
-            <th>Доблесть</th>
+            <th data-sort="rank" class="sortable">#</th>
+            <th data-sort="nick" class="sortable">Боец</th>
+            <th data-sort="officer_tier" class="sortable">Звание</th>
+            <th data-sort="level" class="sortable">Уровень</th>
+            <th data-sort="balance" class="sortable">Банк АП</th>
+            <th data-sort="stream_earned" class="sortable active-sort">За стрим ▼</th>
+            <th data-sort="zalp_left" class="sortable">«!залп»</th>
+            <th data-sort="valor_points" class="sortable">Доблесть</th>
           </tr>
         </thead>
         <tbody id="tableBody">
@@ -374,6 +374,53 @@
   <script>
     let allPlayers = [];
     let currentFilter = "all";
+    let sortKey = "stream_earned";
+    let sortDir = "desc";
+
+    function getSortValue(p, key) {
+      if (key === "nick" || key === "officer_rank") return String(p[key] || "").toLowerCase();
+      return Number(p[key] || 0);
+    }
+
+    function sortPlayers(list) {
+      const arr = list.slice();
+      arr.sort((a,b) => {
+        const av = getSortValue(a, sortKey);
+        const bv = getSortValue(b, sortKey);
+        let cmp = 0;
+        if (typeof av === "string" || typeof bv === "string") cmp = String(av).localeCompare(String(bv), "ru");
+        else cmp = av - bv;
+        if (cmp === 0) cmp = Number(b.balance || 0) - Number(a.balance || 0);
+        return sortDir === "asc" ? cmp : -cmp;
+      });
+      return arr;
+    }
+
+    function updateSortHeaders() {
+      document.querySelectorAll("th.sortable").forEach(th => {
+        const key = th.dataset.sort;
+        const base = th.textContent.replace(/ [▲▼]$/, "");
+        if (key === sortKey) {
+          th.classList.add("active-sort");
+          th.textContent = base + (sortDir === "asc" ? " ▲" : " ▼");
+        } else {
+          th.classList.remove("active-sort");
+          th.textContent = base;
+        }
+      });
+    }
+
+    function bindSortHeaders() {
+      document.querySelectorAll("th.sortable").forEach(th => {
+        th.addEventListener("click", () => {
+          const key = th.dataset.sort;
+          if (sortKey === key) sortDir = sortDir === "asc" ? "desc" : "asc";
+          else { sortKey = key; sortDir = (key === "nick" || key === "rank") ? "asc" : "desc"; }
+          updateSortHeaders();
+          renderTable();
+        });
+      });
+    }
 
     function escapeHtml(str) {
       return String(str)
@@ -434,12 +481,12 @@
       const q = document.getElementById("searchInput").value.trim().toLowerCase();
       updateProfileCard(q);
 
-      const filtered = allPlayers.filter(p => {
+      const filtered = sortPlayers(allPlayers.filter(p => {
         if (currentFilter === "officers" && p.officer_tier <= 0) return false;
         if (currentFilter === "valor" && p.valor_points <= 0) return false;
         if (q && !p.nick.toLowerCase().includes(q)) return false;
         return true;
-      });
+      }));
 
       if (!filtered.length) {
         tbody.innerHTML = '<tr><td colspan="8" class="empty-state">По выбранному фильтру бойцов не найдено.</td></tr>';
