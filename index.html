@@ -358,8 +358,8 @@
             <th data-sort="nick" class="sortable">Боец</th>
             <th data-sort="officer_tier" class="sortable">Звание</th>
             <th data-sort="level" class="sortable">Уровень</th>
-            <th data-sort="balance" class="sortable">Банк АП</th>
-            <th data-sort="stream_earned" class="sortable active-sort">За стрим ▼</th>
+            <th data-sort="balance" class="sortable active-sort">Банк АП ▼</th>
+            <th data-sort="stream_earned" class="sortable">За стрим</th>
             <th data-sort="zalp_left" class="sortable">«!залп»</th>
             <th data-sort="valor_points" class="sortable">Доблесть</th>
           </tr>
@@ -374,7 +374,7 @@
   <script>
     let allPlayers = [];
     let currentFilter = "all";
-    let sortKey = "stream_earned";
+    let sortKey = "balance";
     let sortDir = "desc";
 
     function getSortValue(p, key) {
