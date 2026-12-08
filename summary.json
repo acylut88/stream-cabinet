@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:56:34.873848+00:00",
+  "updated_at": "2026-12-08T18:25:14.413396+00:00",
   "cabinet_url": "https://stream-cabinet.podranok88.workers.dev/",
   "stream": {
     "id": 1,
@@ -9,15 +9,15 @@
   "players": [
     {
       "rank": 1,
-      "nick": "_New_Emperor_",
+      "nick": "ATOMiC__51",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 0,
-      "earned_stream": 0,
-      "stream_earned": 0,
+      "level": 2,
+      "balance": 252,
+      "earned_stream": 252,
+      "stream_earned": 252,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -26,6 +26,23 @@
     },
     {
       "rank": 2,
+      "nick": "_New_Emperor_",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 2,
+      "balance": 112,
+      "earned_stream": 112,
+      "stream_earned": 112,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 3,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -42,7 +59,7 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 4,
       "nick": "MEDVED73_12",
       "tier": 0,
       "officer_tier": 0,
@@ -59,7 +76,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
