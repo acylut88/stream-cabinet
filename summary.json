@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:08:26.150920+00:00",
+  "updated_at": "2026-12-11T13:08:57.151179+00:00",
   "cabinet_url": "https://stream-cabinet.podranok88.workers.dev/",
   "stream": {
     "id": 3,
@@ -694,10 +694,10 @@
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
-      "level": 1,
-      "balance": 201,
-      "earned_stream": 201,
-      "stream_earned": 201,
+      "level": 2,
+      "balance": 353,
+      "earned_stream": 353,
+      "stream_earned": 353,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
