@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:20:18.859260+00:00",
+  "updated_at": "2026-12-11T13:20:40.422498+00:00",
   "cabinet_url": "https://stream-cabinet.podranok88.workers.dev/",
   "stream": {
     "id": 6,
@@ -9,6 +9,40 @@
   "players": [
     {
       "rank": 1,
+      "nick": "TestUser2",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 9,
+      "balance": 1435,
+      "earned_stream": 209,
+      "stream_earned": 209,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
+      "nick": "TestUser1",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 9,
+      "balance": 1287,
+      "earned_stream": 59,
+      "stream_earned": 59,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 3,
       "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
@@ -25,7 +59,7 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
+      "rank": 4,
       "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
@@ -42,7 +76,7 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 5,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -59,7 +93,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 6,
       "nick": "ATOMiC__51",
       "tier": 0,
       "officer_tier": 0,
@@ -67,40 +101,6 @@
       "officer_rank": "Рядовой",
       "level": 10,
       "balance": 1238,
-      "earned_stream": 0,
-      "stream_earned": 0,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 5,
-      "nick": "TestUser1",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 8,
-      "balance": 1228,
-      "earned_stream": 0,
-      "stream_earned": 0,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 6,
-      "nick": "TestUser2",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 8,
-      "balance": 1226,
       "earned_stream": 0,
       "stream_earned": 0,
       "zalp_left": 0,
