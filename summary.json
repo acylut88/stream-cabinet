@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:18:09.515687+00:00",
+  "updated_at": "2026-12-11T13:18:30.551000+00:00",
   "cabinet_url": "https://stream-cabinet.podranok88.workers.dev/",
   "stream": {
     "id": 5,
@@ -14,10 +14,10 @@
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
-      "level": 2,
-      "balance": 353,
-      "earned_stream": 353,
-      "stream_earned": 353,
+      "level": 3,
+      "balance": 603,
+      "earned_stream": 603,
+      "stream_earned": 603,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -31,10 +31,10 @@
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
-      "level": 2,
-      "balance": 303,
-      "earned_stream": 303,
-      "stream_earned": 303,
+      "level": 3,
+      "balance": 506,
+      "earned_stream": 506,
+      "stream_earned": 506,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -43,7 +43,75 @@
     },
     {
       "rank": 3,
+      "nick": "TestUser3",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 2,
+      "balance": 253,
+      "earned_stream": 253,
+      "stream_earned": 253,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "TestUser4",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 2,
+      "balance": 253,
+      "earned_stream": 253,
+      "stream_earned": 253,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 5,
+      "nick": "TestUser5",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 1,
+      "balance": 250,
+      "earned_stream": 250,
+      "stream_earned": 250,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 6,
+      "nick": "TestUser7",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 1,
+      "balance": 250,
+      "earned_stream": 250,
+      "stream_earned": 250,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 7,
+      "nick": "TestUser6",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -59,24 +127,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
-      "nick": "TestUser3",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 1,
-      "balance": 51,
-      "earned_stream": 51,
-      "stream_earned": 51,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 5,
+      "rank": 8,
       "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
@@ -93,7 +144,7 @@
       "valor_title": ""
     },
     {
-      "rank": 6,
+      "rank": 9,
       "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
@@ -110,7 +161,7 @@
       "valor_title": ""
     },
     {
-      "rank": 7,
+      "rank": 10,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -127,7 +178,7 @@
       "valor_title": ""
     },
     {
-      "rank": 8,
+      "rank": 11,
       "nick": "ATOMiC__51",
       "tier": 0,
       "officer_tier": 0,
@@ -144,7 +195,7 @@
       "valor_title": ""
     },
     {
-      "rank": 9,
+      "rank": 12,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -161,7 +212,7 @@
       "valor_title": ""
     },
     {
-      "rank": 10,
+      "rank": 13,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -178,7 +229,7 @@
       "valor_title": ""
     },
     {
-      "rank": 11,
+      "rank": 14,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -195,7 +246,7 @@
       "valor_title": ""
     },
     {
-      "rank": 12,
+      "rank": 15,
       "nick": "MEDVED73_12",
       "tier": 0,
       "officer_tier": 0,
