@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:16:35.981442+00:00",
+  "updated_at": "2026-12-11T13:16:48.092231+00:00",
   "cabinet_url": "https://stream-cabinet.podranok88.workers.dev/",
   "stream": {
     "id": 4,
@@ -9,6 +9,23 @@
   "players": [
     {
       "rank": 1,
+      "nick": "TestUser1",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 1,
+      "balance": 101,
+      "earned_stream": 101,
+      "stream_earned": 101,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
@@ -25,7 +42,7 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
+      "rank": 3,
       "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
@@ -42,7 +59,7 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 4,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -59,7 +76,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "ATOMiC__51",
       "tier": 0,
       "officer_tier": 0,
@@ -76,7 +93,7 @@
       "valor_title": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -93,7 +110,7 @@
       "valor_title": ""
     },
     {
-      "rank": 6,
+      "rank": 7,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -110,7 +127,7 @@
       "valor_title": ""
     },
     {
-      "rank": 7,
+      "rank": 8,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -127,7 +144,7 @@
       "valor_title": ""
     },
     {
-      "rank": 8,
+      "rank": 9,
       "nick": "MEDVED73_12",
       "tier": 0,
       "officer_tier": 0,
