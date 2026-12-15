@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:20:37.585002+00:00",
+  "updated_at": "2026-12-15T09:11:30.950780+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 3,
@@ -689,6 +689,23 @@
     },
     {
       "rank": 41,
+      "nick": "Indigo_",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 22,
+      "balance": 1550,
+      "earned_stream": 197,
+      "stream_earned": 197,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 42,
       "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
@@ -705,7 +722,7 @@
       "valor_title": ""
     },
     {
-      "rank": 42,
+      "rank": 43,
       "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
@@ -713,23 +730,6 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 1390,
-      "earned_stream": 0,
-      "stream_earned": 0,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 43,
-      "nick": "Indigo_",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 22,
-      "balance": 1353,
       "earned_stream": 0,
       "stream_earned": 0,
       "zalp_left": 0,
