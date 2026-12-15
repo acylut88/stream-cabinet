@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T10:42:24.531928+00:00",
+  "updated_at": "2026-12-15T10:42:26.801712+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
-    "id": 4,
+    "id": 5,
     "global_cap_bonus": 0,
     "global_cap_max": 450
   },
@@ -16,8 +16,8 @@
       "officer_rank": "Рядовой",
       "level": 22,
       "balance": 1762,
-      "earned_stream": 212,
-      "stream_earned": 212,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
