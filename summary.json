@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:30:19.925226+00:00",
+  "updated_at": "2026-12-16T13:31:23.687419+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 8739,
+    "boss_hp": 8467,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 11458,
+    "total_damage": 11730,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -62,17 +62,17 @@
       },
       {
         "rank": 7,
+        "nick": "Jacky Raiden69",
+        "damage": 1245,
+        "shots": 5,
+        "ap": 1245
+      },
+      {
+        "rank": 8,
         "nick": "L.a_Connection",
         "damage": 974,
         "shots": 4,
         "ap": 974
-      },
-      {
-        "rank": 8,
-        "nick": "Jacky Raiden69",
-        "damage": 973,
-        "shots": 4,
-        "ap": 973
       },
       {
         "rank": 9,
@@ -188,6 +188,23 @@
     },
     {
       "rank": 7,
+      "nick": "Jacky Raiden69",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2685,
+      "earned_stream": 1245,
+      "stream_earned": 1245,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 8,
       "nick": "L.a_Connection",
       "tier": 0,
       "officer_tier": 0,
@@ -197,23 +214,6 @@
       "balance": 2403,
       "earned_stream": 974,
       "stream_earned": 974,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 8,
-      "nick": "Jacky Raiden69",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2413,
-      "earned_stream": 973,
-      "stream_earned": 973,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
