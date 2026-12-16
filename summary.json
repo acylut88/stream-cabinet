@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:33:31.792360+00:00",
+  "updated_at": "2026-12-16T13:34:35.879020+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 8245,
+    "boss_hp": 7979,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 11952,
+    "total_damage": 12218,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -69,17 +69,17 @@
       },
       {
         "rank": 8,
+        "nick": "MeTaJIJIypG_ot_gida",
+        "damage": 1211,
+        "shots": 5,
+        "ap": 1211
+      },
+      {
+        "rank": 9,
         "nick": "L.a_Connection",
         "damage": 974,
         "shots": 4,
         "ap": 974
-      },
-      {
-        "rank": 9,
-        "nick": "MeTaJIJIypG_ot_gida",
-        "damage": 945,
-        "shots": 4,
-        "ap": 945
       }
     ]
   },
@@ -205,6 +205,23 @@
     },
     {
       "rank": 8,
+      "nick": "MeTaJIJIypG_ot_gida",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2626,
+      "earned_stream": 1211,
+      "stream_earned": 1211,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 9,
       "nick": "L.a_Connection",
       "tier": 0,
       "officer_tier": 0,
@@ -214,23 +231,6 @@
       "balance": 2403,
       "earned_stream": 974,
       "stream_earned": 974,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 9,
-      "nick": "MeTaJIJIypG_ot_gida",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2360,
-      "earned_stream": 945,
-      "stream_earned": 945,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
