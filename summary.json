@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:01:55.051029+00:00",
+  "updated_at": "2026-12-16T15:02:59.132093+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,35 +9,35 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 1175,
+    "boss_hp": 952,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 19022,
+    "total_damage": 19245,
     "participants": 10,
     "kills": 1,
     "leaders": [
       {
         "rank": 1,
+        "nick": "Heytar999",
+        "damage": 2636,
+        "shots": 12,
+        "ap": 2636
+      },
+      {
+        "rank": 2,
         "nick": "Иван Холодов#3423245",
         "damage": 2532,
         "shots": 10,
         "ap": 2532
       },
       {
-        "rank": 2,
+        "rank": 3,
         "nick": "Яна_Сововна",
         "damage": 2435,
         "shots": 10,
         "ap": 2435
-      },
-      {
-        "rank": 3,
-        "nick": "Heytar999",
-        "damage": 2413,
-        "shots": 11,
-        "ap": 2413
       },
       {
         "rank": 4,
@@ -93,6 +93,23 @@
   "players": [
     {
       "rank": 1,
+      "nick": "Heytar999",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 4089,
+      "earned_stream": 2636,
+      "stream_earned": 2636,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -109,7 +126,7 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
+      "rank": 3,
       "nick": "Яна_Сововна",
       "tier": 0,
       "officer_tier": 0,
@@ -119,23 +136,6 @@
       "balance": 3873,
       "earned_stream": 2435,
       "stream_earned": 2435,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 3,
-      "nick": "Heytar999",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 3866,
-      "earned_stream": 2413,
-      "stream_earned": 2413,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
