@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:42:47.252913+00:00",
+  "updated_at": "2026-12-16T12:43:51.161490+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,56 +9,56 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 4238,
+    "boss_hp": 3987,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 5762,
+    "total_damage": 6013,
     "participants": 9,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
+        "nick": "Heytar999",
+        "damage": 901,
+        "shots": 4,
+        "ap": 901
+      },
+      {
+        "rank": 2,
         "nick": "TestUser40",
         "damage": 794,
         "shots": 3,
         "ap": 794
       },
       {
-        "rank": 2,
+        "rank": 3,
         "nick": "SERAGA_KYBALDA",
         "damage": 768,
         "shots": 3,
         "ap": 768
       },
       {
-        "rank": 3,
+        "rank": 4,
         "nick": "Иван Холодов#3423245",
         "damage": 768,
         "shots": 3,
         "ap": 768
       },
       {
-        "rank": 4,
+        "rank": 5,
         "nick": "zateynik_loks",
         "damage": 696,
         "shots": 3,
         "ap": 696
       },
       {
-        "rank": 5,
+        "rank": 6,
         "nick": "Яна_Сововна",
         "damage": 679,
         "shots": 3,
         "ap": 679
-      },
-      {
-        "rank": 6,
-        "nick": "Heytar999",
-        "damage": 650,
-        "shots": 3,
-        "ap": 650
       },
       {
         "rank": 7,
@@ -86,6 +86,23 @@
   "players": [
     {
       "rank": 1,
+      "nick": "Heytar999",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2354,
+      "earned_stream": 901,
+      "stream_earned": 901,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "TestUser40",
       "tier": 0,
       "officer_tier": 0,
@@ -102,7 +119,7 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
+      "rank": 3,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -119,7 +136,7 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 4,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -136,7 +153,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "zateynik_loks",
       "tier": 0,
       "officer_tier": 0,
@@ -153,7 +170,7 @@
       "valor_title": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "Яна_Сововна",
       "tier": 0,
       "officer_tier": 0,
@@ -163,23 +180,6 @@
       "balance": 2117,
       "earned_stream": 679,
       "stream_earned": 679,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 6,
-      "nick": "Heytar999",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2103,
-      "earned_stream": 650,
-      "stream_earned": 650,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
