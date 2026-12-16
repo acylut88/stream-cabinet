@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:59:13.272725+00:00",
+  "updated_at": "2026-12-16T14:00:17.262717+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 6417,
+    "boss_hp": 6203,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 13780,
+    "total_damage": 13994,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -55,24 +55,24 @@
       },
       {
         "rank": 6,
+        "nick": "Jacky Raiden69",
+        "damage": 1459,
+        "shots": 6,
+        "ap": 1459
+      },
+      {
+        "rank": 7,
         "nick": "SERAGA_KYBALDA",
         "damage": 1416,
         "shots": 6,
         "ap": 1416
       },
       {
-        "rank": 7,
+        "rank": 8,
         "nick": "L.a_Connection",
         "damage": 1410,
         "shots": 6,
         "ap": 1410
-      },
-      {
-        "rank": 8,
-        "nick": "Jacky Raiden69",
-        "damage": 1245,
-        "shots": 5,
-        "ap": 1245
       },
       {
         "rank": 9,
@@ -171,6 +171,23 @@
     },
     {
       "rank": 6,
+      "nick": "Jacky Raiden69",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2899,
+      "earned_stream": 1459,
+      "stream_earned": 1459,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 7,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -187,7 +204,7 @@
       "valor_title": ""
     },
     {
-      "rank": 7,
+      "rank": 8,
       "nick": "L.a_Connection",
       "tier": 0,
       "officer_tier": 0,
@@ -197,23 +214,6 @@
       "balance": 2839,
       "earned_stream": 1410,
       "stream_earned": 1410,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 8,
-      "nick": "Jacky Raiden69",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2685,
-      "earned_stream": 1245,
-      "stream_earned": 1245,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
