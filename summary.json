@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:26:26.295116+00:00",
+  "updated_at": "2026-12-16T21:27:30.159003+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,28 +9,28 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 1663,
+    "boss_hp": 1241,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 8337,
+    "total_damage": 8759,
     "participants": 6,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
         "nick": "ATOMiC__51",
-        "damage": 2398,
-        "shots": 12,
-        "ap": 2398
+        "damage": 2580,
+        "shots": 13,
+        "ap": 2580
       },
       {
         "rank": 2,
         "nick": "NickrooMantCULNK",
-        "damage": 2009,
-        "shots": 10,
-        "ap": 2009
+        "damage": 2249,
+        "shots": 11,
+        "ap": 2249
       },
       {
         "rank": 3,
@@ -71,9 +71,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 2398,
-      "earned_stream": 2398,
-      "stream_earned": 2398,
+      "balance": 2580,
+      "earned_stream": 2580,
+      "stream_earned": 2580,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -88,9 +88,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 2009,
-      "earned_stream": 2009,
-      "stream_earned": 2009,
+      "balance": 2249,
+      "earned_stream": 2249,
+      "stream_earned": 2249,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
