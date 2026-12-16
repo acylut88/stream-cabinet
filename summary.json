@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:11:56.148080+00:00",
+  "updated_at": "2026-12-16T18:13:00.047151+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 9558,
+    "boss_hp": 9398,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 442,
-    "participants": 2,
+    "total_damage": 602,
+    "participants": 3,
     "kills": 0,
     "leaders": [
       {
@@ -31,6 +31,13 @@
         "damage": 209,
         "shots": 1,
         "ap": 209
+      },
+      {
+        "rank": 3,
+        "nick": "abdubas44",
+        "damage": 160,
+        "shots": 1,
+        "ap": 160
       }
     ]
   },
@@ -71,6 +78,23 @@
     },
     {
       "rank": 3,
+      "nick": "abdubas44",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 160,
+      "earned_stream": 160,
+      "stream_earned": 160,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -87,7 +111,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
