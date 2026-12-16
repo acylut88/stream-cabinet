@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:22:52.498198+00:00",
+  "updated_at": "2026-12-16T13:23:56.755473+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,28 +9,28 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 9762,
+    "boss_hp": 9485,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 10435,
+    "total_damage": 10712,
     "participants": 9,
     "kills": 1,
     "leaders": [
       {
         "rank": 1,
+        "nick": "Иван Холодов#3423245",
+        "damage": 1581,
+        "shots": 6,
+        "ap": 1581
+      },
+      {
+        "rank": 2,
         "nick": "Heytar999",
         "damage": 1311,
         "shots": 6,
         "ap": 1311
-      },
-      {
-        "rank": 2,
-        "nick": "Иван Холодов#3423245",
-        "damage": 1304,
-        "shots": 5,
-        "ap": 1304
       },
       {
         "rank": 3,
@@ -86,6 +86,23 @@
   "players": [
     {
       "rank": 1,
+      "nick": "Иван Холодов#3423245",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2980,
+      "earned_stream": 1581,
+      "stream_earned": 1581,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -95,23 +112,6 @@
       "balance": 2764,
       "earned_stream": 1311,
       "stream_earned": 1311,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 2,
-      "nick": "Иван Холодов#3423245",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2703,
-      "earned_stream": 1304,
-      "stream_earned": 1304,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
