@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:11:52.511507+00:00",
+  "updated_at": "2026-12-16T12:12:56.740377+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,42 +9,42 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 7361,
+    "boss_hp": 6886,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 2639,
+    "total_damage": 3114,
     "participants": 9,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
+        "nick": "TestUser40",
+        "damage": 531,
+        "shots": 2,
+        "ap": 531
+      },
+      {
+        "rank": 2,
+        "nick": "SERAGA_KYBALDA",
+        "damage": 482,
+        "shots": 2,
+        "ap": 482
+      },
+      {
+        "rank": 3,
         "nick": "Jacky Raiden69",
         "damage": 472,
         "shots": 2,
         "ap": 472
       },
       {
-        "rank": 2,
+        "rank": 4,
         "nick": "Heytar999",
         "damage": 434,
         "shots": 2,
         "ap": 434
-      },
-      {
-        "rank": 3,
-        "nick": "TestUser40",
-        "damage": 274,
-        "shots": 1,
-        "ap": 274
-      },
-      {
-        "rank": 4,
-        "nick": "SERAGA_KYBALDA",
-        "damage": 264,
-        "shots": 1,
-        "ap": 264
       },
       {
         "rank": 5,
@@ -86,6 +86,40 @@
   "players": [
     {
       "rank": 1,
+      "nick": "TestUser40",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 1897,
+      "earned_stream": 531,
+      "stream_earned": 531,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
+      "nick": "SERAGA_KYBALDA",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 1862,
+      "earned_stream": 482,
+      "stream_earned": 482,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 3,
       "nick": "Jacky Raiden69",
       "tier": 0,
       "officer_tier": 0,
@@ -102,7 +136,7 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
+      "rank": 4,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -112,40 +146,6 @@
       "balance": 1887,
       "earned_stream": 434,
       "stream_earned": 434,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 3,
-      "nick": "TestUser40",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 1640,
-      "earned_stream": 274,
-      "stream_earned": 274,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 4,
-      "nick": "SERAGA_KYBALDA",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 1644,
-      "earned_stream": 264,
-      "stream_earned": 264,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
