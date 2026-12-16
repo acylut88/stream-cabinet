@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:03:24.090077+00:00",
+  "updated_at": "2026-12-16T18:04:28.176478+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": null,
@@ -10,5 +10,23 @@
     "active": false,
     "leaders": []
   },
-  "players": []
+  "players": [
+    {
+      "rank": 1,
+      "nick": "NickrooMantCULNK",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 0,
+      "earned_stream": 0,
+      "stream_earned": 0,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    }
+  ]
 }
