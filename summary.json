@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:03:40.075075+00:00",
+  "updated_at": "2026-12-16T20:04:43.490316+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 4838,
+    "boss_hp": 4432,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 5162,
+    "total_damage": 5568,
     "participants": 6,
     "kills": 0,
     "leaders": [
@@ -35,16 +35,16 @@
       {
         "rank": 3,
         "nick": "NickrooMantCULNK",
-        "damage": 988,
-        "shots": 5,
-        "ap": 988
+        "damage": 1221,
+        "shots": 6,
+        "ap": 1221
       },
       {
         "rank": 4,
         "nick": "SERAGA_KYBALDA",
-        "damage": 804,
-        "shots": 4,
-        "ap": 804
+        "damage": 977,
+        "shots": 5,
+        "ap": 977
       },
       {
         "rank": 5,
@@ -105,9 +105,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 988,
-      "earned_stream": 988,
-      "stream_earned": 988,
+      "balance": 1221,
+      "earned_stream": 1221,
+      "stream_earned": 1221,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -122,9 +122,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 804,
-      "earned_stream": 804,
-      "stream_earned": 804,
+      "balance": 977,
+      "earned_stream": 977,
+      "stream_earned": 977,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
