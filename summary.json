@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:54:24.251042+00:00",
+  "updated_at": "2026-12-16T14:55:29.124498+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 1819,
+    "boss_hp": 1642,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 18378,
-    "participants": 9,
+    "total_damage": 18555,
+    "participants": 10,
     "kills": 1,
     "leaders": [
       {
@@ -80,6 +80,13 @@
         "damage": 1495,
         "shots": 6,
         "ap": 1495
+      },
+      {
+        "rank": 10,
+        "nick": "Acylut Games",
+        "damage": 177,
+        "shots": 1,
+        "ap": 177
       }
     ]
   },
@@ -239,15 +246,15 @@
     },
     {
       "rank": 10,
-      "nick": "Indigo_",
+      "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 665,
-      "earned_stream": 0,
-      "stream_earned": 0,
+      "balance": 753,
+      "earned_stream": 177,
+      "stream_earned": 177,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -256,13 +263,13 @@
     },
     {
       "rank": 11,
-      "nick": "Acylut Games",
+      "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 576,
+      "balance": 665,
       "earned_stream": 0,
       "stream_earned": 0,
       "zalp_left": 0,
