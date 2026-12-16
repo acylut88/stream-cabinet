@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:15:46.516893+00:00",
+  "updated_at": "2026-12-16T10:16:50.861495+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,91 +9,91 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 7360,
+    "boss_hp": 6143,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 2640,
+    "total_damage": 3857,
     "participants": 11,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
         "nick": "Jacky Raiden69",
-        "damage": 403,
-        "shots": 2,
-        "ap": 403
+        "damage": 577,
+        "shots": 3,
+        "ap": 577
       },
       {
         "rank": 2,
+        "nick": "Яна_Сововна",
+        "damage": 454,
+        "shots": 2,
+        "ap": 454
+      },
+      {
+        "rank": 3,
+        "nick": "Heytar999",
+        "damage": 439,
+        "shots": 2,
+        "ap": 439
+      },
+      {
+        "rank": 4,
         "nick": "L.a_Connection",
         "damage": 394,
         "shots": 2,
         "ap": 394
       },
       {
-        "rank": 3,
+        "rank": 5,
+        "nick": "MeTaJIJIypG_ot_gida",
+        "damage": 390,
+        "shots": 2,
+        "ap": 390
+      },
+      {
+        "rank": 6,
+        "nick": "zateynik_loks",
+        "damage": 387,
+        "shots": 2,
+        "ap": 387
+      },
+      {
+        "rank": 7,
+        "nick": "Иван Холодов#3423245",
+        "damage": 383,
+        "shots": 2,
+        "ap": 383
+      },
+      {
+        "rank": 8,
         "nick": "Indigo_",
         "damage": 234,
         "shots": 1,
         "ap": 234
       },
       {
-        "rank": 4,
-        "nick": "zateynik_loks",
-        "damage": 224,
-        "shots": 1,
-        "ap": 224
-      },
-      {
-        "rank": 5,
+        "rank": 9,
         "nick": "SERAGA_KYBALDA",
         "damage": 221,
         "shots": 1,
         "ap": 221
       },
       {
-        "rank": 6,
-        "nick": "Яна_Сововна",
-        "damage": 217,
-        "shots": 1,
-        "ap": 217
-      },
-      {
-        "rank": 7,
-        "nick": "Heytar999",
-        "damage": 210,
-        "shots": 1,
-        "ap": 210
-      },
-      {
-        "rank": 8,
+        "rank": 10,
         "nick": "TestUser40",
         "damage": 205,
         "shots": 1,
         "ap": 205
       },
       {
-        "rank": 9,
-        "nick": "Иван Холодов#3423245",
-        "damage": 196,
-        "shots": 1,
-        "ap": 196
-      },
-      {
-        "rank": 10,
+        "rank": 11,
         "nick": "Acylut Games",
         "damage": 173,
         "shots": 1,
         "ap": 173
-      },
-      {
-        "rank": 11,
-        "nick": "MeTaJIJIypG_ot_gida",
-        "damage": 163,
-        "shots": 1,
-        "ap": 163
       }
     ]
   },
@@ -106,9 +106,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 403,
-      "earned_stream": 403,
-      "stream_earned": 403,
+      "balance": 577,
+      "earned_stream": 577,
+      "stream_earned": 577,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -117,6 +117,40 @@
     },
     {
       "rank": 2,
+      "nick": "Яна_Сововна",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 454,
+      "earned_stream": 454,
+      "stream_earned": 454,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 3,
+      "nick": "Heytar999",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 439,
+      "earned_stream": 439,
+      "stream_earned": 439,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "L.a_Connection",
       "tier": 0,
       "officer_tier": 0,
@@ -133,7 +167,58 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "nick": "MeTaJIJIypG_ot_gida",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 390,
+      "earned_stream": 390,
+      "stream_earned": 390,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 6,
+      "nick": "zateynik_loks",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 387,
+      "earned_stream": 387,
+      "stream_earned": 387,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 7,
+      "nick": "Иван Холодов#3423245",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 383,
+      "earned_stream": 383,
+      "stream_earned": 383,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 8,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -150,24 +235,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
-      "nick": "zateynik_loks",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 224,
-      "earned_stream": 224,
-      "stream_earned": 224,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 5,
+      "rank": 9,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -184,41 +252,7 @@
       "valor_title": ""
     },
     {
-      "rank": 6,
-      "nick": "Яна_Сововна",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 217,
-      "earned_stream": 217,
-      "stream_earned": 217,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 7,
-      "nick": "Heytar999",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 210,
-      "earned_stream": 210,
-      "stream_earned": 210,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "nick": "TestUser40",
       "tier": 0,
       "officer_tier": 0,
@@ -235,24 +269,7 @@
       "valor_title": ""
     },
     {
-      "rank": 9,
-      "nick": "Иван Холодов#3423245",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 196,
-      "earned_stream": 196,
-      "stream_earned": 196,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 10,
+      "rank": 11,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -262,23 +279,6 @@
       "balance": 173,
       "earned_stream": 173,
       "stream_earned": 173,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 11,
-      "nick": "MeTaJIJIypG_ot_gida",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 163,
-      "earned_stream": 163,
-      "stream_earned": 163,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
