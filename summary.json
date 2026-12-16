@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:54:30.805244+00:00",
+  "updated_at": "2026-12-16T18:55:34.294559+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,28 +9,28 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 7851,
+    "boss_hp": 7679,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 2149,
+    "total_damage": 2321,
     "participants": 5,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
+        "nick": "ATOMiC__51",
+        "damage": 690,
+        "shots": 4,
+        "ap": 690
+      },
+      {
+        "rank": 2,
         "nick": "Иван Холодов#3423245",
         "damage": 627,
         "shots": 3,
         "ap": 627
-      },
-      {
-        "rank": 2,
-        "nick": "ATOMiC__51",
-        "damage": 518,
-        "shots": 3,
-        "ap": 518
       },
       {
         "rank": 3,
@@ -58,6 +58,23 @@
   "players": [
     {
       "rank": 1,
+      "nick": "ATOMiC__51",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 690,
+      "earned_stream": 690,
+      "stream_earned": 690,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -67,23 +84,6 @@
       "balance": 627,
       "earned_stream": 627,
       "stream_earned": 627,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 2,
-      "nick": "ATOMiC__51",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 518,
-      "earned_stream": 518,
-      "stream_earned": 518,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
