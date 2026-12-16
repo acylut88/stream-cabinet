@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:16:26.869050+00:00",
+  "updated_at": "2026-12-16T14:17:30.784190+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 4900,
+    "boss_hp": 4698,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 15297,
+    "total_damage": 15499,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -48,24 +48,24 @@
       },
       {
         "rank": 5,
+        "nick": "TestUser40",
+        "damage": 1742,
+        "shots": 7,
+        "ap": 1742
+      },
+      {
+        "rank": 6,
         "nick": "Jacky Raiden69",
         "damage": 1719,
         "shots": 7,
         "ap": 1719
       },
       {
-        "rank": 6,
+        "rank": 7,
         "nick": "SERAGA_KYBALDA",
         "damage": 1681,
         "shots": 7,
         "ap": 1681
-      },
-      {
-        "rank": 7,
-        "nick": "TestUser40",
-        "damage": 1540,
-        "shots": 6,
-        "ap": 1540
       },
       {
         "rank": 8,
@@ -154,6 +154,23 @@
     },
     {
       "rank": 5,
+      "nick": "TestUser40",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 3108,
+      "earned_stream": 1742,
+      "stream_earned": 1742,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 6,
       "nick": "Jacky Raiden69",
       "tier": 0,
       "officer_tier": 0,
@@ -170,7 +187,7 @@
       "valor_title": ""
     },
     {
-      "rank": 6,
+      "rank": 7,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -180,23 +197,6 @@
       "balance": 3061,
       "earned_stream": 1681,
       "stream_earned": 1681,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 7,
-      "nick": "TestUser40",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2906,
-      "earned_stream": 1540,
-      "stream_earned": 1540,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
