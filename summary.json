@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:14:42.592044+00:00",
+  "updated_at": "2026-12-16T10:15:46.516893+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 7528,
+    "boss_hp": 7360,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 2472,
+    "total_damage": 2640,
     "participants": 11,
     "kills": 0,
     "leaders": [
@@ -27,17 +27,17 @@
       },
       {
         "rank": 2,
+        "nick": "L.a_Connection",
+        "damage": 394,
+        "shots": 2,
+        "ap": 394
+      },
+      {
+        "rank": 3,
         "nick": "Indigo_",
         "damage": 234,
         "shots": 1,
         "ap": 234
-      },
-      {
-        "rank": 3,
-        "nick": "L.a_Connection",
-        "damage": 226,
-        "shots": 1,
-        "ap": 226
       },
       {
         "rank": 4,
@@ -117,6 +117,23 @@
     },
     {
       "rank": 2,
+      "nick": "L.a_Connection",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 394,
+      "earned_stream": 394,
+      "stream_earned": 394,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 3,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -126,23 +143,6 @@
       "balance": 234,
       "earned_stream": 234,
       "stream_earned": 234,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 3,
-      "nick": "L.a_Connection",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 226,
-      "earned_stream": 226,
-      "stream_earned": 226,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
