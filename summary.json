@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:00:28.714547+00:00",
+  "updated_at": "2026-12-16T20:01:32.583463+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,28 +9,28 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 5233,
+    "boss_hp": 4838,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 4767,
+    "total_damage": 5162,
     "participants": 6,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
         "nick": "ATOMiC__51",
-        "damage": 1340,
-        "shots": 7,
-        "ap": 1340
+        "damage": 1533,
+        "shots": 8,
+        "ap": 1533
       },
       {
         "rank": 2,
         "nick": "Иван Холодов#3423245",
-        "damage": 1047,
-        "shots": 5,
-        "ap": 1047
+        "damage": 1249,
+        "shots": 6,
+        "ap": 1249
       },
       {
         "rank": 3,
@@ -71,9 +71,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 1340,
-      "earned_stream": 1340,
-      "stream_earned": 1340,
+      "balance": 1533,
+      "earned_stream": 1533,
+      "stream_earned": 1533,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -88,9 +88,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 1047,
-      "earned_stream": 1047,
-      "stream_earned": 1047,
+      "balance": 1249,
+      "earned_stream": 1249,
+      "stream_earned": 1249,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
