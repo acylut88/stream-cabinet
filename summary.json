@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:11:02.752326+00:00",
+  "updated_at": "2026-12-16T14:12:07.994792+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 5671,
+    "boss_hp": 5425,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 14526,
+    "total_damage": 14772,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -34,17 +34,17 @@
       },
       {
         "rank": 3,
+        "nick": "Яна_Сововна",
+        "damage": 1924,
+        "shots": 8,
+        "ap": 1924
+      },
+      {
+        "rank": 4,
         "nick": "zateynik_loks",
         "damage": 1773,
         "shots": 7,
         "ap": 1773
-      },
-      {
-        "rank": 4,
-        "nick": "Яна_Сововна",
-        "damage": 1678,
-        "shots": 7,
-        "ap": 1678
       },
       {
         "rank": 5,
@@ -120,6 +120,23 @@
     },
     {
       "rank": 3,
+      "nick": "Яна_Сововна",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 3362,
+      "earned_stream": 1924,
+      "stream_earned": 1924,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "zateynik_loks",
       "tier": 0,
       "officer_tier": 0,
@@ -129,23 +146,6 @@
       "balance": 3152,
       "earned_stream": 1773,
       "stream_earned": 1773,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 4,
-      "nick": "Яна_Сововна",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 3116,
-      "earned_stream": 1678,
-      "stream_earned": 1678,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
