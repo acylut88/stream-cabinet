@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:57:04.877072+00:00",
+  "updated_at": "2026-12-16T13:58:08.896635+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 6650,
+    "boss_hp": 6417,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 13547,
+    "total_damage": 13780,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -62,24 +62,24 @@
       },
       {
         "rank": 7,
+        "nick": "L.a_Connection",
+        "damage": 1410,
+        "shots": 6,
+        "ap": 1410
+      },
+      {
+        "rank": 8,
         "nick": "Jacky Raiden69",
         "damage": 1245,
         "shots": 5,
         "ap": 1245
       },
       {
-        "rank": 8,
+        "rank": 9,
         "nick": "MeTaJIJIypG_ot_gida",
         "damage": 1211,
         "shots": 5,
         "ap": 1211
-      },
-      {
-        "rank": 9,
-        "nick": "L.a_Connection",
-        "damage": 1177,
-        "shots": 5,
-        "ap": 1177
       }
     ]
   },
@@ -188,6 +188,23 @@
     },
     {
       "rank": 7,
+      "nick": "L.a_Connection",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2839,
+      "earned_stream": 1410,
+      "stream_earned": 1410,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 8,
       "nick": "Jacky Raiden69",
       "tier": 0,
       "officer_tier": 0,
@@ -204,7 +221,7 @@
       "valor_title": ""
     },
     {
-      "rank": 8,
+      "rank": 9,
       "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
@@ -214,23 +231,6 @@
       "balance": 2626,
       "earned_stream": 1211,
       "stream_earned": 1211,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 9,
-      "nick": "L.a_Connection",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2606,
-      "earned_stream": 1177,
-      "stream_earned": 1177,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
