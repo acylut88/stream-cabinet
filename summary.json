@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:36:01.772178+00:00",
+  "updated_at": "2026-12-16T19:37:05.140787+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 6037,
+    "boss_hp": 5832,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 3963,
+    "total_damage": 4168,
     "participants": 6,
     "kills": 0,
     "leaders": [
@@ -34,17 +34,17 @@
       },
       {
         "rank": 3,
+        "nick": "SERAGA_KYBALDA",
+        "damage": 804,
+        "shots": 4,
+        "ap": 804
+      },
+      {
+        "rank": 4,
         "nick": "NickrooMantCULNK",
         "damage": 788,
         "shots": 4,
         "ap": 788
-      },
-      {
-        "rank": 4,
-        "nick": "SERAGA_KYBALDA",
-        "damage": 599,
-        "shots": 3,
-        "ap": 599
       },
       {
         "rank": 5,
@@ -99,6 +99,23 @@
     },
     {
       "rank": 3,
+      "nick": "SERAGA_KYBALDA",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 804,
+      "earned_stream": 804,
+      "stream_earned": 804,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
@@ -108,23 +125,6 @@
       "balance": 788,
       "earned_stream": 788,
       "stream_earned": 788,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 4,
-      "nick": "SERAGA_KYBALDA",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 599,
-      "earned_stream": 599,
-      "stream_earned": 599,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
