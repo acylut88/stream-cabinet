@@ -1,586 +1,1138 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ru">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Рейд — кабинет стрима</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Офицерский штаб — Кабинет зрителя</title>
+
   <style>
+
     :root {
-      --bg: #0b0b0d;
-      --card: #121214;
-      --border: #27272a;
-      --text: #e8e8ea;
-      --muted: #a1a1aa;
-      --red: #e0453f;
-      --red-track: #26262b;
-      --radius: 8px;
+
+      --bg: #0f1319;
+
+      --panel: #171d26;
+
+      --panel-alt: #1e2633;
+
+      --border: #2a3444;
+
+      --text: #e8edf5;
+
+      --muted: #8f9bb0;
+
+      --accent: #f59e0b;
+
+      --accent-soft: rgba(245, 158, 11, 0.14);
+
+      --green: #10b981;
+
+      --green-soft: rgba(16, 185, 129, 0.14);
+
+      --blue: #38bdf8;
+
+      --purple: #a855f7;
+
     }
-    * { box-sizing: border-box; }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      margin: 0;
+
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+
       background: var(--bg);
+
       color: var(--text);
-      font-family: "Inter", system-ui, -apple-system, sans-serif;
-      font-size: 14px;
-      line-height: 1.4;
+
+      line-height: 1.5;
+
+      padding: 20px 14px 48px;
+
     }
-    .wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 20px 16px 32px;
-    }
-    .topbar {
+
+    .container { max-width: 1040px; margin: 0 auto; }
+
+    header {
+
       display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 20px;
+
       flex-wrap: wrap;
-    }
-    .title {
-      margin: 0;
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-    }
-    .subtitle {
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-    .legacy-link {
-      color: var(--muted);
-      font-size: 13px;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      padding: 6px 10px;
-      border-radius: 6px;
-      white-space: nowrap;
-    }
-    .legacy-link:hover { color: var(--text); border-color: #3a3a3f; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-      margin-bottom: 16px;
-    }
-    .card-title {
-      margin: 0 0 12px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-    .boss-head {
-      display: flex;
-      align-items: baseline;
+
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-      flex-wrap: wrap;
-    }
-    .boss-name {
-      margin: 0;
-      font-size: 18px;
-      font-weight: 600;
-    }
-    .boss-no {
-      color: var(--muted);
-      font-size: 13px;
-      margin-left: 8px;
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-    }
-    .boss-hp-text {
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-      font-variant-numeric: tabular-nums;
-      font-size: 18px;
-      font-weight: 500;
-      white-space: nowrap;
-    }
-    .boss-hp-text .muted { color: var(--muted); font-weight: 400; }
-    .hp-bar {
-      width: 100%;
-      height: 14px;
-      background: var(--red-track);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      overflow: hidden;
-    }
-    .hp-fill {
-      height: 100%;
-      background: var(--red);
-      width: 0%;
-      transition: width 0.25s ease;
-    }
-    .hp-meta {
-      margin-top: 8px;
-      font-size: 12px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-    .metric {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-      min-width: 0;
-    }
-    .metric-label {
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-    .metric-value {
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-      font-variant-numeric: tabular-nums;
-      font-size: 24px;
-      font-weight: 600;
-      line-height: 1.1;
-    }
-    .table-wrap { overflow-x: auto; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-      min-width: 420px;
-    }
-    th, td {
-      padding: 8px 10px;
-      border-bottom: 1px solid var(--border);
-      text-align: left;
-      vertical-align: middle;
-    }
-    th {
-      color: var(--muted);
-      font-weight: 500;
-      font-size: 12px;
-    }
-    tbody tr:hover { background: #18181b; }
-    .num {
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-      font-variant-numeric: tabular-nums;
-      text-align: right;
-      white-space: nowrap;
-    }
-    th.num { text-align: right; }
-    .nick { font-weight: 500; }
-    .skeleton {
-      height: 12px;
-      background: #1c1c20;
-      border-radius: 4px;
-      width: 100%;
-      max-width: 160px;
-    }
-    .skeleton.short { max-width: 48px; margin-left: auto; }
-    .empty {
-      color: var(--muted);
-      padding: 18px 8px;
-      text-align: center;
-      font-size: 13px;
-    }
-    .error-banner {
-      display: flex;
+
       align-items: center;
-      justify-content: space-between;
+
       gap: 12px;
-      padding: 10px 12px;
-      border: 1px solid #5a1f1d;
-      background: #1a1212;
-      color: #f2b8b5;
-      border-radius: 6px;
-      font-size: 13px;
-      margin-bottom: 10px;
+
+      margin-bottom: 20px;
+
+      padding-bottom: 16px;
+
+      border-bottom: 1px solid var(--border);
+
     }
-    .error-banner[hidden] { display: none !important; }
-    .btn-retry {
-      background: transparent;
-      color: #f2b8b5;
-      border: 1px solid #7a2e2b;
-      border-radius: 6px;
-      padding: 6px 10px;
-      font-size: 12px;
-      font-family: inherit;
-      cursor: pointer;
-      white-space: nowrap;
+
+    .title-wrap h1 {
+
+      font-size: 1.5rem;
+
+      font-weight: 800;
+
+      letter-spacing: 0.02em;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 10px;
+
     }
-    .btn-retry:hover { border-color: #a13a36; color: #fff; }
-    .footer {
-      margin-top: 18px;
+
+    .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+
+    .status-bar {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 10px;
+
+      font-size: 0.85rem;
+
       color: var(--muted);
-      font-size: 12px;
+
     }
-    .mono {
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
-      font-variant-numeric: tabular-nums;
+
+    .badge-live {
+
+      padding: 4px 10px;
+
+      border-radius: 999px;
+
+      font-weight: 700;
+
+      font-size: 0.78rem;
+
+      background: var(--green-soft);
+
+      color: var(--green);
+
+      border: 1px solid rgba(16, 185, 129, 0.35);
+
     }
-    @media (max-width: 640px) {
-      .metrics { grid-template-columns: 1fr; }
-      .metric-value { font-size: 22px; }
-      .boss-hp-text { font-size: 16px; }
-      .title { font-size: 24px; }
+
+    .badge-offline {
+
+      padding: 4px 10px;
+
+      border-radius: 999px;
+
+      font-weight: 600;
+
+      font-size: 0.78rem;
+
+      background: var(--panel-alt);
+
+      color: var(--muted);
+
+      border: 1px solid var(--border);
+
     }
+
+    button.refresh-btn {
+
+      background: var(--panel-alt);
+
+      color: var(--text);
+
+      border: 1px solid var(--border);
+
+      border-radius: 8px;
+
+      padding: 6px 12px;
+
+      font-size: 0.85rem;
+
+      cursor: pointer;
+
+    }
+
+    button.refresh-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+
+
+    .grid-top {
+
+      display: grid;
+
+      grid-template-columns: 1.2fr 1fr;
+
+      gap: 16px;
+
+      margin-bottom: 20px;
+
+    }
+
+    @media (max-width: 760px) { .grid-top { grid-template-columns: 1fr; } }
+
+
+
+    .card {
+
+      background: var(--panel);
+
+      border: 1px solid var(--border);
+
+      border-radius: 14px;
+
+      padding: 16px 18px;
+
+    }
+
+    .card h2 {
+
+      font-size: 0.95rem;
+
+      text-transform: uppercase;
+
+      letter-spacing: 0.05em;
+
+      color: var(--muted);
+
+      margin-bottom: 12px;
+
+    }
+
+    .progress-header {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: baseline;
+
+      margin-bottom: 8px;
+
+    }
+
+    .progress-val { font-size: 1.35rem; font-weight: 800; color: var(--accent); }
+
+    .progress-track {
+
+      height: 12px;
+
+      background: var(--bg);
+
+      border-radius: 999px;
+
+      overflow: hidden;
+
+      border: 1px solid var(--border);
+
+    }
+
+    .progress-fill {
+
+      height: 100%;
+
+      width: 0%;
+
+      background: linear-gradient(90deg, #d97706, #fbbf24);
+
+      transition: width 0.4s ease;
+
+    }
+
+    .progress-note { font-size: 0.82rem; color: var(--muted); margin-top: 8px; }
+
+
+
+    .stats-mini {
+
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 10px;
+
+      text-align: center;
+
+    }
+
+    .stat-box {
+
+      background: var(--panel-alt);
+
+      border: 1px solid var(--border);
+
+      border-radius: 10px;
+
+      padding: 10px 8px;
+
+    }
+
+    .stat-box .num { font-size: 1.25rem; font-weight: 800; color: var(--text); }
+
+    .stat-box .lbl { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+
+
+
+    .search-section { margin-bottom: 20px; }
+
+    .search-row {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 10px;
+
+      margin-bottom: 14px;
+
+    }
+
+    .search-input {
+
+      flex: 1;
+
+      min-width: 240px;
+
+      background: var(--panel);
+
+      border: 1px solid var(--border);
+
+      border-radius: 10px;
+
+      padding: 11px 14px;
+
+      color: var(--text);
+
+      font-size: 0.98rem;
+
+      outline: none;
+
+    }
+
+    .search-input:focus { border-color: var(--accent); }
+
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .tab-btn {
+
+      background: var(--panel);
+
+      border: 1px solid var(--border);
+
+      color: var(--muted);
+
+      padding: 9px 14px;
+
+      border-radius: 10px;
+
+      font-size: 0.88rem;
+
+      font-weight: 600;
+
+      cursor: pointer;
+
+    }
+
+    .tab-btn.active {
+
+      background: var(--accent-soft);
+
+      border-color: var(--accent);
+
+      color: var(--accent);
+
+    }
+
+
+
+    .profile-highlight {
+
+      display: none;
+
+      background: linear-gradient(135deg, #1b2330, #161c26);
+
+      border: 1px solid var(--accent);
+
+      border-radius: 14px;
+
+      padding: 16px 18px;
+
+      margin-bottom: 18px;
+
+    }
+
+    .profile-highlight.visible { display: block; }
+
+    .profile-top {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      gap: 10px;
+
+      margin-bottom: 12px;
+
+    }
+
+    .profile-nick { font-size: 1.25rem; font-weight: 800; }
+
+    .profile-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+
+      gap: 10px;
+
+    }
+
+    .p-item {
+
+      background: rgba(15, 19, 25, 0.65);
+
+      border: 1px solid var(--border);
+
+      border-radius: 10px;
+
+      padding: 9px 12px;
+
+    }
+
+    .p-item .k { font-size: 0.76rem; color: var(--muted); }
+
+    .p-item .v { font-size: 1.02rem; font-weight: 700; margin-top: 2px; }
+
+
+
+    .table-wrap {
+
+      background: var(--panel);
+
+      border: 1px solid var(--border);
+
+      border-radius: 14px;
+
+      overflow-x: auto;
+
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+
+    th, td {
+
+      padding: 11px 14px;
+
+      text-align: left;
+
+      border-bottom: 1px solid var(--border);
+
+      white-space: nowrap;
+
+    }
+
+    th {
+
+      background: var(--panel-alt);
+
+      color: var(--muted);
+
+      font-size: 0.78rem;
+
+      text-transform: uppercase;
+
+      letter-spacing: 0.04em;
+
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    tr:hover td { background: rgba(255, 255, 255, 0.02); }
+
+
+
+    .tier-pill {
+
+      display: inline-block;
+
+      padding: 2px 9px;
+
+      border-radius: 999px;
+
+      font-size: 0.78rem;
+
+      font-weight: 700;
+
+    }
+
+    .tier-0 { background: var(--panel-alt); color: var(--muted); }
+
+    .tier-1, .tier-2, .tier-3 {
+
+      background: rgba(56, 189, 248, 0.14);
+
+      color: var(--blue);
+
+      border: 1px solid rgba(56, 189, 248, 0.3);
+
+    }
+
+    .tier-4, .tier-5, .tier-6 {
+
+      background: var(--accent-soft);
+
+      color: var(--accent);
+
+      border: 1px solid rgba(245, 158, 11, 0.35);
+
+    }
+
+    .valor-tag {
+
+      display: inline-block;
+
+      margin-left: 6px;
+
+      padding: 1px 7px;
+
+      border-radius: 6px;
+
+      font-size: 0.75rem;
+
+      background: rgba(168, 85, 247, 0.16);
+
+      color: #d8b4fe;
+
+      border: 1px solid rgba(168, 85, 247, 0.35);
+
+    }
+
+    .empty-state {
+
+      text-align: center;
+
+      padding: 32px 16px;
+
+      color: var(--muted);
+
+    }
+
   </style>
+
 </head>
-<body data-page="raid">
-  <div class="wrap">
-    <div class="topbar">
-      <div>
-        <h1 class="title">РЕЙД</h1>
-        <p class="subtitle">Публичная сводка стрима</p>
+
+<body>
+
+  <div class="container">
+
+    <header>
+
+      <div class="title-wrap">
+
+        <h1>Офицерский штаб — Кабинет зрителя</h1>
+
+        <div class="subtitle">Сводка АП, званий, зарядов «!залп», «!честь» и Очков Доблести</div>
+
       </div>
-      <a class="legacy-link" href="legacy.html">Старый кабинет</a>
-    </div>
 
-    <div id="raid-error" class="error-banner" hidden>
-      <span id="raid-error-text">Не удалось загрузить данные рейда.</span>
-      <button id="raid-retry" class="btn-retry" type="button">Повторить</button>
-    </div>
+      <div class="status-bar">
 
-    <section class="card" aria-labelledby="boss-title">
-      <div class="boss-head">
-        <div>
-          <h2 class="boss-name" id="boss-title">
-            <span id="boss-name">Босс</span>
-            <span class="boss-no" id="boss-no">#1</span>
-          </h2>
+        <span id="streamBadge" class="badge-offline">Загрузка...</span>
+
+        <span id="updatedAt">—</span>
+
+        <button class="refresh-btn" id="refreshBtn" type="button">Обновить</button>
+
+      </div>
+
+    </header>
+
+
+
+    <div class="grid-top">
+
+      <div class="card">
+
+        <h2>Кап гарнизона на текущий стрим</h2>
+
+        <div class="progress-header">
+
+          <span>Расширение общего лимита «зелёнки»</span>
+
+          <span class="progress-val" id="capText">+0 / 450 АП</span>
+
         </div>
-        <div class="boss-hp-text" id="boss-hp-text">
-          <span id="boss-hp">0</span>
-          <span class="muted"> / </span>
-          <span id="boss-hp-max" class="muted">0</span>
+
+        <div class="progress-track">
+
+          <div class="progress-fill" id="capFill"></div>
+
         </div>
-      </div>
-      <div class="hp-bar" role="meter" aria-label="Прочность босса" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-        <div class="hp-fill" id="boss-hp-fill"></div>
-      </div>
-      <div class="hp-meta">
-        <span id="boss-status">Загрузка...</span>
-        <span id="boss-stream" class="mono"></span>
-      </div>
-    </section>
 
-    <div class="metrics">
-      <div class="metric">
-        <div class="metric-label">Урон за стрим</div>
-        <div class="metric-value" id="metric-damage">0</div>
+        <div class="progress-note">
+
+          Все офицеры штаба (от Мичмана до Маршала) расширяют дневной лимит фарма для всех зрителей стрима.
+
+        </div>
+
       </div>
-      <div class="metric">
-        <div class="metric-label">Участников</div>
-        <div class="metric-value" id="metric-participants">0</div>
+
+
+
+      <div class="card">
+
+        <h2>Сводка состава</h2>
+
+        <div class="stats-mini">
+
+          <div class="stat-box">
+
+            <div class="num" id="statPlayers">0</div>
+
+            <div class="lbl">Бойцов в топе</div>
+
+          </div>
+
+          <div class="stat-box">
+
+            <div class="num" id="statOfficers">0</div>
+
+            <div class="lbl">Офицеров</div>
+
+          </div>
+
+          <div class="stat-box">
+
+            <div class="num" id="statHeroes">0</div>
+
+            <div class="lbl">С орденами</div>
+
+          </div>
+
+        </div>
+
       </div>
-      <div class="metric">
-        <div class="metric-label">Убито боссов</div>
-        <div class="metric-value" id="metric-kills">0</div>
-      </div>
+
     </div>
 
-    <section class="card" aria-labelledby="raid-table-title">
-      <h2 class="card-title" id="raid-table-title">Урон по боссу</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th class="num" style="width:48px">#</th>
-              <th>Ник</th>
-              <th class="num">Урон</th>
-              <th class="num">Выстрелы</th>
-              <th class="num">АП за рейд</th>
-            </tr>
-          </thead>
-          <tbody id="raid-tbody">
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div id="raid-empty" class="empty" hidden>Пока никто не стрелял</div>
-    </section>
 
-    <div id="players-error" class="error-banner" hidden>
-      <span id="players-error-text">Не удалось загрузить общий топ.</span>
-      <button id="players-retry" class="btn-retry" type="button">Повторить</button>
+
+    <div class="search-section">
+
+      <div class="search-row">
+
+        <input
+
+          type="text"
+
+          id="searchInput"
+
+          class="search-input"
+
+          placeholder="Введи свой ник в чате VK Video Live, чтобы открыть личную карточку..."
+
+        />
+
+        <div class="tabs">
+
+          <button class="tab-btn active" data-filter="all" type="button">Все бойцы</button>
+
+          <button class="tab-btn" data-filter="officers" type="button">Офицерский состав</button>
+
+          <button class="tab-btn" data-filter="valor" type="button">Кавалеры орденов</button>
+
+        </div>
+
+      </div>
+
+
+
+      <div class="profile-highlight" id="profileCard">
+
+        <div class="profile-top">
+
+          <div>
+
+            <span class="profile-nick" id="pNick">—</span>
+
+            <span id="pRankBadge" class="tier-pill tier-0">Боец</span>
+
+            <span id="pValorBadge" class="valor-tag" style="display:none;"></span>
+
+          </div>
+
+          <div style="color: var(--muted); font-size: 0.88rem;">Место в рейтинге: <strong id="pRankNum">#—</strong></div>
+
+        </div>
+
+        <div class="profile-grid">
+
+          <div class="p-item"><div class="k">Текущий банк АП</div><div class="v" id="pBalance">0</div></div>
+
+          <div class="p-item"><div class="k">За стрим («зелёнка»)</div><div class="v" id="pStreamEarned">0</div></div>
+
+          <div class="p-item"><div class="k">Уровень лояльности</div><div class="v" id="pLevel">0 ур.</div></div>
+
+          <div class="p-item"><div class="k">Заряды «!залп»</div><div class="v" id="pZalp">—</div></div>
+
+          <div class="p-item"><div class="k">Команда «!честь»</div><div class="v" id="pHonor">—</div></div>
+
+          <div class="p-item"><div class="k">Очки Доблести</div><div class="v" id="pValor">0 ОД</div></div>
+
+        </div>
+
+      </div>
+
     </div>
 
-    <section class="card" aria-labelledby="players-table-title">
-      <h2 class="card-title" id="players-table-title">Общий топ кабинета</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th class="num" style="width:48px">#</th>
-              <th>Ник</th>
-              <th class="num">АП за стрим</th>
-              <th class="num">Баланс</th>
-            </tr>
-          </thead>
-          <tbody id="players-tbody">
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div id="players-empty" class="empty" hidden>Пока нет данных по зрителям</div>
-    </section>
 
-    <div class="footer">
-      Обновлено: <span id="updated-at" class="mono">—</span>
+
+    <div class="table-wrap">
+
+      <table>
+
+        <thead>
+
+          <tr>
+
+            <th data-sort="rank" class="sortable">#</th>
+
+            <th data-sort="nick" class="sortable">Боец</th>
+
+            <th data-sort="officer_tier" class="sortable">Звание</th>
+
+            <th data-sort="level" class="sortable">Уровень</th>
+
+            <th data-sort="balance" class="sortable">Банк АП</th>
+
+            <th data-sort="stream_earned" class="sortable active-sort">За стрим ▼</th>
+
+            <th data-sort="zalp_left" class="sortable">«!залп»</th>
+
+            <th data-sort="valor_points" class="sortable">Доблесть</th>
+
+          </tr>
+
+        </thead>
+
+        <tbody id="tableBody">
+
+          <tr><td colspan="8" class="empty-state">Загрузка данных штаба...</td></tr>
+
+        </tbody>
+
+      </table>
+
     </div>
+
   </div>
 
+
+
   <script>
-    (function () {
-      "use strict";
 
-      var SUMMARY_URL = "summary.json";
-      var REFRESH_MS = 20000;
+    let allPlayers = [];
 
-      var raidError = document.getElementById("raid-error");
-      var raidErrorText = document.getElementById("raid-error-text");
-      var raidRetry = document.getElementById("raid-retry");
-      var playersError = document.getElementById("players-error");
-      var playersErrorText = document.getElementById("players-error-text");
-      var playersRetry = document.getElementById("players-retry");
+    let currentFilter = "all";
 
-      var bossNameEl = document.getElementById("boss-name");
-      var bossNoEl = document.getElementById("boss-no");
-      var bossHpEl = document.getElementById("boss-hp");
-      var bossHpMaxEl = document.getElementById("boss-hp-max");
-      var bossHpFillEl = document.getElementById("boss-hp-fill");
-      var bossStatusEl = document.getElementById("boss-status");
-      var bossStreamEl = document.getElementById("boss-stream");
+    let sortKey = "stream_earned";
 
-      var metricDamageEl = document.getElementById("metric-damage");
-      var metricParticipantsEl = document.getElementById("metric-participants");
-      var metricKillsEl = document.getElementById("metric-kills");
+    let sortDir = "desc";
 
-      var raidTbody = document.getElementById("raid-tbody");
-      var raidEmpty = document.getElementById("raid-empty");
-      var playersTbody = document.getElementById("players-tbody");
-      var playersEmpty = document.getElementById("players-empty");
-      var updatedAtEl = document.getElementById("updated-at");
 
-      var raidLoadedOnce = false;
-      var playersLoadedOnce = false;
 
-      function asInt(value, fallback) {
-        var n = Number(value);
-        return Number.isFinite(n) ? Math.trunc(n) : (fallback || 0);
-      }
+    function getSortValue(p, key) {
 
-      function text(value, fallback) {
-        if (value === null || value === undefined) return fallback || "";
-        return String(value);
-      }
+      if (key === "nick" || key === "officer_rank") return String(p[key] || "").toLowerCase();
 
-      function formatUpdatedAt(value) {
-        if (!value) return "—";
-        var d = new Date(value);
-        if (Number.isNaN(d.getTime())) return String(value);
-        return d.toLocaleString("ru-RU");
-      }
+      return Number(p[key] || 0);
 
-      function showError(el, textEl, message) {
-        textEl.textContent = message;
-        el.hidden = false;
-      }
+    }
 
-      function hideError(el) {
-        el.hidden = true;
-      }
 
-      function skeletonRows(cols, rows) {
-        var html = "";
-        for (var i = 0; i < rows; i += 1) {
-          html += "<tr>";
-          for (var j = 0; j < cols; j += 1) {
-            var cls = (j === 0 || j >= 2) ? "skeleton short" : "skeleton";
-            html += '<td><div class="' + cls + '"></div></td>';
-          }
-          html += "</tr>";
-        }
-        return html;
-      }
 
-      function renderRaid(raid) {
-        var data = raid && typeof raid === "object" ? raid : null;
-        var active = !!(data && data.active);
-        var leaders = (data && Array.isArray(data.leaders)) ? data.leaders : [];
+    function sortPlayers(list) {
 
-        var bossHp = active ? asInt(data.boss_hp, 0) : 0;
-        var bossHpMax = active ? asInt(data.boss_hp_max, 0) : 0;
-        var bossNo = active ? asInt(data.boss_no, 1) : 1;
-        var training = !!(data && data.training);
-        var status = active ? text(data.status, "alive") : "inactive";
+      const arr = list.slice();
 
-        bossNameEl.textContent = training ? "Тренировочный босс" : "Босс";
-        bossNoEl.textContent = "#" + String(bossNo || 1);
-        bossHpEl.textContent = String(bossHp);
-        bossHpMaxEl.textContent = String(bossHpMax);
+      arr.sort((a,b) => {
 
-        var pct = 0;
-        if (bossHpMax > 0) {
-          pct = Math.max(0, Math.min(100, (bossHp / bossHpMax) * 100));
-        }
-        bossHpFillEl.style.width = pct.toFixed(2) + "%";
-        bossHpFillEl.parentNode.setAttribute("aria-valuenow", String(Math.round(pct)));
+        const av = getSortValue(a, sortKey);
 
-        if (!active) {
-          bossStatusEl.textContent = "Рейд не идёт";
-        } else if (status === "dead") {
-          bossStatusEl.textContent = "Босс повержен";
+        const bv = getSortValue(b, sortKey);
+
+        let cmp = 0;
+
+        if (typeof av === "string" || typeof bv === "string") cmp = String(av).localeCompare(String(bv), "ru");
+
+        else cmp = av - bv;
+
+        if (cmp === 0) cmp = Number(b.balance || 0) - Number(a.balance || 0);
+
+        return sortDir === "asc" ? cmp : -cmp;
+
+      });
+
+      return arr;
+
+    }
+
+
+
+    function updateSortHeaders() {
+
+      document.querySelectorAll("th.sortable").forEach(th => {
+
+        const key = th.dataset.sort;
+
+        const base = th.textContent.replace(/ [▲▼]$/, "");
+
+        if (key === sortKey) {
+
+          th.classList.add("active-sort");
+
+          th.textContent = base + (sortDir === "asc" ? " ▲" : " ▼");
+
         } else {
-          bossStatusEl.textContent = "Бой идёт";
+
+          th.classList.remove("active-sort");
+
+          th.textContent = base;
+
         }
 
-        var streamId = data && data.stream_id !== undefined && data.stream_id !== null ? data.stream_id : null;
-        bossStreamEl.textContent = streamId !== null ? ("стрим #" + String(streamId)) : "";
+      });
 
-        metricDamageEl.textContent = String(active ? asInt(data.total_damage, 0) : 0);
-        metricParticipantsEl.textContent = String(active ? asInt(data.participants, 0) : 0);
-        metricKillsEl.textContent = String(active ? asInt(data.kills, 0) : 0);
+    }
 
-        if (!active || leaders.length === 0) {
-          raidTbody.innerHTML = "";
-          raidEmpty.textContent = active ? "Пока никто не стрелял" : "Рейд не идёт";
-          raidEmpty.hidden = false;
-          return;
-        }
 
-        raidEmpty.hidden = true;
-        var rows = "";
-        for (var i = 0; i < leaders.length; i += 1) {
-          var item = leaders[i] || {};
-          rows += "<tr>" +
-            '<td class="num">' + String(asInt(item.rank, i + 1)) + "</td>" +
-            '<td class="nick">' + escapeHtml(text(item.nick, "")) + "</td>" +
-            '<td class="num">' + String(asInt(item.damage, 0)) + "</td>" +
-            '<td class="num">' + String(asInt(item.shots, 0)) + "</td>" +
-            '<td class="num">' + String(asInt(item.ap, 0)) + "</td>" +
-            "</tr>";
-        }
-        raidTbody.innerHTML = rows;
+
+    function bindSortHeaders() {
+
+      document.querySelectorAll("th.sortable").forEach(th => {
+
+        th.addEventListener("click", () => {
+
+          const key = th.dataset.sort;
+
+          if (sortKey === key) sortDir = sortDir === "asc" ? "desc" : "asc";
+
+          else { sortKey = key; sortDir = (key === "nick" || key === "rank") ? "asc" : "desc"; }
+
+          updateSortHeaders();
+
+          renderTable();
+
+        });
+
+      });
+
+    }
+
+
+
+    function escapeHtml(str) {
+
+      return String(str)
+
+        .replace(/&/g, "&amp;")
+
+        .replace(/</g, "&lt;")
+
+        .replace(/>/g, "&gt;")
+
+        .replace(/"/g, "&quot;");
+
+    }
+
+
+
+    function formatTime(iso) {
+
+      if (!iso) return "—";
+
+      const d = new Date(iso);
+
+      if (isNaN(d.getTime())) return iso;
+
+      return "Обновлено: " + d.toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+
+    }
+
+
+
+    function updateProfileCard(query) {
+
+      const card = document.getElementById("profileCard");
+
+      const q = query.trim().toLowerCase();
+
+      if (!q) {
+
+        card.classList.remove("visible");
+
+        return;
+
       }
 
-      function renderPlayers(players) {
-        var list = Array.isArray(players) ? players : [];
-        if (list.length === 0) {
-          playersTbody.innerHTML = "";
-          playersEmpty.hidden = false;
-          return;
+      const exact = allPlayers.find(p => p.nick.toLowerCase() === q);
+
+      const match = exact || allPlayers.find(p => p.nick.toLowerCase().includes(q));
+
+      if (!match) {
+
+        card.classList.remove("visible");
+
+        return;
+
+      }
+
+      card.classList.add("visible");
+
+      document.getElementById("pNick").textContent = match.nick;
+
+      document.getElementById("pRankNum").textContent = "#" + match.rank;
+
+
+
+      const badge = document.getElementById("pRankBadge");
+
+      badge.textContent = match.officer_rank;
+
+      badge.className = "tier-pill tier-" + match.officer_tier;
+
+
+
+      const vBadge = document.getElementById("pValorBadge");
+
+      if (match.valor_title) {
+
+        vBadge.style.display = "inline-block";
+
+        vBadge.textContent = match.valor_title;
+
+      } else {
+
+        vBadge.style.display = "none";
+
+      }
+
+
+
+      document.getElementById("pBalance").textContent = match.balance + " АП";
+
+      document.getElementById("pStreamEarned").textContent = match.stream_earned + " АП";
+
+      document.getElementById("pLevel").textContent = match.level + " ур.";
+
+      document.getElementById("pZalp").textContent =
+
+        match.zalp_max > 0 ? `${match.zalp_left} из ${match.zalp_max}` : "Недоступно";
+
+      document.getElementById("pHonor").textContent =
+
+        match.officer_tier === 0 ? "Только офицерам" : (match.honor_ready ? "Готово (на капе)" : "Использовано");
+
+      document.getElementById("pValor").textContent = match.valor_points + " ОД";
+
+    }
+
+
+
+    function renderTable() {
+
+      const tbody = document.getElementById("tableBody");
+
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      updateProfileCard(q);
+
+
+
+      const filtered = sortPlayers(allPlayers.filter(p => {
+
+        if (currentFilter === "officers" && p.officer_tier <= 0) return false;
+
+        if (currentFilter === "valor" && p.valor_points <= 0) return false;
+
+        if (q && !p.nick.toLowerCase().includes(q)) return false;
+
+        return true;
+
+      }));
+
+
+
+      if (!filtered.length) {
+
+        tbody.innerHTML = '<tr><td colspan="8" class="empty-state">По выбранному фильтру бойцов не найдено.</td></tr>';
+
+        return;
+
+      }
+
+
+
+      tbody.innerHTML = filtered.map(p => {
+
+        const valorHtml = p.valor_title
+
+          ? `<span class="valor-tag">${escapeHtml(p.valor_title)}</span>`
+
+          : "";
+
+        const zalpText = p.zalp_max > 0 ? `${p.zalp_left}/${p.zalp_max}` : "—";
+
+        return `
+
+          <tr>
+
+            <td><strong>#${p.rank}</strong></td>
+
+            <td>${escapeHtml(p.nick)}${valorHtml}</td>
+
+            <td><span class="tier-pill tier-${p.officer_tier}">${escapeHtml(p.officer_rank)}</span></td>
+
+            <td>${p.level} ур.</td>
+
+            <td><strong>${p.balance} АП</strong></td>
+
+            <td>${p.stream_earned} АП</td>
+
+            <td>${zalpText}</td>
+
+            <td>${p.valor_points} ОД</td>
+
+          </tr>
+
+        `;
+
+      }).join("");
+
+    }
+
+
+
+    async function loadSummary() {
+
+      try {
+
+        const res = await fetch("./summary.json?t=" + Date.now(), { cache: "no-store" });
+
+        if (!res.ok) throw new Error("HTTP " + res.status);
+
+        const data = await res.json();
+
+
+
+        const stream = data.stream || {};
+
+        const badge = document.getElementById("streamBadge");
+
+        if (stream.is_active) {
+
+          badge.textContent = "ЭФИР ИДЁТ";
+
+          badge.className = "badge-live";
+
+        } else {
+
+          badge.textContent = "ОФФЛАЙН";
+
+          badge.className = "badge-offline";
+
         }
-        playersEmpty.hidden = true;
-        var rows = "";
-        for (var i = 0; i < list.length; i += 1) {
-          var p = list[i] || {};
-          var earned = p.stream_earned !== undefined ? p.stream_earned : p.earned_stream;
-          rows += "<tr>" +
-            '<td class="num">' + String(asInt(p.rank, i + 1)) + "</td>" +
-            '<td class="nick">' + escapeHtml(text(p.nick, "")) + "</td>" +
-            '<td class="num">' + String(asInt(earned, 0)) + "</td>" +
-            '<td class="num">' + String(asInt(p.balance, 0)) + "</td>" +
-            "</tr>";
-        }
-        playersTbody.innerHTML = rows;
+
+        document.getElementById("updatedAt").textContent = formatTime(data.generated_at);
+
+
+
+        const capBonus = Number(stream.global_cap_bonus || 0);
+
+        const capMax = Number(stream.global_cap_max || 450);
+
+        const pct = Math.min(100, Math.round((capBonus / Math.max(1, capMax)) * 100));
+
+        document.getElementById("capText").textContent = `+${capBonus} / ${capMax} АП`;
+
+        document.getElementById("capFill").style.width = pct + "%";
+
+
+
+        const totals = data.totals || {};
+
+        document.getElementById("statPlayers").textContent = totals.players_shown || 0;
+
+        document.getElementById("statOfficers").textContent = totals.officers_shown || 0;
+
+        document.getElementById("statHeroes").textContent = totals.heroes_shown || 0;
+
+
+
+        allPlayers = Array.isArray(data.players) ? data.players : [];
+
+        renderTable();
+
+      } catch (err) {
+
+        document.getElementById("streamBadge").textContent = "Нет summary.json";
+
+        document.getElementById("tableBody").innerHTML =
+
+          '<tr><td colspan="8" class="empty-state">Файл summary.json ещё не выгружен ботом. Запусти экспортер после раунда!</td></tr>';
+
       }
 
-      function escapeHtml(value) {
-        return String(value)
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;")
-          .replace(/'/g, "&#39;");
-      }
+    }
 
-      function setRaidLoading() {
-        if (!raidLoadedOnce) {
-          raidTbody.innerHTML = skeletonRows(5, 3);
-          raidEmpty.hidden = true;
-        }
-      }
 
-      function setPlayersLoading() {
-        if (!playersLoadedOnce) {
-          playersTbody.innerHTML = skeletonRows(4, 3);
-          playersEmpty.hidden = true;
-        }
-      }
 
-      function loadSummary() {
-        setRaidLoading();
-        setPlayersLoading();
-        hideError(raidError);
-        hideError(playersError);
+    document.getElementById("searchInput").addEventListener("input", renderTable);
 
-        return fetch('summary.json', { cache: 'no-store' })
-          .then(function (resp) {
-            if (!resp.ok) {
-              throw new Error("HTTP " + resp.status);
-            }
-            return resp.json();
-          })
-          .then(function (payload) {
-            var data = payload && typeof payload === "object" ? payload : {};
+    document.getElementById("refreshBtn").addEventListener("click", loadSummary);
 
-            try {
-              renderRaid(data.raid);
-              raidLoadedOnce = true;
-            } catch (_raidErr) {
-              showError(raidError, raidErrorText, "Не удалось показать данные рейда.");
-            }
+    document.querySelectorAll(".tab-btn").forEach(btn => {
 
-            try {
-              renderPlayers(data.players);
-              playersLoadedOnce = true;
-            } catch (_playersErr) {
-              showError(playersError, playersErrorText, "Не удалось показать общий топ.");
-            }
+      btn.addEventListener("click", () => {
 
-            updatedAtEl.textContent = formatUpdatedAt(data.updated_at);
-            hideError(raidError);
-            hideError(playersError);
-          })
-          .catch(function () {
-            if (!raidLoadedOnce) {
-              raidTbody.innerHTML = "";
-              raidEmpty.hidden = true;
-              showError(raidError, raidErrorText, "Не удалось загрузить данные рейда.");
-            } else {
-              showError(raidError, raidErrorText, "Не удалось обновить данные рейда.");
-            }
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
 
-            if (!playersLoadedOnce) {
-              playersTbody.innerHTML = "";
-              playersEmpty.hidden = true;
-              showError(playersError, playersErrorText, "Не удалось загрузить общий топ.");
-            } else {
-              showError(playersError, playersErrorText, "Не удалось обновить общий топ.");
-            }
-          });
-      }
+        btn.classList.add("active");
 
-      raidRetry.addEventListener("click", function () { loadSummary(); });
-      playersRetry.addEventListener("click", function () { loadSummary(); });
+        currentFilter = btn.dataset.filter;
 
-      loadSummary();
-      setInterval(loadSummary, REFRESH_MS);
-    })();
+        renderTable();
+
+      });
+
+    });
+
+
+
+    bindSortHeaders();
+    updateSortHeaders();
+    loadSummary();
+
+    setInterval(loadSummary, 60000);
+
   </script>
+
 </body>
+
 </html>
+
