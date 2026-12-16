@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:14:04.072881+00:00",
+  "updated_at": "2026-12-16T18:15:07.955962+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 9398,
+    "boss_hp": 9205,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 602,
-    "participants": 3,
+    "total_damage": 795,
+    "participants": 4,
     "kills": 0,
     "leaders": [
       {
@@ -34,6 +34,13 @@
       },
       {
         "rank": 3,
+        "nick": "ATOMiC__51",
+        "damage": 193,
+        "shots": 1,
+        "ap": 193
+      },
+      {
+        "rank": 4,
         "nick": "abdubas44",
         "damage": 160,
         "shots": 1,
@@ -78,6 +85,23 @@
     },
     {
       "rank": 3,
+      "nick": "ATOMiC__51",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 193,
+      "earned_stream": 193,
+      "stream_earned": 193,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "abdubas44",
       "tier": 0,
       "officer_tier": 0,
@@ -94,25 +118,8 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
-      "nick": "Acylut Games",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 0,
-      "earned_stream": 0,
-      "stream_earned": 0,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
       "rank": 5,
-      "nick": "ATOMiC__51",
+      "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
