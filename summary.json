@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:45:56.297611+00:00",
+  "updated_at": "2026-12-16T05:53:00.889172+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 9766,
+    "boss_hp": 9593,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 234,
-    "participants": 1,
+    "total_damage": 407,
+    "participants": 2,
     "kills": 0,
     "leaders": [
       {
@@ -24,6 +24,13 @@
         "damage": 234,
         "shots": 1,
         "ap": 234
+      },
+      {
+        "rank": 2,
+        "nick": "Acylut Games",
+        "damage": 173,
+        "shots": 1,
+        "ap": 173
       }
     ]
   },
@@ -47,15 +54,15 @@
     },
     {
       "rank": 2,
-      "nick": "Heytar999",
+      "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 0,
-      "earned_stream": 0,
-      "stream_earned": 0,
+      "balance": 173,
+      "earned_stream": 173,
+      "stream_earned": 173,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -64,7 +71,7 @@
     },
     {
       "rank": 3,
-      "nick": "Jacky Raiden69",
+      "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -81,7 +88,7 @@
     },
     {
       "rank": 4,
-      "nick": "L.a_Connection",
+      "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -98,7 +105,7 @@
     },
     {
       "rank": 5,
-      "nick": "MeTaJIJIypG_ot_gida",
+      "nick": "Jacky Raiden69",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -115,7 +122,7 @@
     },
     {
       "rank": 6,
-      "nick": "SERAGA_KYBALDA",
+      "nick": "L.a_Connection",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -132,7 +139,7 @@
     },
     {
       "rank": 7,
-      "nick": "TestUser40",
+      "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -149,7 +156,7 @@
     },
     {
       "rank": 8,
-      "nick": "zateynik_loks",
+      "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -166,7 +173,7 @@
     },
     {
       "rank": 9,
-      "nick": "Иван Холодов#3423245",
+      "nick": "TestUser40",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -183,6 +190,40 @@
     },
     {
       "rank": 10,
+      "nick": "zateynik_loks",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 0,
+      "earned_stream": 0,
+      "stream_earned": 0,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 11,
+      "nick": "Иван Холодов#3423245",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 0,
+      "earned_stream": 0,
+      "stream_earned": 0,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 12,
       "nick": "Яна_Сововна",
       "tier": 0,
       "officer_tier": 0,
