@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:51:10.710194+00:00",
+  "updated_at": "2026-12-16T14:52:16.297888+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 2064,
+    "boss_hp": 1819,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 18133,
+    "total_damage": 18378,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -27,24 +27,24 @@
       },
       {
         "rank": 2,
+        "nick": "Яна_Сововна",
+        "damage": 2435,
+        "shots": 10,
+        "ap": 2435
+      },
+      {
+        "rank": 3,
         "nick": "Heytar999",
         "damage": 2413,
         "shots": 11,
         "ap": 2413
       },
       {
-        "rank": 3,
+        "rank": 4,
         "nick": "TestUser40",
         "damage": 2204,
         "shots": 9,
         "ap": 2204
-      },
-      {
-        "rank": 4,
-        "nick": "Яна_Сововна",
-        "damage": 2190,
-        "shots": 9,
-        "ap": 2190
       },
       {
         "rank": 5,
@@ -103,6 +103,23 @@
     },
     {
       "rank": 2,
+      "nick": "Яна_Сововна",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 3873,
+      "earned_stream": 2435,
+      "stream_earned": 2435,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 3,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -119,7 +136,7 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 4,
       "nick": "TestUser40",
       "tier": 0,
       "officer_tier": 0,
@@ -129,23 +146,6 @@
       "balance": 3570,
       "earned_stream": 2204,
       "stream_earned": 2204,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 4,
-      "nick": "Яна_Сововна",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 3628,
-      "earned_stream": 2190,
-      "stream_earned": 2190,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
