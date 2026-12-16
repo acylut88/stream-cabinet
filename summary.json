@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:57:41.667581+00:00",
+  "updated_at": "2026-12-16T18:58:45.496959+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 7679,
+    "boss_hp": 7471,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 2321,
+    "total_damage": 2529,
     "participants": 5,
     "kills": 0,
     "leaders": [
@@ -27,24 +27,24 @@
       },
       {
         "rank": 2,
-        "nick": "Иван Холодов#3423245",
+        "nick": "NickrooMantCULNK",
         "damage": 627,
         "shots": 3,
         "ap": 627
       },
       {
         "rank": 3,
+        "nick": "Иван Холодов#3423245",
+        "damage": 627,
+        "shots": 3,
+        "ap": 627
+      },
+      {
+        "rank": 4,
         "nick": "SERAGA_KYBALDA",
         "damage": 425,
         "shots": 2,
         "ap": 425
-      },
-      {
-        "rank": 4,
-        "nick": "NickrooMantCULNK",
-        "damage": 419,
-        "shots": 2,
-        "ap": 419
       },
       {
         "rank": 5,
@@ -75,7 +75,7 @@
     },
     {
       "rank": 2,
-      "nick": "Иван Холодов#3423245",
+      "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
@@ -92,6 +92,23 @@
     },
     {
       "rank": 3,
+      "nick": "Иван Холодов#3423245",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 627,
+      "earned_stream": 627,
+      "stream_earned": 627,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -101,23 +118,6 @@
       "balance": 425,
       "earned_stream": 425,
       "stream_earned": 425,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 4,
-      "nick": "NickrooMantCULNK",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 419,
-      "earned_stream": 419,
-      "stream_earned": 419,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
