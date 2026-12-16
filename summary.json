@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:16:23.224657+00:00",
+  "updated_at": "2026-12-16T22:17:27.017956+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 9573,
+    "boss_hp": 9380,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 10627,
+    "total_damage": 10820,
     "participants": 7,
     "kills": 1,
     "leaders": [
@@ -34,17 +34,17 @@
       },
       {
         "rank": 3,
+        "nick": "SERAGA_KYBALDA",
+        "damage": 2145,
+        "shots": 11,
+        "ap": 2145
+      },
+      {
+        "rank": 4,
         "nick": "Иван Холодов#3423245",
         "damage": 2013,
         "shots": 10,
         "ap": 2013
-      },
-      {
-        "rank": 4,
-        "nick": "SERAGA_KYBALDA",
-        "damage": 1952,
-        "shots": 10,
-        "ap": 1952
       },
       {
         "rank": 5,
@@ -106,6 +106,23 @@
     },
     {
       "rank": 3,
+      "nick": "SERAGA_KYBALDA",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2145,
+      "earned_stream": 2145,
+      "stream_earned": 2145,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -115,23 +132,6 @@
       "balance": 2013,
       "earned_stream": 2013,
       "stream_earned": 2013,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 4,
-      "nick": "SERAGA_KYBALDA",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 1952,
-      "earned_stream": 1952,
-      "stream_earned": 1952,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
