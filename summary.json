@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:13:00.047151+00:00",
+  "updated_at": "2026-12-16T18:14:04.072881+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -112,6 +112,23 @@
     },
     {
       "rank": 5,
+      "nick": "ATOMiC__51",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 0,
+      "earned_stream": 0,
+      "stream_earned": 0,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 6,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
