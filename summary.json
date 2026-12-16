@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:49:01.253221+00:00",
+  "updated_at": "2026-12-16T14:50:06.420754+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 2311,
+    "boss_hp": 2064,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 17886,
+    "total_damage": 18133,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -56,9 +56,9 @@
       {
         "rank": 6,
         "nick": "Jacky Raiden69",
-        "damage": 1719,
-        "shots": 7,
-        "ap": 1719
+        "damage": 1966,
+        "shots": 8,
+        "ap": 1966
       },
       {
         "rank": 7,
@@ -177,9 +177,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 3159,
-      "earned_stream": 1719,
-      "stream_earned": 1719,
+      "balance": 3406,
+      "earned_stream": 1966,
+      "stream_earned": 1966,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
