@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:47:57.247347+00:00",
+  "updated_at": "2026-12-16T14:49:01.253221+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 2545,
+    "boss_hp": 2311,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 17652,
+    "total_damage": 17886,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -34,24 +34,24 @@
       },
       {
         "rank": 3,
+        "nick": "TestUser40",
+        "damage": 2204,
+        "shots": 9,
+        "ap": 2204
+      },
+      {
+        "rank": 4,
         "nick": "Яна_Сововна",
         "damage": 2190,
         "shots": 9,
         "ap": 2190
       },
       {
-        "rank": 4,
+        "rank": 5,
         "nick": "zateynik_loks",
         "damage": 2021,
         "shots": 8,
         "ap": 2021
-      },
-      {
-        "rank": 5,
-        "nick": "TestUser40",
-        "damage": 1970,
-        "shots": 8,
-        "ap": 1970
       },
       {
         "rank": 6,
@@ -120,6 +120,23 @@
     },
     {
       "rank": 3,
+      "nick": "TestUser40",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 3570,
+      "earned_stream": 2204,
+      "stream_earned": 2204,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "Яна_Сововна",
       "tier": 0,
       "officer_tier": 0,
@@ -136,7 +153,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "zateynik_loks",
       "tier": 0,
       "officer_tier": 0,
@@ -146,23 +163,6 @@
       "balance": 3400,
       "earned_stream": 2021,
       "stream_earned": 2021,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 5,
-      "nick": "TestUser40",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 3336,
-      "earned_stream": 1970,
-      "stream_earned": 1970,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
