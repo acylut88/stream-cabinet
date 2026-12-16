@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:36:23.244553+00:00",
+  "updated_at": "2026-12-16T12:37:27.339484+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 5244,
+    "boss_hp": 5010,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 4756,
+    "total_damage": 4990,
     "participants": 9,
     "kills": 0,
     "leaders": [
@@ -34,31 +34,31 @@
       },
       {
         "rank": 3,
+        "nick": "zateynik_loks",
+        "damage": 696,
+        "shots": 3,
+        "ap": 696
+      },
+      {
+        "rank": 4,
         "nick": "Heytar999",
         "damage": 650,
         "shots": 3,
         "ap": 650
       },
       {
-        "rank": 4,
+        "rank": 5,
         "nick": "SERAGA_KYBALDA",
         "damage": 482,
         "shots": 2,
         "ap": 482
       },
       {
-        "rank": 5,
+        "rank": 6,
         "nick": "Jacky Raiden69",
         "damage": 472,
         "shots": 2,
         "ap": 472
-      },
-      {
-        "rank": 6,
-        "nick": "zateynik_loks",
-        "damage": 462,
-        "shots": 2,
-        "ap": 462
       },
       {
         "rank": 7,
@@ -120,6 +120,23 @@
     },
     {
       "rank": 3,
+      "nick": "zateynik_loks",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2075,
+      "earned_stream": 696,
+      "stream_earned": 696,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 4,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -136,7 +153,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -153,7 +170,7 @@
       "valor_title": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "Jacky Raiden69",
       "tier": 0,
       "officer_tier": 0,
@@ -163,23 +180,6 @@
       "balance": 1912,
       "earned_stream": 472,
       "stream_earned": 472,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 6,
-      "nick": "zateynik_loks",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 1841,
-      "earned_stream": 462,
-      "stream_earned": 462,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
