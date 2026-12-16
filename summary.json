@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:44:22.588985+00:00",
+  "updated_at": "2026-12-16T05:45:56.297611+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,19 +9,44 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 10000,
+    "boss_hp": 9766,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 0,
-    "participants": 0,
+    "total_damage": 234,
+    "participants": 1,
     "kills": 0,
-    "leaders": []
+    "leaders": [
+      {
+        "rank": 1,
+        "nick": "Indigo_",
+        "damage": 234,
+        "shots": 1,
+        "ap": 234
+      }
+    ]
   },
   "players": [
     {
       "rank": 1,
+      "nick": "Indigo_",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 234,
+      "earned_stream": 234,
+      "stream_earned": 234,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
@@ -38,7 +63,7 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
+      "rank": 3,
       "nick": "Jacky Raiden69",
       "tier": 0,
       "officer_tier": 0,
@@ -55,7 +80,7 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 4,
       "nick": "L.a_Connection",
       "tier": 0,
       "officer_tier": 0,
@@ -72,7 +97,7 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "MeTaJIJIypG_ot_gida",
       "tier": 0,
       "officer_tier": 0,
@@ -89,7 +114,7 @@
       "valor_title": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -106,7 +131,7 @@
       "valor_title": ""
     },
     {
-      "rank": 6,
+      "rank": 7,
       "nick": "TestUser40",
       "tier": 0,
       "officer_tier": 0,
@@ -123,7 +148,7 @@
       "valor_title": ""
     },
     {
-      "rank": 7,
+      "rank": 8,
       "nick": "zateynik_loks",
       "tier": 0,
       "officer_tier": 0,
@@ -140,7 +165,7 @@
       "valor_title": ""
     },
     {
-      "rank": 8,
+      "rank": 9,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -157,7 +182,7 @@
       "valor_title": ""
     },
     {
-      "rank": 9,
+      "rank": 10,
       "nick": "Яна_Сововна",
       "tier": 0,
       "officer_tier": 0,
