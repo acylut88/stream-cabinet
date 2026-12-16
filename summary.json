@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:08:19.657078+00:00",
+  "updated_at": "2026-12-16T19:09:23.530524+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,32 +9,32 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 7471,
+    "boss_hp": 7246,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 2529,
+    "total_damage": 2754,
     "participants": 5,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
+        "nick": "Иван Холодов#3423245",
+        "damage": 852,
+        "shots": 4,
+        "ap": 852
+      },
+      {
+        "rank": 2,
         "nick": "ATOMiC__51",
         "damage": 690,
         "shots": 4,
         "ap": 690
       },
       {
-        "rank": 2,
-        "nick": "NickrooMantCULNK",
-        "damage": 627,
-        "shots": 3,
-        "ap": 627
-      },
-      {
         "rank": 3,
-        "nick": "Иван Холодов#3423245",
+        "nick": "NickrooMantCULNK",
         "damage": 627,
         "shots": 3,
         "ap": 627
@@ -58,6 +58,23 @@
   "players": [
     {
       "rank": 1,
+      "nick": "Иван Холодов#3423245",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 852,
+      "earned_stream": 852,
+      "stream_earned": 852,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "ATOMiC__51",
       "tier": 0,
       "officer_tier": 0,
@@ -74,25 +91,8 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
-      "nick": "NickrooMantCULNK",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 627,
-      "earned_stream": 627,
-      "stream_earned": 627,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
       "rank": 3,
-      "nick": "Иван Холодов#3423245",
+      "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
