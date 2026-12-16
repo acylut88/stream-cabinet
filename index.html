@@ -51,6 +51,16 @@
       color: var(--muted);
       font-size: 13px;
     }
+    /* Время актуальности данных: видно сразу, без прокрутки вниз. */
+    .freshness {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .freshness .mono { color: var(--text); }
+    /* Данные старше 10 минут — предупреждающий цвет, а не тишина. */
+    .freshness.stale .mono { color: #d4b264; }
+    .freshness.stale::after { content: " · данные устарели"; }
     .legacy-link {
       color: var(--muted);
       font-size: 13px;
@@ -321,11 +331,6 @@
       white-space: nowrap;
     }
     .btn-retry:hover { border-color: #a13a36; color: #fff; }
-    .footer {
-      margin-top: 18px;
-      color: var(--muted);
-      font-size: 12px;
-    }
     .mono {
       font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
       font-variant-numeric: tabular-nums;
@@ -348,6 +353,7 @@
       <div>
         <h1 class="title">РЕЙД</h1>
         <p class="subtitle">Публичная сводка стрима</p>
+        <p class="freshness" id="freshness">Данные на <span id="updated-at" class="mono">—</span></p>
       </div>
       <a class="legacy-link" href="legacy.html">Старый кабинет</a>
     </div>
@@ -503,10 +509,6 @@
       </div>
       <div id="players-empty" class="empty" hidden>Пока нет данных по зрителям</div>
     </section>
-
-    <div class="footer">
-      Обновлено: <span id="updated-at" class="mono">—</span>
-    </div>
   </div>
 
   <script>
@@ -559,6 +561,8 @@
       var playersTbody = document.getElementById("players-tbody");
       var playersEmpty = document.getElementById("players-empty");
       var updatedAtEl = document.getElementById("updated-at");
+      var freshnessEl = document.getElementById("freshness");
+      var lastUpdatedAt = "";
 
       var raidLoadedOnce = false;
       var playersLoadedOnce = false;
@@ -585,6 +589,18 @@
         var d = new Date(value);
         if (Number.isNaN(d.getTime())) return String(value);
         return d.toLocaleString("ru-RU");
+      }
+
+      // Помечаем данные устаревшими, если summary.json не обновлялся > 10 минут.
+      function markFreshness(iso) {
+        if (iso) lastUpdatedAt = iso;
+        var ts = Date.parse(lastUpdatedAt);
+        if (!Number.isFinite(ts)) {
+          freshnessEl.classList.remove("stale");
+          return;
+        }
+        freshnessEl.title = "summary.json: " + lastUpdatedAt;
+        freshnessEl.classList.toggle("stale", (Date.now() - ts) > 10 * 60 * 1000);
       }
 
       function showError(el, textEl, message) {
@@ -885,6 +901,7 @@
             }
 
             updatedAtEl.textContent = formatUpdatedAt(data.updated_at);
+            markFreshness(data.updated_at);
             var q = getQuery();
             var match = findBestPlayer(lastPlayers, q);
             renderProfileCard(match, lastRaid);
@@ -892,6 +909,7 @@
             hideError(playersError);
           })
           .catch(function () {
+            markFreshness();
             if (!raidLoadedOnce) {
               raidTbody.innerHTML = "";
               raidEmpty.hidden = true;
