@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:30:41.267113+00:00",
+  "updated_at": "2026-12-16T14:31:48.951275+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,49 +9,49 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 3923,
+    "boss_hp": 2737,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 16274,
+    "total_damage": 17460,
     "participants": 9,
     "kills": 1,
     "leaders": [
       {
         "rank": 1,
         "nick": "Иван Холодов#3423245",
-        "damage": 2317,
-        "shots": 9,
-        "ap": 2317
+        "damage": 2532,
+        "shots": 10,
+        "ap": 2532
       },
       {
         "rank": 2,
         "nick": "Heytar999",
-        "damage": 1992,
-        "shots": 9,
-        "ap": 1992
+        "damage": 2221,
+        "shots": 10,
+        "ap": 2221
       },
       {
         "rank": 3,
         "nick": "Яна_Сововна",
-        "damage": 1924,
-        "shots": 8,
-        "ap": 1924
+        "damage": 2190,
+        "shots": 9,
+        "ap": 2190
       },
       {
         "rank": 4,
         "nick": "zateynik_loks",
-        "damage": 1773,
-        "shots": 7,
-        "ap": 1773
+        "damage": 2021,
+        "shots": 8,
+        "ap": 2021
       },
       {
         "rank": 5,
         "nick": "TestUser40",
-        "damage": 1742,
-        "shots": 7,
-        "ap": 1742
+        "damage": 1970,
+        "shots": 8,
+        "ap": 1970
       },
       {
         "rank": 6,
@@ -92,9 +92,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 3716,
-      "earned_stream": 2317,
-      "stream_earned": 2317,
+      "balance": 3931,
+      "earned_stream": 2532,
+      "stream_earned": 2532,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -109,9 +109,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 3445,
-      "earned_stream": 1992,
-      "stream_earned": 1992,
+      "balance": 3674,
+      "earned_stream": 2221,
+      "stream_earned": 2221,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -126,9 +126,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 3362,
-      "earned_stream": 1924,
-      "stream_earned": 1924,
+      "balance": 3628,
+      "earned_stream": 2190,
+      "stream_earned": 2190,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -143,9 +143,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 3152,
-      "earned_stream": 1773,
-      "stream_earned": 1773,
+      "balance": 3400,
+      "earned_stream": 2021,
+      "stream_earned": 2021,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -160,9 +160,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 3108,
-      "earned_stream": 1742,
-      "stream_earned": 1742,
+      "balance": 3336,
+      "earned_stream": 1970,
+      "stream_earned": 1970,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
