@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:46:37.544548+00:00",
+  "updated_at": "2026-12-16T09:47:41.276254+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 9593,
+    "boss_hp": 9371,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 407,
-    "participants": 2,
+    "total_damage": 629,
+    "participants": 3,
     "kills": 0,
     "leaders": [
       {
@@ -27,6 +27,13 @@
       },
       {
         "rank": 2,
+        "nick": "Jacky Raiden69",
+        "damage": 222,
+        "shots": 1,
+        "ap": 222
+      },
+      {
+        "rank": 3,
         "nick": "Acylut Games",
         "damage": 173,
         "shots": 1,
@@ -54,6 +61,23 @@
     },
     {
       "rank": 2,
+      "nick": "Jacky Raiden69",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 222,
+      "earned_stream": 222,
+      "stream_earned": 222,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 3,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -70,7 +94,7 @@
       "valor_title": ""
     },
     {
-      "rank": 3,
+      "rank": 4,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -87,25 +111,8 @@
       "valor_title": ""
     },
     {
-      "rank": 4,
-      "nick": "Heytar999",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 0,
-      "earned_stream": 0,
-      "stream_earned": 0,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
       "rank": 5,
-      "nick": "Jacky Raiden69",
+      "nick": "Heytar999",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
