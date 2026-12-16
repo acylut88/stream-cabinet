@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:39:36.187914+00:00",
+  "updated_at": "2026-12-16T18:40:40.062803+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,35 +9,35 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 8423,
+    "boss_hp": 8263,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 1577,
+    "total_damage": 1737,
     "participants": 5,
     "kills": 0,
     "leaders": [
       {
         "rank": 1,
+        "nick": "ATOMiC__51",
+        "damage": 518,
+        "shots": 3,
+        "ap": 518
+      },
+      {
+        "rank": 2,
         "nick": "Иван Холодов#3423245",
         "damage": 425,
         "shots": 2,
         "ap": 425
       },
       {
-        "rank": 2,
+        "rank": 3,
         "nick": "NickrooMantCULNK",
         "damage": 419,
         "shots": 2,
         "ap": 419
-      },
-      {
-        "rank": 3,
-        "nick": "ATOMiC__51",
-        "damage": 358,
-        "shots": 2,
-        "ap": 358
       },
       {
         "rank": 4,
@@ -58,6 +58,23 @@
   "players": [
     {
       "rank": 1,
+      "nick": "ATOMiC__51",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 518,
+      "earned_stream": 518,
+      "stream_earned": 518,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 2,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -74,7 +91,7 @@
       "valor_title": ""
     },
     {
-      "rank": 2,
+      "rank": 3,
       "nick": "NickrooMantCULNK",
       "tier": 0,
       "officer_tier": 0,
@@ -84,23 +101,6 @@
       "balance": 419,
       "earned_stream": 419,
       "stream_earned": 419,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 3,
-      "nick": "ATOMiC__51",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 358,
-      "earned_stream": 358,
-      "stream_earned": 358,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
