@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:35:39.897633+00:00",
+  "updated_at": "2026-12-16T13:36:44.096962+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 7979,
+    "boss_hp": 7731,
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
     "status": "alive",
-    "total_damage": 12218,
+    "total_damage": 12466,
     "participants": 9,
     "kills": 1,
     "leaders": [
@@ -41,24 +41,24 @@
       },
       {
         "rank": 4,
+        "nick": "zateynik_loks",
+        "damage": 1498,
+        "shots": 6,
+        "ap": 1498
+      },
+      {
+        "rank": 5,
         "nick": "Яна_Сововна",
         "damage": 1468,
         "shots": 6,
         "ap": 1468
       },
       {
-        "rank": 5,
+        "rank": 6,
         "nick": "SERAGA_KYBALDA",
         "damage": 1416,
         "shots": 6,
         "ap": 1416
-      },
-      {
-        "rank": 6,
-        "nick": "zateynik_loks",
-        "damage": 1250,
-        "shots": 5,
-        "ap": 1250
       },
       {
         "rank": 7,
@@ -137,6 +137,23 @@
     },
     {
       "rank": 4,
+      "nick": "zateynik_loks",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2877,
+      "earned_stream": 1498,
+      "stream_earned": 1498,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 5,
       "nick": "Яна_Сововна",
       "tier": 0,
       "officer_tier": 0,
@@ -153,7 +170,7 @@
       "valor_title": ""
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -163,23 +180,6 @@
       "balance": 2796,
       "earned_stream": 1416,
       "stream_earned": 1416,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 6,
-      "nick": "zateynik_loks",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2629,
-      "earned_stream": 1250,
-      "stream_earned": 1250,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
