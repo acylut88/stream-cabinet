@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:19:00.350222+00:00",
+  "updated_at": "2026-12-16T21:20:04.319676+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,12 +9,12 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 1848,
+    "boss_hp": 1663,
     "boss_hp_max": 10000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 8152,
+    "total_damage": 8337,
     "participants": 6,
     "kills": 0,
     "leaders": [
@@ -35,9 +35,9 @@
       {
         "rank": 3,
         "nick": "Иван Холодов#3423245",
-        "damage": 1637,
-        "shots": 8,
-        "ap": 1637
+        "damage": 1822,
+        "shots": 9,
+        "ap": 1822
       },
       {
         "rank": 4,
@@ -105,9 +105,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 1637,
-      "earned_stream": 1637,
-      "stream_earned": 1637,
+      "balance": 1822,
+      "earned_stream": 1822,
+      "stream_earned": 1822,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
