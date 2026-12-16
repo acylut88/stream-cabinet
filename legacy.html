@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Рейд — кабинет стрима</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0d;
+      --card: #121214;
+      --border: #27272a;
+      --text: #e8e8ea;
+      --muted: #a1a1aa;
+      --red: #e0453f;
+      --red-track: #26262b;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 32px;
+    }
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .title {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .legacy-link {
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .legacy-link:hover { color: var(--text); border-color: #3a3a3f; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .card-title {
+      margin: 0 0 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .boss-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .boss-name {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    .boss-no {
+      color: var(--muted);
+      font-size: 13px;
+      margin-left: 8px;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    }
+    .boss-hp-text {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 18px;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .boss-hp-text .muted { color: var(--muted); font-weight: 400; }
+    .hp-bar {
+      width: 100%;
+      height: 14px;
+      background: var(--red-track);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .hp-fill {
+      height: 100%;
+      background: var(--red);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+    .hp-meta {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .metric {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      min-width: 0;
+    }
+    .metric-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .metric-value {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 420px;
+    }
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 12px;
+    }
+    tbody tr:hover { background: #18181b; }
+    .num {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+    th.num { text-align: right; }
+    .nick { font-weight: 500; }
+    .skeleton {
+      height: 12px;
+      background: #1c1c20;
+      border-radius: 4px;
+      width: 100%;
+      max-width: 160px;
+    }
+    .skeleton.short { max-width: 48px; margin-left: auto; }
+    .empty {
+      color: var(--muted);
+      padding: 18px 8px;
+      text-align: center;
+      font-size: 13px;
+    }
+    .error-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px;
+      border: 1px solid #5a1f1d;
+      background: #1a1212;
+      color: #f2b8b5;
+      border-radius: 6px;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+    .error-banner[hidden] { display: none !important; }
+    .btn-retry {
+      background: transparent;
+      color: #f2b8b5;
+      border: 1px solid #7a2e2b;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-retry:hover { border-color: #a13a36; color: #fff; }
+    .footer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    @media (max-width: 640px) {
+      .metrics { grid-template-columns: 1fr; }
+      .metric-value { font-size: 22px; }
+      .boss-hp-text { font-size: 16px; }
+      .title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body data-page="raid">
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1 class="title">РЕЙД</h1>
+        <p class="subtitle">Публичная сводка стрима</p>
+      </div>
+      <a class="legacy-link" href="legacy.html">Старый кабинет</a>
+    </div>
+
+    <div id="raid-error" class="error-banner" hidden>
+      <span id="raid-error-text">Не удалось загрузить данные рейда.</span>
+      <button id="raid-retry" class="btn-retry" type="button">Повторить</button>
+    </div>
+
+    <section class="card" aria-labelledby="boss-title">
+      <div class="boss-head">
+        <div>
+          <h2 class="boss-name" id="boss-title">
+            <span id="boss-name">Босс</span>
+            <span class="boss-no" id="boss-no">#1</span>
+          </h2>
+        </div>
+        <div class="boss-hp-text" id="boss-hp-text">
+          <span id="boss-hp">0</span>
+          <span class="muted"> / </span>
+          <span id="boss-hp-max" class="muted">0</span>
+        </div>
+      </div>
+      <div class="hp-bar" role="meter" aria-label="Прочность босса" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="hp-fill" id="boss-hp-fill"></div>
+      </div>
+      <div class="hp-meta">
+        <span id="boss-status">Загрузка...</span>
+        <span id="boss-stream" class="mono"></span>
+      </div>
+    </section>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="metric-label">Урон за стрим</div>
+        <div class="metric-value" id="metric-damage">0</div>
+      </div>
+      <div class="metric">
+        <div class="metric-label">Участников</div>
+        <div class="metric-value" id="metric-participants">0</div>
+      </div>
+      <div class="metric">
+        <div class="metric-label">Убито боссов</div>
+        <div class="metric-value" id="metric-kills">0</div>
+      </div>
+    </div>
+
+    <section class="card" aria-labelledby="raid-table-title">
+      <h2 class="card-title" id="raid-table-title">Урон по боссу</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="num" style="width:48px">#</th>
+              <th>Ник</th>
+              <th class="num">Урон</th>
+              <th class="num">Выстрелы</th>
+              <th class="num">АП за рейд</th>
+            </tr>
+          </thead>
+          <tbody id="raid-tbody">
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="raid-empty" class="empty" hidden>Пока никто не стрелял</div>
+    </section>
+
+    <div id="players-error" class="error-banner" hidden>
+      <span id="players-error-text">Не удалось загрузить общий топ.</span>
+      <button id="players-retry" class="btn-retry" type="button">Повторить</button>
+    </div>
+
+    <section class="card" aria-labelledby="players-table-title">
+      <h2 class="card-title" id="players-table-title">Общий топ кабинета</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="num" style="width:48px">#</th>
+              <th>Ник</th>
+              <th class="num">АП за стрим</th>
+              <th class="num">Баланс</th>
+            </tr>
+          </thead>
+          <tbody id="players-tbody">
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="players-empty" class="empty" hidden>Пока нет данных по зрителям</div>
+    </section>
+
+    <div class="footer">
+      Обновлено: <span id="updated-at" class="mono">—</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var SUMMARY_URL = "summary.json";
+      var REFRESH_MS = 20000;
+
+      var raidError = document.getElementById("raid-error");
+      var raidErrorText = document.getElementById("raid-error-text");
+      var raidRetry = document.getElementById("raid-retry");
+      var playersError = document.getElementById("players-error");
+      var playersErrorText = document.getElementById("players-error-text");
+      var playersRetry = document.getElementById("players-retry");
+
+      var bossNameEl = document.getElementById("boss-name");
+      var bossNoEl = document.getElementById("boss-no");
+      var bossHpEl = document.getElementById("boss-hp");
+      var bossHpMaxEl = document.getElementById("boss-hp-max");
+      var bossHpFillEl = document.getElementById("boss-hp-fill");
+      var bossStatusEl = document.getElementById("boss-status");
+      var bossStreamEl = document.getElementById("boss-stream");
+
+      var metricDamageEl = document.getElementById("metric-damage");
+      var metricParticipantsEl = document.getElementById("metric-participants");
+      var metricKillsEl = document.getElementById("metric-kills");
+
+      var raidTbody = document.getElementById("raid-tbody");
+      var raidEmpty = document.getElementById("raid-empty");
+      var playersTbody = document.getElementById("players-tbody");
+      var playersEmpty = document.getElementById("players-empty");
+      var updatedAtEl = document.getElementById("updated-at");
+
+      var raidLoadedOnce = false;
+      var playersLoadedOnce = false;
+
+      function asInt(value, fallback) {
+        var n = Number(value);
+        return Number.isFinite(n) ? Math.trunc(n) : (fallback || 0);
+      }
+
+      function text(value, fallback) {
+        if (value === null || value === undefined) return fallback || "";
+        return String(value);
+      }
+
+      function formatUpdatedAt(value) {
+        if (!value) return "—";
+        var d = new Date(value);
+        if (Number.isNaN(d.getTime())) return String(value);
+        return d.toLocaleString("ru-RU");
+      }
+
+      function showError(el, textEl, message) {
+        textEl.textContent = message;
+        el.hidden = false;
+      }
+
+      function hideError(el) {
+        el.hidden = true;
+      }
+
+      function skeletonRows(cols, rows) {
+        var html = "";
+        for (var i = 0; i < rows; i += 1) {
+          html += "<tr>";
+          for (var j = 0; j < cols; j += 1) {
+            var cls = (j === 0 || j >= 2) ? "skeleton short" : "skeleton";
+            html += '<td><div class="' + cls + '"></div></td>';
+          }
+          html += "</tr>";
+        }
+        return html;
+      }
+
+      function renderRaid(raid) {
+        var data = raid && typeof raid === "object" ? raid : null;
+        var active = !!(data && data.active);
+        var leaders = (data && Array.isArray(data.leaders)) ? data.leaders : [];
+
+        var bossHp = active ? asInt(data.boss_hp, 0) : 0;
+        var bossHpMax = active ? asInt(data.boss_hp_max, 0) : 0;
+        var bossNo = active ? asInt(data.boss_no, 1) : 1;
+        var training = !!(data && data.training);
+        var status = active ? text(data.status, "alive") : "inactive";
+
+        bossNameEl.textContent = training ? "Тренировочный босс" : "Босс";
+        bossNoEl.textContent = "#" + String(bossNo || 1);
+        bossHpEl.textContent = String(bossHp);
+        bossHpMaxEl.textContent = String(bossHpMax);
+
+        var pct = 0;
+        if (bossHpMax > 0) {
+          pct = Math.max(0, Math.min(100, (bossHp / bossHpMax) * 100));
+        }
+        bossHpFillEl.style.width = pct.toFixed(2) + "%";
+        bossHpFillEl.parentNode.setAttribute("aria-valuenow", String(Math.round(pct)));
+
+        if (!active) {
+          bossStatusEl.textContent = "Рейд не идёт";
+        } else if (status === "dead") {
+          bossStatusEl.textContent = "Босс повержен";
+        } else {
+          bossStatusEl.textContent = "Бой идёт";
+        }
+
+        var streamId = data && data.stream_id !== undefined && data.stream_id !== null ? data.stream_id : null;
+        bossStreamEl.textContent = streamId !== null ? ("стрим #" + String(streamId)) : "";
+
+        metricDamageEl.textContent = String(active ? asInt(data.total_damage, 0) : 0);
+        metricParticipantsEl.textContent = String(active ? asInt(data.participants, 0) : 0);
+        metricKillsEl.textContent = String(active ? asInt(data.kills, 0) : 0);
+
+        if (!active || leaders.length === 0) {
+          raidTbody.innerHTML = "";
+          raidEmpty.textContent = active ? "Пока никто не стрелял" : "Рейд не идёт";
+          raidEmpty.hidden = false;
+          return;
+        }
+
+        raidEmpty.hidden = true;
+        var rows = "";
+        for (var i = 0; i < leaders.length; i += 1) {
+          var item = leaders[i] || {};
+          rows += "<tr>" +
+            '<td class="num">' + String(asInt(item.rank, i + 1)) + "</td>" +
+            '<td class="nick">' + escapeHtml(text(item.nick, "")) + "</td>" +
+            '<td class="num">' + String(asInt(item.damage, 0)) + "</td>" +
+            '<td class="num">' + String(asInt(item.shots, 0)) + "</td>" +
+            '<td class="num">' + String(asInt(item.ap, 0)) + "</td>" +
+            "</tr>";
+        }
+        raidTbody.innerHTML = rows;
+      }
+
+      function renderPlayers(players) {
+        var list = Array.isArray(players) ? players : [];
+        if (list.length === 0) {
+          playersTbody.innerHTML = "";
+          playersEmpty.hidden = false;
+          return;
+        }
+        playersEmpty.hidden = true;
+        var rows = "";
+        for (var i = 0; i < list.length; i += 1) {
+          var p = list[i] || {};
+          var earned = p.stream_earned !== undefined ? p.stream_earned : p.earned_stream;
+          rows += "<tr>" +
+            '<td class="num">' + String(asInt(p.rank, i + 1)) + "</td>" +
+            '<td class="nick">' + escapeHtml(text(p.nick, "")) + "</td>" +
+            '<td class="num">' + String(asInt(earned, 0)) + "</td>" +
+            '<td class="num">' + String(asInt(p.balance, 0)) + "</td>" +
+            "</tr>";
+        }
+        playersTbody.innerHTML = rows;
+      }
+
+      function escapeHtml(value) {
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function setRaidLoading() {
+        if (!raidLoadedOnce) {
+          raidTbody.innerHTML = skeletonRows(5, 3);
+          raidEmpty.hidden = true;
+        }
+      }
+
+      function setPlayersLoading() {
+        if (!playersLoadedOnce) {
+          playersTbody.innerHTML = skeletonRows(4, 3);
+          playersEmpty.hidden = true;
+        }
+      }
+
+      function loadSummary() {
+        setRaidLoading();
+        setPlayersLoading();
+        hideError(raidError);
+        hideError(playersError);
+
+        return fetch('summary.json', { cache: 'no-store' })
+          .then(function (resp) {
+            if (!resp.ok) {
+              throw new Error("HTTP " + resp.status);
+            }
+            return resp.json();
+          })
+          .then(function (payload) {
+            var data = payload && typeof payload === "object" ? payload : {};
+
+            try {
+              renderRaid(data.raid);
+              raidLoadedOnce = true;
+            } catch (_raidErr) {
+              showError(raidError, raidErrorText, "Не удалось показать данные рейда.");
+            }
+
+            try {
+              renderPlayers(data.players);
+              playersLoadedOnce = true;
+            } catch (_playersErr) {
+              showError(playersError, playersErrorText, "Не удалось показать общий топ.");
+            }
+
+            updatedAtEl.textContent = formatUpdatedAt(data.updated_at);
+            hideError(raidError);
+            hideError(playersError);
+          })
+          .catch(function () {
+            if (!raidLoadedOnce) {
+              raidTbody.innerHTML = "";
+              raidEmpty.hidden = true;
+              showError(raidError, raidErrorText, "Не удалось загрузить данные рейда.");
+            } else {
+              showError(raidError, raidErrorText, "Не удалось обновить данные рейда.");
+            }
+
+            if (!playersLoadedOnce) {
+              playersTbody.innerHTML = "";
+              playersEmpty.hidden = true;
+              showError(playersError, playersErrorText, "Не удалось загрузить общий топ.");
+            } else {
+              showError(playersError, playersErrorText, "Не удалось обновить общий топ.");
+            }
+          });
+      }
+
+      raidRetry.addEventListener("click", function () { loadSummary(); });
+      playersRetry.addEventListener("click", function () { loadSummary(); });
+
+      loadSummary();
+      setInterval(loadSummary, REFRESH_MS);
+    })();
+  </script>
+</body>
+</html>
