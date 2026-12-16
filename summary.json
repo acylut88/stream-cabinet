@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:13:33.946036+00:00",
+  "updated_at": "2026-12-16T11:14:38.045416+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 1,
@@ -9,14 +9,14 @@
   "raid": {
     "active": true,
     "stream_id": 1,
-    "boss_hp": 121,
+    "boss_hp": 10000,
     "boss_hp_max": 10000,
-    "boss_no": 1,
-    "training": false,
+    "boss_no": 2,
+    "training": true,
     "status": "alive",
-    "total_damage": 9879,
+    "total_damage": 10099,
     "participants": 11,
-    "kills": 0,
+    "kills": 1,
     "leaders": [
       {
         "rank": 1,
@@ -91,9 +91,9 @@
       {
         "rank": 11,
         "nick": "Acylut Games",
-        "damage": 356,
-        "shots": 2,
-        "ap": 356
+        "damage": 576,
+        "shots": 3,
+        "ap": 576
       }
     ]
   },
@@ -276,9 +276,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 356,
-      "earned_stream": 356,
-      "stream_earned": 356,
+      "balance": 576,
+      "earned_stream": 576,
+      "stream_earned": 576,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
