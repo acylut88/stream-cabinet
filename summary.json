@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:21:38.646736+00:00",
+  "updated_at": "2026-12-16T15:22:42.822180+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -14,7 +14,7 @@
     "boss_no": 2,
     "training": true,
     "status": "dead",
-    "total_damage": 20865,
+    "total_damage": 21134,
     "participants": 10,
     "kills": 1,
     "leaders": [
@@ -48,24 +48,24 @@
       },
       {
         "rank": 5,
+        "nick": "SERAGA_KYBALDA",
+        "damage": 2418,
+        "shots": 10,
+        "ap": 2418
+      },
+      {
+        "rank": 6,
         "nick": "TestUser40",
         "damage": 2402,
         "shots": 10,
         "ap": 2402
       },
       {
-        "rank": 6,
+        "rank": 7,
         "nick": "Jacky Raiden69",
         "damage": 2243,
         "shots": 9,
         "ap": 2243
-      },
-      {
-        "rank": 7,
-        "nick": "SERAGA_KYBALDA",
-        "damage": 2149,
-        "shots": 9,
-        "ap": 2149
       },
       {
         "rank": 8,
@@ -161,6 +161,23 @@
     },
     {
       "rank": 5,
+      "nick": "SERAGA_KYBALDA",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 3798,
+      "earned_stream": 2418,
+      "stream_earned": 2418,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": ""
+    },
+    {
+      "rank": 6,
       "nick": "TestUser40",
       "tier": 0,
       "officer_tier": 0,
@@ -177,7 +194,7 @@
       "valor_title": ""
     },
     {
-      "rank": 6,
+      "rank": 7,
       "nick": "Jacky Raiden69",
       "tier": 0,
       "officer_tier": 0,
@@ -187,23 +204,6 @@
       "balance": 3683,
       "earned_stream": 2243,
       "stream_earned": 2243,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": ""
-    },
-    {
-      "rank": 7,
-      "nick": "SERAGA_KYBALDA",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 3529,
-      "earned_stream": 2149,
-      "stream_earned": 2149,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
