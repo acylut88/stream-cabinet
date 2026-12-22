@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>РЕЙД: правила и формула</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0d;
+      --card: #121214;
+      --border: #27272a;
+      --text: #e8e8ea;
+      --muted: #a1a1aa;
+      --red: #e0453f;
+      --red-track: #26262b;
+      --radius: 8px;
+      --yellow: #facc15;
+      --orange: #fb923c;
+      --green: #4ade80;
+      --blue: #60a5fa;
+      --crit: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 32px;
+    }
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .title {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 720px;
+    }
+    .legacy-link {
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .legacy-link:hover { color: var(--text); border-color: #3a3a3f; }
+    .legacy-link.info-link {
+      color: #bfdbfe;
+      border-color: rgba(96, 165, 250, 0.35);
+      background: rgba(96, 165, 250, 0.08);
+    }
+    .legacy-link.info-link:hover {
+      color: #eff6ff;
+      border-color: rgba(96, 165, 250, 0.65);
+      background: rgba(96, 165, 250, 0.14);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+      scroll-margin-top: 16px;
+    }
+    .card-title {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    #about-title { color: var(--blue); }
+    #formula-title { color: #f0b4b1; }
+    #level-title { color: var(--green); }
+    #crit-title { color: var(--crit); }
+    #officer-title { color: var(--yellow); }
+    #bosses-title { color: var(--blue); }
+    .hl-yellow { color: var(--yellow); font-weight: 600; }
+    .hl-orange { color: var(--orange); font-weight: 600; }
+    .hl-green { color: var(--green); font-weight: 600; }
+    .hl-blue { color: var(--blue); font-weight: 600; }
+    .hl-red { color: var(--crit); font-weight: 600; }
+    .underline { text-decoration: underline; text-underline-offset: 3px; }
+    .lead {
+      margin: 0;
+      font-size: 15px;
+      color: var(--text);
+    }
+    .muted { color: var(--muted); }
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--text);
+    }
+    li { margin: 6px 0; }
+    .formula {
+      margin: 10px 0 12px;
+      padding: 14px 16px;
+      background: #18181b;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 14px;
+      line-height: 1.7;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+    .formula .accent { color: #f0b4b1; font-weight: 500; }
+    .formula .f-level { color: var(--green); }
+    .formula .f-green { color: var(--green); font-weight: 600; }
+    .formula .f-crit { color: var(--crit); font-weight: 600; }
+    .formula .f-officer { color: var(--yellow); font-weight: 600; }
+    .formula .f-ap { color: var(--blue); font-weight: 600; }
+    .formula a { color: inherit; text-decoration: underline; text-decoration-style: dashed; text-underline-offset: 3px; cursor: pointer; }
+    .formula a:hover { filter: brightness(1.15); }
+    html { scroll-behavior: smooth; }
+    .note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .mini {
+      background: #101012;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px;
+    }
+    .mini-label {
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 6px;
+    }
+    .mini-label.c-level { color: var(--green); }
+    .mini-label.c-crit { color: var(--crit); }
+    .mini-label.c-officer { color: var(--yellow); }
+    .mini-label.c-ap { color: var(--blue); }
+    .mini-value {
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    details {
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #101012;
+    }
+    details > summary {
+      cursor: pointer;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+      user-select: none;
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker { display: none; }
+    details > summary::before {
+      content: "▸";
+      display: inline-block;
+      width: 14px;
+      margin-right: 6px;
+      color: #71717a;
+      font-size: 11px;
+    }
+    details[open] > summary::before { content: "▾"; }
+    details > summary:hover { color: var(--text); }
+    details[open] > summary {
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+    }
+    .details-body {
+      padding: 12px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 320px;
+    }
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 500;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: #18181b; }
+    .num {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+    th.num { text-align: right; }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      background: #18181b;
+      white-space: nowrap;
+    }
+    .tiers {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .tier {
+      background: #18181b;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px;
+    }
+    .tier-range {
+      font-size: 12px;
+      color: var(--orange);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .tier-value {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--yellow);
+    }
+    .tier-note {
+      margin-top: 4px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .example {
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    .example + .example {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    .example-title {
+      font-weight: 600;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+    .example .mono { color: #f0f0f2; }
+    @media (max-width: 720px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .tiers { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .title { font-size: 24px; }
+      .formula { font-size: 13px; padding: 12px; }
+      .tier-value { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1 class="title">РЕЙД: правила и формула</h1>
+        <p class="subtitle">Коротко о том, как работает рейд, от чего зависит урон и зачем нужны уровень, крит и офицерские жетоны.</p>
+      </div>
+      <a class="legacy-link info-link" href="index.html">Кабинет</a>
+    </div>
+
+    <section class="card" aria-labelledby="about-title">
+      <h2 class="card-title" id="about-title">Что такое рейд</h2>
+      <p class="lead">Рейд — это общий бой чата с боссом во время стрима.</p>
+      <ul>
+        <li>Активируй VK-награду <strong>«Выстрел по боссу»</strong> — и ты наносишь урон боссу.</li>
+        <li>Один выстрел = одна активация награды. Ориентир по кулдауну VK — около <span class="mono">15 минут</span>.</li>
+        <li>Твой урон за выстрел превращается в <strong class="hl-blue">АП</strong> (Аукцион/Ацилут Поинты): <span class="mono">АП = Урон</span>. Капы АП в рейде нет.</li>
+        <li>Рейд идёт до конца стрима или до победы над супербоссом.</li>
+        <li>За рейд встречается <strong>4 босса</strong>: три обычных и супербосс. После победы над супербоссом рейд завершается до конца стрима.</li>
+        <li>Здоровье боссов зависит от числа зрителей и длительности стрима. Стример может корректировать его вручную.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="formula-title">
+      <h2 class="card-title" id="formula-title">Формула урона</h2>
+      <p>Урон каждого выстрела считается по одной формуле:</p>
+      <div class="formula"><span class="accent">Урон = (<a class="f-ap" href="#base-title">база</a> + <a href="#series-title">усилители</a>) × <a class="f-crit" href="#crit-title">крит</a> × <a class="f-officer" href="#officer-title">офицерский бонус</a></span>
+<a href="#series-title">Усилители</a> = <a class="f-ap" href="#base-title">база</a> × (<a class="f-green" href="#series-title">серия</a> + <a class="f-green" href="#referral-title">рефералка</a> + <a class="f-green" href="#level-title">5% × уровень</a>) / 100
+<span class="f-ap">АП</span> (Аукцион/Ацилут Поинты) = Урон</div>
+      <div class="grid-2">
+        <div class="mini" id="base-title">
+          <div class="mini-label">База</div>
+          <div class="mini-value">Случайное число <span class="mono">160–240</span>, в среднем <span class="mono">200</span>.</div>
+        </div>
+        <div class="mini">
+          <div class="mini-label">Усилители</div>
+          <div class="mini-value"><span class="mono hl-orange">Серия</span> — бонус за вклад по боссам в стриме: до <span class="mono">+50%</span> (подробности ниже). <span class="mono hl-blue">Рефералка</span> — пассивный бонус за активных друзей: до <span class="mono">+25%</span> (подробности ниже). <span class="mono hl-green">Уровень</span> — <span class="mono">+5%</span> за каждый уровень (до <span class="mono">+250%</span> на 50 ур.).</div>
+        </div>
+        <div class="mini">
+          <div class="mini-label c-crit">Крит</div>
+          <div class="mini-value">Множит <strong>базу и усилители</strong>, но <strong class="hl-red">не</strong> офицерский бонус.</div>
+        </div>
+        <div class="mini">
+          <div class="mini-label c-officer">Офицерский бонус</div>
+          <div class="mini-value">Только для <span class="hl-yellow">офицеров</span> и только по <span class="hl-orange">жетонам</span>. Без жетонов бонуса нет.</div>
+        </div>
+      </div>
+      <p class="note">Выстрел, который поднял уровень, считается по старому уровню.</p>
+
+      <details>
+        <summary>Пример расчёта</summary>
+        <div class="details-body">
+          <div class="example">
+            <div class="example-title">Обычный зритель, 20 уровень</div>
+            <div>Серия <span class="mono">30%</span>, рефералка <span class="mono">10%</span>, уровень <span class="mono">20</span> даёт <span class="mono">+100%</span>.</div>
+            <div>База <span class="mono">200</span>, усилители <span class="mono">140%</span> → до крита <span class="mono">200 + 200 × 140% = 480</span>.</div>
+            <div>Крит <span class="mono">16%</span> с множителем <span class="mono">×1.4</span> → <span class="mono">480 × 1.4 = 672</span>.</div>
+          </div>
+          <div class="example">
+            <div class="example-title">Офицер, 28 уровень, 1–3 жетона</div>
+            <div>Уровень <span class="mono">28</span> даёт <span class="mono">+140%</span>, опыт у офицера идёт <span class="mono">×2</span>. Усилители <span class="mono">180%</span> → до крита <span class="mono">200 + 200 × 180% = 560</span>.</div>
+            <div>Офицерский бонус <span class="mono">×1.25</span> (1–3 жетона) → <span class="mono">560 × 1.25 = 700</span>.</div>
+            <div>Крит <span class="mono">20%</span> с множителем <span class="mono">×1.5</span> умножает базу и усилители, но не бонус: <span class="mono">(200 + 360) × 1.5 × 1.25 = 1050</span>.</div>
+            <div>Если жетонов <span class="mono">10+</span> (бонус <span class="mono">×2.0</span>): без крита <span class="mono">1120</span>, с тем же критом <span class="mono">1680</span>.</div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="series-title">
+      <h2 class="card-title" id="series-title" style="color:#fb923c;">Серия боссов</h2>
+      <p><span class="hl-orange">Серия</span> — это бонус к урону за то, что ты участвуешь в убийстве разных боссов за один стрим.</p>
+      <ul>
+        <li>Босс 1: сделай <span class="mono">1+</span> выстрел → <span class="mono hl-orange">+10%</span>.</li>
+        <li>Босс 2: сделай <span class="mono">2+</span> выстрела → ещё <span class="mono hl-orange">+10%</span>.</li>
+        <li>Босс 3: сделай <span class="mono">3+</span> выстрела → ещё <span class="mono hl-orange">+10%</span>.</li>
+        <li>Босс 4 (супербосс): сделай <span class="mono">4+</span> выстрела → ещё <span class="mono hl-orange">+20%</span>.</li>
+      </ul>
+      <p class="note">Максимум серии — <span class="mono hl-orange">+50%</span>. Бонус считается по количеству твоих выстрелов по каждому боссу в текущем стриме.</p>
+      <details>
+        <summary>Пример серии</summary>
+        <div class="details-body">
+          <p class="muted" style="margin-bottom:0;">Ты попал 1 раз по боссу 1, 2 раза по боссу 2 и 3 раза по боссу 3 — серия даёт <span class="mono">10% + 10% + 10% = +30%</span>. Если на супербоссе сделаешь 4+ выстрела, серия станет <span class="mono">+50%</span>.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="referral-title">
+      <h2 class="card-title" id="referral-title" style="color:#60a5fa;">Рефералка</h2>
+      <p><span class="hl-blue">Рефералка</span> даёт бонус к урону и награды за приглашённых друзей.</p>
+      <ul>
+        <li><strong>Как получить код:</strong> твой реферальный код показывается в системе (формат <span class="mono">RC-XXXXXX</span>). Поделись им с другом.</li>
+        <li><strong>Как подключиться:</strong> новый зритель вводит твой код через реферальную награду/команду в чате.</li>
+        <li><strong>Стартовый бонус:</strong> приглашённый сразу получает <span class="mono hl-blue">+200 АП</span> (приветственный бонус).</li>
+        <li><strong>Пассив к урону:</strong> за каждого активного друга <span class="mono hl-blue">+5%</span> к урону в рейде, максимум <span class="mono hl-blue">5 друзей = +25%</span>.</li>
+        <li><strong>Доля с выстрелов:</strong> когда приглашённый стреляет по боссу, ты получаешь долю от его зачтённого АП по цепочке: <span class="mono">15%</span> (1 уровень), <span class="mono">10%</span> (2 уровень), <span class="mono">5%</span> (3 уровень).</li>
+      </ul>
+      <p class="note">«Активный друг» — приглашённый, который уже сделал квалифицирующий выстрел в рейде. Пассивный бонус к урону применяется автоматически в формуле рейда.</p>
+      <details>
+        <summary>Пример рефералки</summary>
+        <div class="details-body">
+          <p class="muted" style="margin-bottom:0;">У тебя 3 активных друга → пассивный бонус к урону <span class="mono">+15%</span>. Если один друг нанёс выстрелом <span class="mono">200 АП</span>, ты получишь <span class="mono">30 АП</span> реферальной доли (15%).</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="level-title">
+      <h2 class="card-title" id="level-title">Уровень</h2>
+      <p>Уровень — от <span class="mono hl-green">0</span> до <span class="mono hl-green">50</span>. Он <strong>пожизненный</strong> и не сбрасывается между стримами.</p>
+      <ul>
+        <li>Каждый выстрел даёт <span class="mono hl-green">1</span> опыт, <span class="hl-yellow">офицеру</span> — <span class="mono hl-yellow">2</span>.</li>
+        <li>Для перехода на уровень <span class="mono">L</span> нужно <span class="mono">L</span> выстрелов. Всего до уровня <span class="mono">L</span>: <span class="mono underline">L × (L + 1) / 2</span>.</li>
+        <li>Бонус к урону: <span class="mono hl-green">+5%</span> за каждый уровень (на 50 уровне — <span class="mono hl-green">+250%</span>).</li>
+      </ul>
+
+      <div class="table-wrap" style="margin-top:12px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Уровень</th>
+              <th class="num">Выстрелов</th>
+              <th class="num">Время (обычный)</th>
+              <th class="num">Выстрелов (офицер)</th>
+              <th class="num">Время (офицер)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono hl-green">10</td><td class="num">55</td><td class="num">13ч 45м</td><td class="num">28</td><td class="num">7ч</td></tr>
+            <tr><td class="mono hl-green">20</td><td class="num">210</td><td class="num">52ч 30м</td><td class="num">105</td><td class="num">26ч 15м</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Время посчитано из расчёта один выстрел раз в 15 минут.</p>
+
+      <details>
+        <summary>Полная таблица уровней (шаг 5)</summary>
+        <div class="details-body">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Уровень</th>
+                  <th class="num">Бонус к урону</th>
+                  <th class="num">Выстрелов (обычный)</th>
+                  <th class="num">Время (обычный)</th>
+                  <th class="num">Выстрелов (офицер)</th>
+                  <th class="num">Время (офицер)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="mono">0</td><td class="num">+0%</td><td class="num">0</td><td class="num">0м</td><td class="num">0</td><td class="num">0м</td></tr>
+                <tr><td class="mono">5</td><td class="num">+25%</td><td class="num">15</td><td class="num">3ч 45м</td><td class="num">8</td><td class="num">2ч</td></tr>
+                <tr><td class="mono">10</td><td class="num">+50%</td><td class="num">55</td><td class="num">13ч 45м</td><td class="num">28</td><td class="num">7ч</td></tr>
+                <tr><td class="mono">15</td><td class="num">+75%</td><td class="num">120</td><td class="num">30ч</td><td class="num">60</td><td class="num">15ч</td></tr>
+                <tr><td class="mono">20</td><td class="num">+100%</td><td class="num">210</td><td class="num">52ч 30м</td><td class="num">105</td><td class="num">26ч 15м</td></tr>
+                <tr><td class="mono">25</td><td class="num">+125%</td><td class="num">325</td><td class="num">81ч 15м</td><td class="num">163</td><td class="num">40ч 45м</td></tr>
+                <tr><td class="mono">30</td><td class="num">+150%</td><td class="num">465</td><td class="num">116ч 15м</td><td class="num">233</td><td class="num">58ч 15м</td></tr>
+                <tr><td class="mono">35</td><td class="num">+175%</td><td class="num">630</td><td class="num">157ч 30м</td><td class="num">315</td><td class="num">78ч 45м</td></tr>
+                <tr><td class="mono">40</td><td class="num">+200%</td><td class="num">820</td><td class="num">205ч</td><td class="num">410</td><td class="num">102ч 30м</td></tr>
+                <tr><td class="mono">45</td><td class="num">+225%</td><td class="num">1 035</td><td class="num">258ч 45м</td><td class="num">518</td><td class="num">129ч 30м</td></tr>
+                <tr><td class="mono">50</td><td class="num">+250%</td><td class="num">1 275</td><td class="num">318ч 45м</td><td class="num">638</td><td class="num">159ч 30м</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="crit-title">
+      <h2 class="card-title" id="crit-title">Крит</h2>
+      <p>С каждым уровнем растёт шанс крита и его множитель. <span class="hl-red">Крит</span> умножает <strong>базу и усилители</strong>.</p>
+      <div class="table-wrap" style="margin-top:12px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Уровень</th>
+              <th class="num">Шанс крита</th>
+              <th class="num">Множитель</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono">0</td><td class="num">1%</td><td class="num">×1.05</td></tr>
+            <tr><td class="mono">10</td><td class="num">8%</td><td class="num">×1.20</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Между вехами действуют последние достигнутые значения.</p>
+
+      <details>
+        <summary>Полная таблица крита (каждые 5 уровней)</summary>
+        <div class="details-body">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Уровень</th>
+                  <th class="num">Шанс крита</th>
+                  <th class="num">Множитель</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="mono">0</td><td class="num">1%</td><td class="num">×1.05</td></tr>
+                <tr><td class="mono">5</td><td class="num">4%</td><td class="num">×1.10</td></tr>
+                <tr><td class="mono">10</td><td class="num">8%</td><td class="num">×1.20</td></tr>
+                <tr><td class="mono">15</td><td class="num">12%</td><td class="num">×1.30</td></tr>
+                <tr><td class="mono">20</td><td class="num">16%</td><td class="num">×1.40</td></tr>
+                <tr><td class="mono">25</td><td class="num">20%</td><td class="num">×1.50</td></tr>
+                <tr><td class="mono">30</td><td class="num">24%</td><td class="num">×1.60</td></tr>
+                <tr><td class="mono">35</td><td class="num">28%</td><td class="num">×1.70</td></tr>
+                <tr><td class="mono">40</td><td class="num">32%</td><td class="num">×1.80</td></tr>
+                <tr><td class="mono">45</td><td class="num">36%</td><td class="num">×1.90</td></tr>
+                <tr><td class="mono">50</td><td class="num">50%</td><td class="num">×2.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="officer-title">
+      <h2 class="card-title" id="officer-title">Офицеры и жетоны</h2>
+      <p><span class="hl-orange">Жетоны</span> дают <span class="hl-yellow">офицерам</span> отдельный бонус к урону. <strong class="hl-orange">1 жетон = 1 стрим</strong>.</p>
+      <ul>
+        <li>На стриме работает <strong>активный жетон</strong>, остальные лежат в сумке.</li>
+        <li>В конце стрима сгорает <span class="mono hl-orange">1</span> жетон (если не сработал щит). Кнопка <strong>«Стоп рейд»</strong> жетоны не списывает.</li>
+        <li><span class="hl-yellow">Офицеры</span> получают <span class="mono hl-yellow">×2</span> опыт и те же <span class="mono hl-green">+5%</span> к урону за уровень.</li>
+        <li>Без <span class="hl-orange">жетонов</span> офицерского бонуса нет.</li>
+        <li>В виджете рейда ник офицера подсвечивается цветом его тира: <span style="color:#facc15;font-weight:600;">1–3</span>, <span style="color:#fb923c;font-weight:600;">4–9</span>, <span style="color:#ff5a3d;font-weight:600;">10+</span>.</li>
+      </ul>
+
+      <div class="tiers">
+        <div class="tier">
+          <div class="tier-range" style="color:#facc15;">1–3 жетона</div>
+          <div class="tier-value" style="color:#facc15;">×1.25</div>
+          <div class="tier-note">бонус к урону</div>
+        </div>
+        <div class="tier">
+          <div class="tier-range" style="color:#fb923c;">4–9 жетонов</div>
+          <div class="tier-value" style="color:#fb923c;">×1.5</div>
+          <div class="tier-note">бонус к урону</div>
+        </div>
+        <div class="tier">
+          <div class="tier-range" style="color:#ff5a3d;">10+ жетонов</div>
+          <div class="tier-value" style="color:#ff5a3d;">×2.0</div>
+          <div class="tier-note">бонус к урону</div>
+        </div>
+      </div>
+
+      <details>
+        <summary>Как считается тир</summary>
+        <div class="details-body">
+          <p>Тир считается по общему числу жетонов и пересчитывается на следующий стрим после списания.</p>
+          <p class="muted" style="margin-bottom:0;">Пример: было 10 жетонов (тир <span class="mono">×2.0</span>) — после стрима останется 9, на следующем стриме будет тир <span class="mono">×1.5</span>.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="card" aria-labelledby="bosses-title">
+      <h2 class="card-title" id="bosses-title">Боссы и АП</h2>
+      <div class="grid-2">
+        <div class="mini">
+          <div class="mini-label">Боссы</div>
+          <div class="mini-value">Всего <span class="mono">4</span> босса: три обычных и супербосс. После победы над супербоссом рейд завершается до конца стрима.</div>
+        </div>
+        <div class="mini">
+          <div class="mini-label">Здоровье</div>
+          <div class="mini-value">HP зависит от числа зрителей и длительности стрима. Стример может менять коэффициент вручную.</div>
+        </div>
+        <div class="mini">
+          <div class="mini-label">Урон и АП</div>
+          <div class="mini-value">Каждый выстрел наносит урон боссу. <span class="mono hl-blue">Урон = АП</span>, капы АП в рейде нет.</div>
+        </div>
+        <div class="mini">
+          <div class="mini-label">Как участвовать</div>
+          <div class="mini-value">Активируй награду <strong>«Выстрел по боссу»</strong> на стриме. Один выстрел — одна активация.</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
