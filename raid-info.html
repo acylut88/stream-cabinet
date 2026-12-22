@@ -334,27 +334,9 @@
     <section class="card" aria-labelledby="formula-title">
       <h2 class="card-title" id="formula-title">Формула урона</h2>
       <p>Урон каждого выстрела считается по одной формуле:</p>
-      <div class="formula"><span class="accent">Урон = (<a class="f-ap" href="#base-title">база</a> + <a href="#series-title">усилители</a>) × <a class="f-crit" href="#crit-title">крит</a> × <a class="f-officer" href="#officer-title">офицерский бонус</a></span>
-<a href="#series-title">Усилители</a> = <a class="f-ap" href="#base-title">база</a> × (<a class="f-green" href="#series-title">серия</a> + <a class="f-green" href="#referral-title">рефералка</a> + <a class="f-green" href="#level-title">5% × уровень</a>) / 100
+      <div class="formula"><span class="accent">Урон = (<span class="f-ap">база</span> + <a href="#series-title">усилители</a>) × <a class="f-crit" href="#crit-title">крит</a> × <a class="f-officer" href="#officer-title">офицерский бонус</a></span>
+<a href="#series-title">Усилители</a> = <span class="f-ap">база</span> × (<a class="f-green" href="#series-title">серия Боссов</a> + <a class="f-green" href="#referral-title">рефералка</a> + <a class="f-green" href="#level-title">5% × уровень</a>) / 100
 <span class="f-ap">АП</span> (Аукцион/Ацилут Поинты) = Урон</div>
-      <div class="grid-2">
-        <div class="mini" id="base-title">
-          <div class="mini-label">База</div>
-          <div class="mini-value">Случайное число <span class="mono">160–240</span>, в среднем <span class="mono">200</span>.</div>
-        </div>
-        <div class="mini">
-          <div class="mini-label">Усилители</div>
-          <div class="mini-value"><span class="mono hl-orange">Серия</span> — бонус за вклад по боссам в стриме: до <span class="mono">+50%</span> (подробности ниже). <span class="mono hl-blue">Рефералка</span> — пассивный бонус за активных друзей: до <span class="mono">+25%</span> (подробности ниже). <span class="mono hl-green">Уровень</span> — <span class="mono">+5%</span> за каждый уровень (до <span class="mono">+250%</span> на 50 ур.).</div>
-        </div>
-        <div class="mini">
-          <div class="mini-label c-crit">Крит</div>
-          <div class="mini-value">Множит <strong>базу и усилители</strong>, но <strong class="hl-red">не</strong> офицерский бонус.</div>
-        </div>
-        <div class="mini">
-          <div class="mini-label c-officer">Офицерский бонус</div>
-          <div class="mini-value">Только для <span class="hl-yellow">офицеров</span> и только по <span class="hl-orange">жетонам</span>. Без жетонов бонуса нет.</div>
-        </div>
-      </div>
       <p class="note">Выстрел, который поднял уровень, считается по старому уровню.</p>
 
       <details>
