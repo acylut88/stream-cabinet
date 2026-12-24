@@ -71,16 +71,6 @@
       white-space: nowrap;
     }
     .legacy-link:hover { color: var(--text); border-color: #3a3a3f; }
-    .legacy-link.info-link {
-      color: #bfdbfe;
-      border-color: rgba(96, 165, 250, 0.35);
-      background: rgba(96, 165, 250, 0.08);
-    }
-    .legacy-link.info-link:hover {
-      color: #eff6ff;
-      border-color: rgba(96, 165, 250, 0.65);
-      background: rgba(96, 165, 250, 0.14);
-    }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -365,7 +355,7 @@
         <p class="subtitle">Публичная сводка стрима</p>
         <p class="freshness" id="freshness">Данные на <span id="updated-at" class="mono">—</span></p>
       </div>
-      <a class="legacy-link info-link" href="raid-info.html">Правила рейда</a>
+      <a class="legacy-link" href="legacy.html">Старый кабинет</a>
     </div>
 
     <div id="raid-error" class="error-banner" hidden>
@@ -467,27 +457,6 @@
             <div class="p-value" id="p-raid-ap"></div>
           </div>
         </div>
-        <div id="p-referral-block" style="margin-top:12px; padding-top:12px; border-top:1px solid var(--border);">
-          <div class="p-label" style="margin-bottom:8px; text-transform:uppercase; letter-spacing:0.04em;">Рефералка</div>
-          <div class="profile-grid">
-            <div class="p-item">
-              <div class="p-label">Реф-код</div>
-              <div class="p-value text mono" id="p-ref-code">-</div>
-            </div>
-            <div class="p-item">
-              <div class="p-label">Друзья / активные</div>
-              <div class="p-value" id="p-ref-friends">0 / 0</div>
-            </div>
-            <div class="p-item">
-              <div class="p-label">Заработано с рефки</div>
-              <div class="p-value" id="p-ref-earned">0</div>
-            </div>
-            <div class="p-item">
-              <div class="p-label">Пассив к урону</div>
-              <div class="p-value" id="p-ref-passive">+0%</div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -586,10 +555,6 @@
       var pShots = document.getElementById("p-shots");
       var pDamage = document.getElementById("p-damage");
       var pRaidAp = document.getElementById("p-raid-ap");
-      var pRefCode = document.getElementById("p-ref-code");
-      var pRefFriends = document.getElementById("p-ref-friends");
-      var pRefEarned = document.getElementById("p-ref-earned");
-      var pRefPassive = document.getElementById("p-ref-passive");
 
       var raidTbody = document.getElementById("raid-tbody");
       var raidEmpty = document.getElementById("raid-empty");
@@ -673,41 +638,15 @@
         return text(value, "").trim().toLowerCase();
       }
 
-      function normalizeReferralCode(value) {
-        return text(value, "").trim().toUpperCase().replace(/[-\s#]/g, "");
-      }
-
-      function isReferralQuery(raw) {
-        var normalized = normalizeReferralCode(raw);
-        return normalized.indexOf("RC") === 0 && normalized.length >= 3;
-      }
-
       function getQuery() {
         return searchInput.value.trim().toLowerCase();
       }
 
-      function getReferralQuery() {
-        return normalizeReferralCode(searchInput.value);
-      }
-
-      function matchesPlayerQuery(player, q, rawQuery) {
-        var nick = normalizeNick(player && player.nick);
-        if (!q) return true;
-        if (nick.indexOf(q) !== -1) return true;
-        if (isReferralQuery(rawQuery)) {
-          var code = normalizeReferralCode(player && player.referral_code);
-          var rq = normalizeReferralCode(rawQuery);
-          return !!code && (code === rq || code.indexOf(rq) === 0);
-        }
-        return false;
-      }
-
       function getFilteredPlayers(players, q) {
         var list = Array.isArray(players) ? players : [];
-        var rawQuery = searchInput.value.trim();
         if (!q) return list;
         return list.filter(function (p) {
-          return matchesPlayerQuery(p, q, rawQuery);
+          return normalizeNick(p && p.nick).indexOf(q) !== -1;
         });
       }
 
@@ -721,38 +660,19 @@
 
       function findBestPlayer(players, q) {
         var list = Array.isArray(players) ? players : [];
-        var rawQuery = searchInput.value.trim();
         if (!q) return null;
-        if (isReferralQuery(rawQuery)) {
-          var rq = normalizeReferralCode(rawQuery);
-          var exactCode = null;
-          var partialCode = null;
-          for (var i = 0; i < list.length; i += 1) {
-            var p = list[i] || {};
-            var code = normalizeReferralCode(p.referral_code);
-            if (!code) continue;
-            if (code === rq) {
-              exactCode = p;
-              break;
-            }
-            if (!partialCode && code.indexOf(rq) === 0) {
-              partialCode = p;
-            }
-          }
-          if (exactCode || partialCode) return exactCode || partialCode;
-        }
         var exact = null;
         var partial = null;
-        for (var j = 0; j < list.length; j += 1) {
-          var p2 = list[j] || {};
-          var nick = normalizeNick(p2.nick);
+        for (var i = 0; i < list.length; i += 1) {
+          var p = list[i] || {};
+          var nick = normalizeNick(p.nick);
           if (!nick) continue;
           if (nick === q) {
-            exact = p2;
+            exact = p;
             break;
           }
           if (!partial && nick.indexOf(q) !== -1) {
-            partial = p2;
+            partial = p;
           }
         }
         return exact || partial;
@@ -821,16 +741,6 @@
         pShots.textContent = fmtInt(shots);
         pDamage.textContent = fmtInt(damage);
         pRaidAp.textContent = fmtInt(raidAp);
-
-        var refCode = text(player.referral_code, "").trim();
-        var refTotal = asInt(player.referral_friends_total, 0);
-        var refActive = asInt(player.referral_friends_active, 0);
-        var refEarned = asInt(player.referral_earned_ap, 0);
-        var refPassive = asInt(player.referral_passive_damage_pct, 0);
-        pRefCode.textContent = refCode || "-";
-        pRefFriends.textContent = fmtInt(refTotal) + " / " + fmtInt(refActive);
-        pRefEarned.textContent = fmtInt(refEarned);
-        pRefPassive.textContent = "+" + fmtInt(refPassive) + "%";
       }
 
       function renderRaid(raid) {
@@ -1032,12 +942,6 @@
       playersRetry.addEventListener("click", function () { loadSummary(); });
       searchInput.addEventListener("input", onSearchInput);
       searchClearBtn.addEventListener("click", clearSearch);
-
-      var params = new URLSearchParams(window.location.search || "");
-      var codeParam = params.get("code");
-      if (codeParam) {
-        searchInput.value = text(codeParam, "").trim();
-      }
 
       renderAll();
       loadSummary();
