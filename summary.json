@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:54:37.824497+00:00",
+  "updated_at": "2026-12-24T18:55:37.834237+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,7 +9,7 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 3500,
+    "boss_hp": 4000,
     "boss_hp_max": 4000,
     "boss_no": 1,
     "training": false,
