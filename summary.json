@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:11:52.461129+00:00",
+  "updated_at": "2026-12-24T18:12:56.133856+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -13,7 +13,7 @@
     "boss_hp_max": 10000,
     "boss_no": 2,
     "training": true,
-    "status": "dead",
+    "status": "closed",
     "total_damage": 0,
     "participants": 0,
     "kills": 1,
