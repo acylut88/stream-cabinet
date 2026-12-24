@@ -71,6 +71,16 @@
       white-space: nowrap;
     }
     .legacy-link:hover { color: var(--text); border-color: #3a3a3f; }
+    .legacy-link.info-link {
+      color: #bfdbfe;
+      border-color: rgba(96, 165, 250, 0.35);
+      background: rgba(96, 165, 250, 0.08);
+    }
+    .legacy-link.info-link:hover {
+      color: #eff6ff;
+      border-color: rgba(96, 165, 250, 0.65);
+      background: rgba(96, 165, 250, 0.14);
+    }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -291,6 +301,11 @@
     }
     th.num { text-align: right; }
     .nick { font-weight: 500; }
+    .nick.off1 { color: #facc15; }
+    .nick.off2 { color: #fb923c; }
+    .nick.off3 { color: #ff5a3d; }
+    .contract-active { color: #e8e8ea; }
+    .contract-completed { color: #4ade80; font-weight: 500; }
     .skeleton {
       height: 12px;
       background: #1c1c20;
@@ -355,7 +370,7 @@
         <p class="subtitle">Публичная сводка стрима</p>
         <p class="freshness" id="freshness">Данные на <span id="updated-at" class="mono">—</span></p>
       </div>
-      <a class="legacy-link" href="legacy.html">Старый кабинет</a>
+      <a class="legacy-link info-link" href="raid-info.html">Правила рейда</a>
     </div>
 
     <div id="raid-error" class="error-banner" hidden>
@@ -456,27 +471,69 @@
             <div class="p-label">АП за рейд</div>
             <div class="p-value" id="p-raid-ap"></div>
           </div>
+          <div class="p-item">
+            <div class="p-label">Уровень рейда</div>
+            <div class="p-value" id="p-raid-level">-</div>
+          </div>
+          <div class="p-item">
+            <div class="p-label">Лаг от лидера</div>
+            <div class="p-value" id="p-raid-lag">-</div>
+          </div>
+          <div class="p-item">
+            <div class="p-label">Офицер рейда</div>
+            <div class="p-value" id="p-raid-officer">-</div>
+          </div>
+          <div class="p-item">
+            <div class="p-label">Контракт</div>
+            <div class="p-value" id="p-raid-contract">-</div>
+          </div>
+        </div>
+        <div id="p-referral-block" style="margin-top:12px; padding-top:12px; border-top:1px solid var(--border);">
+          <div class="p-label" style="margin-bottom:8px; text-transform:uppercase; letter-spacing:0.04em;">Рефералка</div>
+          <div class="profile-grid">
+            <div class="p-item">
+              <div class="p-label">Реф-код</div>
+              <div class="p-value text mono" id="p-ref-code">-</div>
+            </div>
+            <div class="p-item">
+              <div class="p-label">Друзья / активные</div>
+              <div class="p-value" id="p-ref-friends">0 / 0</div>
+            </div>
+            <div class="p-item">
+              <div class="p-label">Заработано с рефки</div>
+              <div class="p-value" id="p-ref-earned">0</div>
+            </div>
+            <div class="p-item">
+              <div class="p-label">Пассив к урону</div>
+              <div class="p-value" id="p-ref-passive">+0%</div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="card" aria-labelledby="raid-table-title">
-      <h2 class="card-title" id="raid-table-title">Урон по боссу</h2>
+      <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:12px; flex-wrap:wrap;">
+        <h2 class="card-title" id="raid-table-title" style="margin:0;">Урон по боссу</h2>
+        <div class="search-note" style="margin-top:0;">Уровень лидера: <span id="raid-leader-level" class="mono">0</span></div>
+      </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th class="num" style="width:48px">#</th>
               <th>Ник</th>
+              <th class="num">Ур.</th>
               <th class="num">Урон</th>
               <th class="num">Выстрелов</th>
+              <th class="num">Контракт</th>
               <th class="num">АП за рейд</th>
             </tr>
           </thead>
           <tbody id="raid-tbody">
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
-            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
+            <tr><td><div class="skeleton short"></div></td><td><div class="skeleton"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td><td><div class="skeleton short"></div></td></tr>
           </tbody>
         </table>
       </div>
@@ -555,6 +612,15 @@
       var pShots = document.getElementById("p-shots");
       var pDamage = document.getElementById("p-damage");
       var pRaidAp = document.getElementById("p-raid-ap");
+      var pRaidLevel = document.getElementById("p-raid-level");
+      var pRaidLag = document.getElementById("p-raid-lag");
+      var pRaidOfficer = document.getElementById("p-raid-officer");
+      var pRaidContract = document.getElementById("p-raid-contract");
+      var raidLeaderLevelEl = document.getElementById("raid-leader-level");
+      var pRefCode = document.getElementById("p-ref-code");
+      var pRefFriends = document.getElementById("p-ref-friends");
+      var pRefEarned = document.getElementById("p-ref-earned");
+      var pRefPassive = document.getElementById("p-ref-passive");
 
       var raidTbody = document.getElementById("raid-tbody");
       var raidEmpty = document.getElementById("raid-empty");
@@ -634,19 +700,94 @@
           .replace(/'/g, "&#39;");
       }
 
+      function officerClass(badgeCount) {
+        var n = asInt(badgeCount, 0);
+        if (n >= 10) return "off3";
+        if (n >= 4) return "off2";
+        if (n >= 1) return "off1";
+        return "";
+      }
+
+      function formatOfficerTitle(badgeCount, multiplier) {
+        var n = asInt(badgeCount, 0);
+        var mult = Number(multiplier);
+        var multText = Number.isFinite(mult) ? mult.toFixed(2) : "1.00";
+        return "Офицер: " + String(n) + " жет. · ×" + multText;
+      }
+
+      function formatRaidLevel(level, exp) {
+        return fmtInt(level) + " · " + fmtInt(exp) + " exp";
+      }
+
+      function formatRaidLag(lagLevels, lagBonusPct) {
+        var lag = asInt(lagLevels, 0);
+        var pct = asInt(lagBonusPct, 0);
+        if (lag <= 0 && pct <= 0) return "0%";
+        return "+" + fmtInt(pct) + "% (" + fmtInt(lag) + " ур.)";
+      }
+
+      function formatOfficerValue(badgeCount, multiplier) {
+        var n = asInt(badgeCount, 0);
+        var mult = Number(multiplier);
+        if (n <= 0) return "нет";
+        var multText = Number.isFinite(mult) ? mult.toFixed(2) : "1.00";
+        return fmtInt(n) + " жет. · ×" + multText;
+      }
+
+      function formatContract(contract) {
+        if (!contract || typeof contract !== "object") return { text: "—", cls: "" };
+        var status = text(contract.status, "");
+        var done = asInt(contract.shots_done, 0);
+        var target = asInt(contract.target_shots, 0);
+        var bonus = asInt(contract.bonus_percent, 0);
+        if (status === "completed") {
+          return { text: "выполнен · +" + fmtInt(bonus) + "%", cls: "contract-completed" };
+        }
+        if (status === "active") {
+          return { text: fmtInt(done) + "/" + fmtInt(target) + " · +" + fmtInt(bonus) + "%", cls: "contract-active" };
+        }
+        return { text: "—", cls: "" };
+      }
+
       function normalizeNick(value) {
         return text(value, "").trim().toLowerCase();
+      }
+
+      function normalizeReferralCode(value) {
+        return text(value, "").trim().toUpperCase().replace(/[-\s#]/g, "");
+      }
+
+      function isReferralQuery(raw) {
+        var normalized = normalizeReferralCode(raw);
+        return normalized.indexOf("RC") === 0 && normalized.length >= 3;
       }
 
       function getQuery() {
         return searchInput.value.trim().toLowerCase();
       }
 
+      function getReferralQuery() {
+        return normalizeReferralCode(searchInput.value);
+      }
+
+      function matchesPlayerQuery(player, q, rawQuery) {
+        var nick = normalizeNick(player && player.nick);
+        if (!q) return true;
+        if (nick.indexOf(q) !== -1) return true;
+        if (isReferralQuery(rawQuery)) {
+          var code = normalizeReferralCode(player && player.referral_code);
+          var rq = normalizeReferralCode(rawQuery);
+          return !!code && (code === rq || code.indexOf(rq) === 0);
+        }
+        return false;
+      }
+
       function getFilteredPlayers(players, q) {
         var list = Array.isArray(players) ? players : [];
+        var rawQuery = searchInput.value.trim();
         if (!q) return list;
         return list.filter(function (p) {
-          return normalizeNick(p && p.nick).indexOf(q) !== -1;
+          return matchesPlayerQuery(p, q, rawQuery);
         });
       }
 
@@ -660,19 +801,38 @@
 
       function findBestPlayer(players, q) {
         var list = Array.isArray(players) ? players : [];
+        var rawQuery = searchInput.value.trim();
         if (!q) return null;
+        if (isReferralQuery(rawQuery)) {
+          var rq = normalizeReferralCode(rawQuery);
+          var exactCode = null;
+          var partialCode = null;
+          for (var i = 0; i < list.length; i += 1) {
+            var p = list[i] || {};
+            var code = normalizeReferralCode(p.referral_code);
+            if (!code) continue;
+            if (code === rq) {
+              exactCode = p;
+              break;
+            }
+            if (!partialCode && code.indexOf(rq) === 0) {
+              partialCode = p;
+            }
+          }
+          if (exactCode || partialCode) return exactCode || partialCode;
+        }
         var exact = null;
         var partial = null;
-        for (var i = 0; i < list.length; i += 1) {
-          var p = list[i] || {};
-          var nick = normalizeNick(p.nick);
+        for (var j = 0; j < list.length; j += 1) {
+          var p2 = list[j] || {};
+          var nick = normalizeNick(p2.nick);
           if (!nick) continue;
           if (nick === q) {
-            exact = p;
+            exact = p2;
             break;
           }
           if (!partial && nick.indexOf(q) !== -1) {
-            partial = p;
+            partial = p2;
           }
         }
         return exact || partial;
@@ -741,6 +901,29 @@
         pShots.textContent = fmtInt(shots);
         pDamage.textContent = fmtInt(damage);
         pRaidAp.textContent = fmtInt(raidAp);
+
+        var raidLevel = leader ? asInt(leader.level, 0) : 0;
+        var raidExp = leader ? asInt(leader.exp, 0) : 0;
+        var raidLagLevels = leader ? asInt(leader.lag_levels, 0) : 0;
+        var raidLagBonus = leader ? asInt(leader.lag_bonus_pct, 0) : 0;
+        var officerBadges = leader ? asInt(leader.officer_badge_count, 0) : 0;
+        var officerMult = leader ? Number(leader.officer_multiplier) : 1.0;
+        var contractInfo = formatContract(leader ? leader.contract : null);
+        pRaidLevel.textContent = leader ? formatRaidLevel(raidLevel, raidExp) : "-";
+        pRaidLag.textContent = leader ? formatRaidLag(raidLagLevels, raidLagBonus) : "-";
+        pRaidOfficer.textContent = leader ? formatOfficerValue(officerBadges, officerMult) : "-";
+        pRaidContract.textContent = contractInfo.text;
+        pRaidContract.className = "p-value" + (contractInfo.cls ? " " + contractInfo.cls : "");
+
+        var refCode = text(player.referral_code, "").trim();
+        var refTotal = asInt(player.referral_friends_total, 0);
+        var refActive = asInt(player.referral_friends_active, 0);
+        var refEarned = asInt(player.referral_earned_ap, 0);
+        var refPassive = asInt(player.referral_passive_damage_pct, 0);
+        pRefCode.textContent = refCode || "-";
+        pRefFriends.textContent = fmtInt(refTotal) + " / " + fmtInt(refActive);
+        pRefEarned.textContent = fmtInt(refEarned);
+        pRefPassive.textContent = "+" + fmtInt(refPassive) + "%";
       }
 
       function renderRaid(raid) {
@@ -778,6 +961,7 @@
 
         var streamId = data && data.stream_id !== undefined && data.stream_id !== null ? data.stream_id : null;
         bossStreamEl.textContent = streamId !== null ? ("Стрим #" + String(streamId)) : "";
+        raidLeaderLevelEl.textContent = fmtInt(active ? asInt(data.leader_level, 0) : 0);
 
         metricDamageEl.textContent = fmtInt(active ? asInt(data.total_damage, 0) : 0);
         metricParticipantsEl.textContent = fmtInt(active ? asInt(data.participants, 0) : 0);
@@ -801,11 +985,29 @@
         var rows = "";
         for (var i = 0; i < filtered.length; i += 1) {
           var item = filtered[i] || {};
+          var level = asInt(item.level, 0);
+          var lag = asInt(item.lag_levels, 0);
+          var lagPct = asInt(item.lag_bonus_pct, 0);
+          var levelCell = fmtInt(level);
+          if (lag > 0 || lagPct > 0) {
+            levelCell += ' <span class="muted">+' + fmtInt(lagPct) + '%</span>';
+          }
+          var badges = asInt(item.officer_badge_count, 0);
+          var offCls = officerClass(badges);
+          var offTitle = formatOfficerTitle(badges, item.officer_multiplier);
+          var nickCls = "nick" + (offCls ? " " + offCls : "");
+          var nickTitleAttr = offTitle ? ' title="' + escapeHtml(offTitle) + '"' : "";
+          var contractInfo = formatContract(item.contract);
+          var contractCell = contractInfo.cls
+            ? '<span class="' + contractInfo.cls + '">' + escapeHtml(contractInfo.text) + "</span>"
+            : escapeHtml(contractInfo.text);
           rows += "<tr>" +
             '<td class="num">' + fmtInt(asInt(item.rank, i + 1)) + "</td>" +
-            '<td class="nick">' + escapeHtml(text(item.nick, "")) + "</td>" +
+            '<td class="' + nickCls + '"' + nickTitleAttr + '>' + escapeHtml(text(item.nick, "")) + "</td>" +
+            '<td class="num">' + levelCell + "</td>" +
             '<td class="num">' + fmtInt(asInt(item.damage, 0)) + "</td>" +
             '<td class="num">' + fmtInt(asInt(item.shots, 0)) + "</td>" +
+            '<td class="num">' + contractCell + "</td>" +
             '<td class="num">' + fmtInt(asInt(item.ap, 0)) + "</td>" +
             "</tr>";
         }
@@ -856,7 +1058,7 @@
 
       function setRaidLoading() {
         if (!raidLoadedOnce) {
-          raidTbody.innerHTML = skeletonRows(5, 3);
+          raidTbody.innerHTML = skeletonRows(7, 3);
           raidEmpty.hidden = true;
         }
       }
@@ -942,6 +1144,12 @@
       playersRetry.addEventListener("click", function () { loadSummary(); });
       searchInput.addEventListener("input", onSearchInput);
       searchClearBtn.addEventListener("click", clearSearch);
+
+      var params = new URLSearchParams(window.location.search || "");
+      var codeParam = params.get("code");
+      if (codeParam) {
+        searchInput.value = text(codeParam, "").trim();
+      }
 
       renderAll();
       loadSummary();
