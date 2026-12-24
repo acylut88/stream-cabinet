@@ -1,73 +1,23 @@
 {
-  "updated_at": "2026-12-24T18:04:26.669166+00:00",
+  "updated_at": "2026-12-24T18:04:43.792303+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
-    "id": 1,
+    "id": 2,
     "global_cap_bonus": 0,
     "global_cap_max": 450
   },
   "raid": {
     "active": true,
-    "stream_id": 1,
-    "boss_hp": 9001,
+    "stream_id": 2,
+    "boss_hp": 10000,
     "boss_hp_max": 10000,
-    "boss_no": 2,
-    "training": true,
+    "boss_no": 1,
+    "training": false,
     "status": "alive",
-    "total_damage": 11199,
-    "participants": 7,
-    "kills": 1,
-    "leaders": [
-      {
-        "rank": 1,
-        "nick": "ATOMiC__51",
-        "damage": 3009,
-        "shots": 15,
-        "ap": 3009
-      },
-      {
-        "rank": 2,
-        "nick": "NickrooMantCULNK",
-        "damage": 2643,
-        "shots": 13,
-        "ap": 2643
-      },
-      {
-        "rank": 3,
-        "nick": "SERAGA_KYBALDA",
-        "damage": 2337,
-        "shots": 12,
-        "ap": 2337
-      },
-      {
-        "rank": 4,
-        "nick": "Иван Холодов#3423245",
-        "damage": 2200,
-        "shots": 11,
-        "ap": 2200
-      },
-      {
-        "rank": 5,
-        "nick": "3yBc",
-        "damage": 612,
-        "shots": 3,
-        "ap": 612
-      },
-      {
-        "rank": 6,
-        "nick": "Данил М#7480687",
-        "damage": 238,
-        "shots": 1,
-        "ap": 238
-      },
-      {
-        "rank": 7,
-        "nick": "abdubas44",
-        "damage": 160,
-        "shots": 1,
-        "ap": 160
-      }
-    ]
+    "total_damage": 0,
+    "participants": 0,
+    "kills": 0,
+    "leaders": []
   },
   "players": [
     {
@@ -79,8 +29,8 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 3009,
-      "earned_stream": 3009,
-      "stream_earned": 3009,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -96,8 +46,8 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 2643,
-      "earned_stream": 2643,
-      "stream_earned": 2643,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -113,8 +63,8 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 2337,
-      "earned_stream": 2337,
-      "stream_earned": 2337,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -130,8 +80,8 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 2200,
-      "earned_stream": 2200,
-      "stream_earned": 2200,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -147,8 +97,8 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 612,
-      "earned_stream": 612,
-      "stream_earned": 612,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -164,8 +114,8 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 238,
-      "earned_stream": 238,
-      "stream_earned": 238,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -181,8 +131,8 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 160,
-      "earned_stream": 160,
-      "stream_earned": 160,
+      "earned_stream": 0,
+      "stream_earned": 0,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
