@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:02:55.970384+00:00",
+  "updated_at": "2026-12-27T17:04:00.867672+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -9,14 +9,14 @@
   "raid": {
     "active": true,
     "stream_id": 2,
-    "boss_hp": 191,
-    "boss_hp_max": 4000,
-    "boss_no": 1,
+    "boss_hp": 8000,
+    "boss_hp_max": 8000,
+    "boss_no": 2,
     "training": false,
     "status": "alive",
-    "total_damage": 3809,
+    "total_damage": 4175,
     "participants": 6,
-    "kills": 0,
+    "kills": 1,
     "leader_level": 13,
     "leaders": [
       {
@@ -51,6 +51,21 @@
       },
       {
         "rank": 3,
+        "nick": "SERAGA_KYBALDA",
+        "damage": 748,
+        "shots": 2,
+        "ap": 748,
+        "level": 12,
+        "exp": 15,
+        "exp_units": 1500,
+        "lag_levels": 1,
+        "lag_bonus_pct": 0,
+        "officer_badge_count": 0,
+        "officer_multiplier": 1.0,
+        "contract": null
+      },
+      {
+        "rank": 4,
         "nick": "MEDVED73_12",
         "damage": 602,
         "shots": 2,
@@ -65,7 +80,7 @@
         "contract": null
       },
       {
-        "rank": 4,
+        "rank": 5,
         "nick": "abdubas44",
         "damage": 473,
         "shots": 1,
@@ -80,7 +95,7 @@
         "contract": null
       },
       {
-        "rank": 5,
+        "rank": 6,
         "nick": "Indigo_",
         "damage": 437,
         "shots": 2,
@@ -90,21 +105,6 @@
         "exp_units": 300,
         "lag_levels": 10,
         "lag_bonus_pct": 50,
-        "officer_badge_count": 0,
-        "officer_multiplier": 1.0,
-        "contract": null
-      },
-      {
-        "rank": 6,
-        "nick": "SERAGA_KYBALDA",
-        "damage": 382,
-        "shots": 1,
-        "ap": 382,
-        "level": 11,
-        "exp": 14,
-        "exp_units": 1400,
-        "lag_levels": 2,
-        "lag_bonus_pct": 0,
         "officer_badge_count": 0,
         "officer_multiplier": 1.0,
         "contract": null
@@ -168,6 +168,28 @@
     },
     {
       "rank": 3,
+      "nick": "SERAGA_KYBALDA",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 2756,
+      "earned_stream": 748,
+      "stream_earned": 748,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": "",
+      "referral_code": "",
+      "referral_friends_total": 0,
+      "referral_friends_active": 0,
+      "referral_earned_ap": 0,
+      "referral_passive_damage_pct": 0
+    },
+    {
+      "rank": 4,
       "nick": "MEDVED73_12",
       "tier": 0,
       "officer_tier": 0,
@@ -189,7 +211,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "abdubas44",
       "tier": 0,
       "officer_tier": 0,
@@ -211,7 +233,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -227,28 +249,6 @@
       "valor_points": 0,
       "valor_title": "",
       "referral_code": "RC-LHDY3Q",
-      "referral_friends_total": 0,
-      "referral_friends_active": 0,
-      "referral_earned_ap": 0,
-      "referral_passive_damage_pct": 0
-    },
-    {
-      "rank": 6,
-      "nick": "SERAGA_KYBALDA",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 2390,
-      "earned_stream": 382,
-      "stream_earned": 382,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": "",
-      "referral_code": "",
       "referral_friends_total": 0,
       "referral_friends_active": 0,
       "referral_earned_ap": 0,
