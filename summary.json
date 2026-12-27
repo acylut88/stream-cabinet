@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:39:26.372204+00:00",
+  "updated_at": "2026-12-27T21:39:49.979754+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -30,8 +30,8 @@
         "exp_units": 4400,
         "lag_levels": 0,
         "lag_bonus_pct": 0,
-        "officer_badge_count": 3,
-        "officer_multiplier": 1.1,
+        "officer_badge_count": 5,
+        "officer_multiplier": 1.25,
         "contract": null
       },
       {
@@ -105,8 +105,8 @@
         "exp_units": 2150,
         "lag_levels": 9,
         "lag_bonus_pct": 0,
-        "officer_badge_count": 0,
-        "officer_multiplier": 1.0,
+        "officer_badge_count": 2,
+        "officer_multiplier": 1.1,
         "contract": null
       },
       {
@@ -120,8 +120,8 @@
         "exp_units": 1950,
         "lag_levels": 10,
         "lag_bonus_pct": 50,
-        "officer_badge_count": 3,
-        "officer_multiplier": 1.1,
+        "officer_badge_count": 4,
+        "officer_multiplier": 1.25,
         "contract": null
       },
       {
