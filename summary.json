@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:34:55.712101+00:00",
+  "updated_at": "2026-12-27T20:36:01.577640+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 2,
@@ -120,8 +120,8 @@
         "exp_units": 1050,
         "lag_levels": 12,
         "lag_bonus_pct": 50,
-        "officer_badge_count": 0,
-        "officer_multiplier": 1.0,
+        "officer_badge_count": 3,
+        "officer_multiplier": 1.1,
         "contract": null
       },
       {
