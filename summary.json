@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:00:58.560672+00:00",
+  "updated_at": "2026-12-28T22:02:08.955373+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 3,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 3,
-    "boss_hp": 8808,
+    "boss_hp": 8578,
     "boss_hp_max": 12000,
     "boss_no": 3,
     "training": false,
     "status": "alive",
-    "total_damage": 15447,
-    "participants": 3,
+    "total_damage": 15677,
+    "participants": 4,
     "kills": 2,
     "leader_level": 32,
     "leaders": [
@@ -63,22 +63,37 @@
         "officer_badge_count": 2,
         "officer_multiplier": 1.05,
         "contract": null
+      },
+      {
+        "rank": 4,
+        "nick": "Stkhansk1y",
+        "damage": 230,
+        "shots": 1,
+        "ap": 230,
+        "level": 5,
+        "exp": 5,
+        "exp_units": 500,
+        "lag_levels": 27,
+        "lag_bonus_pct": 100,
+        "officer_badge_count": 1,
+        "officer_multiplier": 1.05,
+        "contract": null
       }
     ]
   },
   "referral": {
     "top_inviters": [
       {
-        "viewer_id": 19847703,
-        "nick": "Acylut Games",
+        "viewer_id": 19254269,
+        "nick": "abdubas44",
         "friends_total": 1,
         "friends_active": 1
       },
       {
-        "viewer_id": 19254269,
-        "nick": "abdubas44",
+        "viewer_id": 19847703,
+        "nick": "Acylut Games",
         "friends_total": 1,
-        "friends_active": 0
+        "friends_active": 1
       }
     ]
   },
@@ -91,9 +106,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 16238,
-      "earned_stream": 6705,
-      "stream_earned": 6705,
+      "balance": 16261,
+      "earned_stream": 6728,
+      "stream_earned": 6728,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -101,9 +116,9 @@
       "valor_title": "",
       "referral_code": "RC-Y9PT4X",
       "referral_friends_total": 1,
-      "referral_friends_active": 0,
-      "referral_earned_ap": 0,
-      "referral_passive_damage_pct": 0
+      "referral_friends_active": 1,
+      "referral_earned_ap": 23,
+      "referral_passive_damage_pct": 5
     },
     {
       "rank": 2,
@@ -151,6 +166,28 @@
     },
     {
       "rank": 4,
+      "nick": "Stkhansk1y",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 630,
+      "earned_stream": 630,
+      "stream_earned": 630,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": "",
+      "referral_code": "",
+      "referral_friends_total": 0,
+      "referral_friends_active": 0,
+      "referral_earned_ap": 0,
+      "referral_passive_damage_pct": 0
+    },
+    {
+      "rank": 5,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -170,28 +207,6 @@
       "referral_friends_active": 1,
       "referral_earned_ap": 1000,
       "referral_passive_damage_pct": 5
-    },
-    {
-      "rank": 5,
-      "nick": "Stkhansk1y",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 200,
-      "earned_stream": 200,
-      "stream_earned": 200,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": "",
-      "referral_code": "",
-      "referral_friends_total": 0,
-      "referral_friends_active": 0,
-      "referral_earned_ap": 0,
-      "referral_passive_damage_pct": 0
     },
     {
       "rank": 6,
