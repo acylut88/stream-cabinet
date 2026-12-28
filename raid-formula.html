@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>РЕЙД: формула урона</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0d;
+      --card: #121214;
+      --border: #27272a;
+      --text: #e8e8ea;
+      --muted: #a1a1aa;
+      --red: #e0453f;
+      --radius: 8px;
+      --yellow: #facc15;
+      --orange: #fb923c;
+      --green: #4ade80;
+      --blue: #60a5fa;
+      --crit: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 20px 16px 32px;
+    }
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .title {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 720px;
+    }
+    .links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .legacy-link {
+      color: #bfdbfe;
+      font-size: 13px;
+      text-decoration: none;
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      padding: 6px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      background: rgba(96, 165, 250, 0.08);
+    }
+    .legacy-link:hover { color: #eff6ff; border-color: rgba(96, 165, 250, 0.65); background: rgba(96, 165, 250, 0.14); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .card-title {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .formula {
+      margin: 10px 0 12px;
+      padding: 14px 16px;
+      background: #18181b;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 14px;
+      line-height: 1.7;
+      overflow-x: auto;
+      white-space: pre-wrap;
+    }
+    .formula .f-plain { color: var(--text); font-weight: 600; }
+    .note { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+    .params { margin: 0; padding-left: 18px; }
+    .params li { margin: 8px 0; }
+    .k { font-weight: 600; }
+    .k.base { color: #f0f0f2; }
+    .k.series { color: var(--orange); }
+    .k.ref { color: var(--blue); }
+    .k.lvl { color: var(--green); }
+    .k.crit { color: var(--crit); }
+    .k.off { color: var(--yellow); }
+    .example {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px;
+      background: #101012;
+      margin-top: 10px;
+    }
+    .example-title {
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+    .examples-subtitle {
+      margin: 18px 0 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .example p { margin: 4px 0; font-size: 13px; color: var(--muted); }
+    .example .res { color: var(--text); margin-top: 8px; }
+    .table-wrap { margin-top: 12px; overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 6px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; background: #101012; }
+    td.num, th.num { text-align: right; }
+    tbody tr:last-child td { border-bottom: none; }
+    .table-label { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+    .series-steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 10px; }
+    .series-step {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #18181b;
+      font-size: 12px;
+      line-height: 1.3;
+    }
+    .series-step .step-shots { color: var(--muted); }
+    .series-step .step-bonus { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .series-step.s1 { border-color: rgba(96, 165, 250, 0.35); background: rgba(96, 165, 250, 0.08); }
+    .series-step.s1 .step-bonus { color: #93c5fd; }
+    .series-step.s2 { border-color: rgba(74, 222, 128, 0.35); background: rgba(74, 222, 128, 0.08); }
+    .series-step.s2 .step-bonus { color: #86efac; }
+    .series-step.s3 { border-color: rgba(250, 204, 21, 0.35); background: rgba(250, 204, 21, 0.08); }
+    .series-step.s3 .step-bonus { color: #fde68a; }
+    .series-step.s4 { border-color: rgba(251, 146, 60, 0.4); background: rgba(251, 146, 60, 0.1); }
+    .series-step.s4 .step-bonus { color: #fdba74; }
+    .series-note, .officer-note { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+    .series-note strong, .officer-note strong { color: var(--text); font-weight: 600; }
+    .officer-steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 10px; }
+    .officer-step {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #18181b;
+      font-size: 12px;
+      line-height: 1.3;
+    }
+    .officer-step .step-label { color: var(--muted); }
+    .officer-step .step-bonus { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .officer-step.o1 { border-color: rgba(250, 204, 21, 0.35); background: rgba(250, 204, 21, 0.08); }
+    .officer-step.o1 .step-bonus { color: #fde68a; }
+    .officer-step.o2 { border-color: rgba(251, 146, 60, 0.4); background: rgba(251, 146, 60, 0.1); }
+    .officer-step.o2 .step-bonus { color: #fdba74; }
+    .officer-step.o3 { border-color: rgba(255, 90, 61, 0.4); background: rgba(255, 90, 61, 0.08); }
+    .officer-step.o3 .step-bonus { color: #ff8a75; }
+    @media (max-width: 640px) {
+      .title { font-size: 24px; }
+      .formula { font-size: 13px; padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1 class="title">РЕЙД: формула урона</h1>
+        <p class="subtitle">Короткая шпаргалка: как считается урон за выстрел и АП за рейд. Подробности — на странице правил.</p>
+      </div>
+      <div class="links">
+        <a class="legacy-link" href="raid-info.html">Подробные правила рейда</a>
+        <a class="legacy-link" href="index.html">Кабинет (статистика)</a>
+      </div>
+    </div>
+
+    <section class="card" aria-labelledby="formula-title">
+      <h2 class="card-title" id="formula-title" style="color:#f0b4b1;">Формула</h2>
+      <div class="formula"><span class="f-plain">Урон</span> = (<span class="k base">База</span> + <span class="f-plain">Множитель</span>) × <span class="k crit">Крит</span> × <span class="k off">Офицерский бонус</span>
+<span class="f-plain">Множитель</span> = <span class="k base">База</span> × (<span class="k series">Серия</span> + <span class="k ref">Рефералка</span> + <span class="k lvl">Уровень</span>) / 100
+<span class="k ref">АП</span> (Аукцион/Ацилут Поинты) = <span class="f-plain">Урон</span></div>
+      <p class="note">Итог округляется до целого: <span class="mono">round(...)</span>. Один выстрел = одна активация награды «Выстрел по боссу» на стриме.</p>
+    </section>
+
+    <section class="card" aria-labelledby="params-title">
+      <h2 class="card-title" id="params-title" style="color:#60a5fa;">Параметры</h2>
+      <ul class="params">
+        <li><span class="k base">База</span> — случайный урон выстрела, <span class="mono">160–240</span> (в среднем <span class="mono">200</span>).</li>
+        <li>
+          <span class="k series">Серия выстрелов</span> — бонус к урону за количество выстрелов за стрим. Берётся один максимальный порог.
+          <div class="series-steps" aria-label="Пороги серии выстрелов">
+            <div class="series-step s1"><span class="step-shots">1 выстрел</span><span class="step-bonus">+10%</span></div>
+            <div class="series-step s2"><span class="step-shots">5 выстрелов</span><span class="step-bonus">+20%</span></div>
+            <div class="series-step s3"><span class="step-shots">10 выстрелов</span><span class="step-bonus">+30%</span></div>
+            <div class="series-step s4"><span class="step-shots">20+ выстрелов</span><span class="step-bonus">+50%</span></div>
+          </div>
+          <p class="series-note"><strong>Важно:</strong> бонусы не стакаются — берётся максимальный бонус, а не сумма.</p>
+          <p class="series-note"><strong>Действует на следующий стрим.</strong> При пропуске стрима серия сбрасывается.</p>
+          <p class="series-note">Например, 12 выстрелов за стрим = <span class="mono">+30%</span> на следующий стрим.</p>
+        </li>
+        <li><span class="k ref">Рефералка</span> — <span class="mono">+5%</span> за каждого активного друга, максимум <span class="mono">3</span> друга = <span class="mono">+15%</span>.</li>
+        <li><span class="k lvl">Уровень</span> — <span class="mono">+1%</span> за каждый уровень, максимум 50 уровень = <span class="mono">+50%</span>. Выстрел, который поднял уровень, считается по старому уровню.</li>
+        <li><span class="k crit">Крит</span> — шанс и множитель растут с уровнем (таблица ниже). Без крита множитель <span class="mono">×1.0</span>.</li>
+        <li>
+          <span class="k off">Офицерский бонус</span> — финальный множитель за жетоны офицера. Берётся один максимальный тир.
+          <div class="officer-steps" aria-label="Тиры офицерского бонуса">
+            <div class="officer-step o1"><span class="step-label">1–3 жетона</span><span class="step-bonus">×1.05</span></div>
+            <div class="officer-step o2"><span class="step-label">4–9 жетонов</span><span class="step-bonus">×1.15</span></div>
+            <div class="officer-step o3"><span class="step-label">10+ жетонов</span><span class="step-bonus">×1.25</span></div>
+          </div>
+          <p class="officer-note"><strong>Без жетонов</strong> — множитель <span class="mono">×1.0</span>.</p>
+          <p class="officer-note">Жетоны начисляются за выстрелы за стрим: 10-й — <span class="mono">1 шт.</span>, 20-й — <span class="mono">3 шт.</span> суммарно.</p>
+          <p class="officer-note">Офицерам опыт за выстрел идёт <span class="mono">×2</span>.</p>
+        </li>
+      </ul>
+      <p class="table-label">Крит по уровням (между вехами действуют последние достигнутые значения):</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Уровень</th><th class="num">Шанс</th><th class="num">Множитель</th><th>Уровень</th><th class="num">Шанс</th><th class="num">Множитель</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono">0</td><td class="num">1%</td><td class="num">×1.05</td><td class="mono">30</td><td class="num">12%</td><td class="num">×1.60</td></tr>
+            <tr><td class="mono">5</td><td class="num">2%</td><td class="num">×1.10</td><td class="mono">35</td><td class="num">14%</td><td class="num">×1.70</td></tr>
+            <tr><td class="mono">10</td><td class="num">4%</td><td class="num">×1.20</td><td class="mono">40</td><td class="num">16%</td><td class="num">×1.80</td></tr>
+            <tr><td class="mono">15</td><td class="num">6%</td><td class="num">×1.30</td><td class="mono">45</td><td class="num">18%</td><td class="num">×1.90</td></tr>
+            <tr><td class="mono">20</td><td class="num">8%</td><td class="num">×1.40</td><td class="mono">50</td><td class="num">20%</td><td class="num">×2.00</td></tr>
+            <tr><td class="mono">25</td><td class="num">10%</td><td class="num">×1.50</td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Урон по боссу и АП игроку — одно и то же число за выстрел.</p>
+    </section>
+
+    <section class="card" aria-labelledby="examples-title">
+      <h2 class="card-title" id="examples-title" style="color:#4ade80;">Примеры</h2>
+
+      <div class="example">
+        <div class="example-title">1) Обычный выстрел, без крита</div>
+        <p>База <span class="mono">200</span>, серия <span class="mono">+30%</span> (10 выстрелов), рефералка <span class="mono">+10%</span> (2 друга), уровень <span class="mono">10</span> (<span class="mono">+10%</span>), крит нет, офицера нет.</p>
+        <p>Бонус к базе: <span class="mono">30 + 10 + 10 = 50%</span>.</p>
+        <p class="res">Урон = <span class="mono">round(200 × (1 + 50/100) × 1.0 × 1.0) = 300</span>. АП = <span class="mono">300</span>.</p>
+      </div>
+
+      <div class="example">
+        <div class="example-title">2) Тот же выстрел, но выпал крит</div>
+        <p>Те же параметры: база <span class="mono">200</span>, бонус <span class="mono">50%</span>, офицера нет. Крит на 10 уровне: шанс <span class="mono">4%</span>, множитель <span class="mono">×1.2</span>.</p>
+        <p class="res">Урон = <span class="mono">round(200 × (1 + 50/100) × 1.2 × 1.0) = 360</span>. АП = <span class="mono">360</span>.</p>
+      </div>
+
+      <div class="example">
+        <div class="example-title">3) Офицер (4 жетона), без крита</div>
+        <p>База <span class="mono">200</span>, бонус <span class="mono">50%</span>, крит нет, офицер с <span class="mono">4</span> жетонами (тир 4–9) даёт <span class="mono">×1.15</span>.</p>
+        <p class="res">Урон = <span class="mono">round(200 × (1 + 50/100) × 1.0 × 1.15) = 345</span>. АП = <span class="mono">345</span>.</p>
+      </div>
+
+      <div class="examples-subtitle">Максимальные показатели: база 240, серия +50% (20 выстрелов), уровень 50 (+50%), крит выпал (шанс 20%, множитель ×2.0).</div>
+
+      <div class="example">
+        <div class="example-title">4) Максимум без офицера и без рефералки</div>
+        <p>База <span class="mono">240</span>, бонус к базе <span class="mono">50 + 50 = 100%</span>, рефералки нет, офицера нет.</p>
+        <p class="res">Урон = <span class="mono">round(240 × (1 + 100/100) × 2.0 × 1.0) = 960</span>. АП = <span class="mono">960</span>.</p>
+      </div>
+
+      <div class="example">
+        <div class="example-title">5) Максимум без офицера, с рефералкой (3 друга)</div>
+        <p>База <span class="mono">240</span>, бонус к базе <span class="mono">50 + 15 + 50 = 115%</span>, офицера нет.</p>
+        <p class="res">Урон = <span class="mono">round(240 × (1 + 115/100) × 2.0 × 1.0) = 1032</span>. АП = <span class="mono">1032</span>.</p>
+      </div>
+
+      <div class="example">
+        <div class="example-title">6) Максимум с офицером (10+ жетонов), без рефералки</div>
+        <p>База <span class="mono">240</span>, бонус к базе <span class="mono">50 + 50 = 100%</span>, офицер <span class="mono">10+</span> жетонов даёт <span class="mono">×1.25</span>.</p>
+        <p class="res">Урон = <span class="mono">round(240 × (1 + 100/100) × 2.0 × 1.25) = 1200</span>. АП = <span class="mono">1200</span>.</p>
+      </div>
+
+      <div class="example">
+        <div class="example-title">7) Максимум с офицером (10+ жетонов) и рефералкой (3 друга)</div>
+        <p>База <span class="mono">240</span>, бонус к базе <span class="mono">50 + 15 + 50 = 115%</span>, офицер <span class="mono">10+</span> жетонов даёт <span class="mono">×1.25</span>.</p>
+        <p class="res">Урон = <span class="mono">round(240 × (1 + 115/100) × 2.0 × 1.25) = 1290</span>. АП = <span class="mono">1290</span>.</p>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
