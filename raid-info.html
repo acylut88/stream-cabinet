@@ -368,7 +368,7 @@
       <h2 class="card-title" id="formula-title">Формула урона</h2>
       <p>Урон каждого выстрела считается по одной формуле:</p>
       <div class="formula"><span class="accent">Урон = (<span class="f-ap">база</span> + <a href="#series-title">усилители</a>) × <a class="f-crit" href="#crit-title">крит</a> × <a class="f-officer" href="#officer-title">офицерский бонус</a></span>
-<a href="#series-title">Усилители</a> = <span class="f-ap">база</span> × (<a class="f-green" href="#series-title">серия Боссов</a> + <a class="f-green" href="#referral-title">рефералка</a> + <a class="f-green" href="#level-title">1% × уровень</a>) / 100
+<a href="#series-title">Усилители</a> = <span class="f-ap">база</span> × (<a class="f-green" href="#series-title">серия выстрелов</a> + <a class="f-green" href="#referral-title">рефералка</a> + <a class="f-green" href="#level-title">1% × уровень</a>) / 100
 <span class="f-ap">АП</span> (Аукцион/Ацилут Поинты) = Урон</div>
       <p class="note">Выстрел, который поднял уровень, считается по старому уровню.</p>
 
@@ -393,20 +393,20 @@
     </section>
 
     <section class="card" aria-labelledby="series-title">
-      <h2 class="card-title" id="series-title" style="color:#fb923c;">Серия боссов</h2>
-      <p><span class="hl-orange">Серия</span> — это бонус к урону за то, что ты участвуешь в убийстве разных боссов за один стрим.</p>
+      <h2 class="card-title" id="series-title" style="color:#fb923c;">Серия выстрелов</h2>
+      <p><span class="hl-orange">Серия</span> — это бонус к урону за количество выстрелов по боссам за один стрим.</p>
       <ul>
-        <li>Босс 1: сделай <span class="mono">1+</span> выстрел → <span class="mono hl-orange">+10%</span>.</li>
-        <li>Босс 2: сделай <span class="mono">2+</span> выстрела → ещё <span class="mono hl-orange">+10%</span>.</li>
-        <li>Босс 3: сделай <span class="mono">3+</span> выстрела → ещё <span class="mono hl-orange">+10%</span>.</li>
-        <li>Босс 4 (супербосс): сделай <span class="mono">4+</span> выстрела → ещё <span class="mono hl-orange">+20%</span>.</li>
+        <li><span class="mono">1</span> выстрел за стрим → <span class="mono hl-orange">+10%</span>.</li>
+        <li><span class="mono">5</span> выстрелов за стрим → <span class="mono hl-orange">+20%</span>.</li>
+        <li><span class="mono">10</span> выстрелов за стрим → <span class="mono hl-orange">+30%</span>.</li>
+        <li><span class="mono">20</span> выстрелов за стрим → <span class="mono hl-orange">+50%</span> (максимум).</li>
       </ul>
-      <p class="note">Максимум серии — <span class="mono hl-orange">+50%</span>. Бонус считается по количеству твоих выстрелов по каждому боссу в текущем стриме.</p>
+      <p class="note">Бонусы <strong>не стакаются</strong> — берётся максимальный процент по итогам стрима. Максимум серии — <span class="mono hl-orange">+50%</span>.</p>
       <p class="note"><strong class="hl-orange">Важно:</strong> серия действует на <strong class="hl-orange">следующий стрим</strong> — после завершения текущего стрима бонус фиксируется и применяется в следующем. При пропуске стрима серия <strong class="hl-orange">сбрасывается</strong>.</p>
       <details>
         <summary>Пример серии</summary>
         <div class="details-body">
-          <p class="muted" style="margin-bottom:0;">Ты попал 1 раз по боссу 1, 2 раза по боссу 2 и 3 раза по боссу 3 — серия даёт <span class="mono">10% + 10% + 10% = +30%</span>. Если на супербоссе сделаешь 4+ выстрела, серия станет <span class="mono">+50%</span>.</p>
+          <p class="muted" style="margin-bottom:0;">Например, 12 выстрелов за стрим дают <span class="mono hl-orange">+30%</span> на следующий стрим (порог 10 выстрелов; порог 20 не достигнут).</p>
         </div>
       </details>
     </section>
