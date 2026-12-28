@@ -656,6 +656,17 @@
       </details>
     </section>
 
+    <section class="card" aria-labelledby="moderation-title">
+      <h2 class="card-title" id="moderation-title" style="color:#60a5fa;">Модерация активаций «Выстрел по боссу»</h2>
+      <p>Активации награды можно вручную модерировать в админке <strong>после завершения стрима</strong> (когда активного стрима нет). Модерация относится к последнему завершённому стриму; пока стрим активен, модерация блокируется.</p>
+      <ul>
+        <li>Используется <strong>топ рейда по урону</strong> за стрим (<span class="mono">damage DESC, viewer_id ASC</span>), включая демо-участников.</li>
+        <li>Для каждого зрителя его <span class="mono">pending</span>-активации считаются по порядку (1-based): <span class="mono">1</span> место — отклоняется каждая <span class="mono">2-я</span>; <span class="mono">2–3</span> — каждая <span class="mono">3-я</span>; <span class="mono">4–5</span> — каждая <span class="mono">4-я</span>; <span class="mono">6–10</span> — каждая <span class="mono">5-я</span>; дальше <span class="mono">10</span> места — без отклонений.</li>
+        <li><strong>«Возврат по топу»</strong> отклоняет только эти активации. <strong>«Полный расчёт»</strong> отклоняет эти и принимает остальные <span class="mono">pending</span>.</li>
+        <li>Отклонение возвращает баллы канала зрителю; урон, АП, выстрелы, серия и топ рейда не меняются.</li>
+      </ul>
+    </section>
+
     <section class="card" aria-labelledby="bosses-title">
       <h2 class="card-title" id="bosses-title">Боссы и АП</h2>
       <div class="grid-2">
