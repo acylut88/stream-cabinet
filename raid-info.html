@@ -368,7 +368,7 @@
       <h2 class="card-title" id="formula-title">Формула урона</h2>
       <p>Урон каждого выстрела считается по одной формуле:</p>
       <div class="formula"><span class="accent">Урон = (<span class="f-ap">база</span> + <a href="#series-title">усилители</a>) × <a class="f-crit" href="#crit-title">крит</a> × <a class="f-officer" href="#officer-title">офицерский бонус</a></span>
-<a href="#series-title">Усилители</a> = <span class="f-ap">база</span> × (<a class="f-green" href="#series-title">серия Боссов</a> + <a class="f-green" href="#referral-title">рефералка</a> + <a class="f-green" href="#level-title">5% × уровень</a>) / 100
+<a href="#series-title">Усилители</a> = <span class="f-ap">база</span> × (<a class="f-green" href="#series-title">серия Боссов</a> + <a class="f-green" href="#referral-title">рефералка</a> + <a class="f-green" href="#level-title">1% × уровень</a>) / 100
 <span class="f-ap">АП</span> (Аукцион/Ацилут Поинты) = Урон</div>
       <p class="note">Выстрел, который поднял уровень, считается по старому уровню.</p>
 
@@ -418,7 +418,7 @@
         <li><strong>Как получить код:</strong> твой реферальный код показывается в системе (формат <span class="mono">RC-XXXXXX</span>). Поделись им с другом.</li>
         <li><strong>Как подключиться:</strong> новый зритель вводит твой код через реферальную награду/команду в чате.</li>
         <li><strong>Стартовый бонус:</strong> приглашённый сразу получает <span class="mono hl-blue">+200 АП</span> (приветственный бонус).</li>
-        <li><strong>Пассив к урону:</strong> за каждого активного друга <span class="mono hl-blue">+5%</span> к урону в рейде, максимум <span class="mono hl-blue">3 друга = +25%</span>.</li>
+        <li><strong>Пассив к урону:</strong> за каждого активного друга <span class="mono hl-blue">+5%</span> к урону в рейде, максимум <span class="mono hl-blue">3 друга = +15%</span>.</li>
         <li><strong>Доля с выстрелов:</strong> когда приглашённый стреляет по боссу, ты получаешь долю от его зачтённого АП по цепочке: <span class="mono">15%</span> (1 уровень), <span class="mono">10%</span> (2 уровень), <span class="mono">5%</span> (3 уровень).</li>
       </ul>
       <p class="note">«Активный друг» — приглашённый, который уже сделал квалифицирующий выстрел в рейде. Пассивный бонус к урону применяется автоматически в формуле рейда.</p>
@@ -436,7 +436,7 @@
       <ul>
         <li>Каждый выстрел даёт <span class="mono hl-green">1</span> опыт, <span class="hl-yellow">офицеру</span> — <span class="mono hl-yellow">2</span>. Опыт дробный и хранится без потерь (в сотых долях).</li>
         <li>Стоимость перехода на уровень <span class="mono">L</span> растёт по ступеням: <span class="mono">1–9 → 1 exp</span>, <span class="mono">10–19 → 2</span>, <span class="mono">20–29 → 3</span>, <span class="mono">30–39 → 4</span>, <span class="mono">40–49 → 5</span>, <span class="mono">50 → 10</span>. Всего до 50 уровня — <span class="mono hl-green">159 exp</span>.</li>
-        <li>Бонус к урону: <span class="mono hl-green">+5%</span> за каждый уровень (на 50 уровне — <span class="mono hl-green">+250%</span>).</li>
+        <li>Бонус к урону: <span class="mono hl-green">+1%</span> за каждый уровень (на 50 уровне — <span class="mono hl-green">+50%</span>).</li>
         <li>Отставание от лидера по уровню ускоряет набор опыта — см. <a href="#lag-title">гонку и лаг от лидера</a>.</li>
       </ul>
 
@@ -631,17 +631,17 @@
       <div class="tiers">
         <div class="tier">
           <div class="tier-range" style="color:#facc15;">1–3 жетона</div>
-          <div class="tier-value" style="color:#facc15;">×1.10</div>
+          <div class="tier-value" style="color:#facc15;">×1.05</div>
           <div class="tier-note">бонус к урону</div>
         </div>
         <div class="tier">
           <div class="tier-range" style="color:#fb923c;">4–9 жетонов</div>
-          <div class="tier-value" style="color:#fb923c;">×1.25</div>
+          <div class="tier-value" style="color:#fb923c;">×1.15</div>
           <div class="tier-note">бонус к урону</div>
         </div>
         <div class="tier">
           <div class="tier-range" style="color:#ff5a3d;">10+ жетонов</div>
-          <div class="tier-value" style="color:#ff5a3d;">×1.50</div>
+          <div class="tier-value" style="color:#ff5a3d;">×1.25</div>
           <div class="tier-note">бонус к урону</div>
         </div>
       </div>
