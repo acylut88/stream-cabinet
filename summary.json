@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:50:51.307514+00:00",
+  "updated_at": "2026-12-28T21:51:58.766740+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 3,
@@ -73,6 +73,12 @@
         "nick": "Acylut Games",
         "friends_total": 1,
         "friends_active": 1
+      },
+      {
+        "viewer_id": 19254269,
+        "nick": "abdubas44",
+        "friends_total": 1,
+        "friends_active": 0
       }
     ]
   },
@@ -94,7 +100,7 @@
       "valor_points": 0,
       "valor_title": "",
       "referral_code": "RC-Y9PT4X",
-      "referral_friends_total": 0,
+      "referral_friends_total": 1,
       "referral_friends_active": 0,
       "referral_earned_ap": 0,
       "referral_passive_damage_pct": 0
@@ -167,6 +173,28 @@
     },
     {
       "rank": 5,
+      "nick": "Stkhansk1y",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 200,
+      "earned_stream": 200,
+      "stream_earned": 200,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": "",
+      "referral_code": "",
+      "referral_friends_total": 0,
+      "referral_friends_active": 0,
+      "referral_earned_ap": 0,
+      "referral_passive_damage_pct": 0
+    },
+    {
+      "rank": 6,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -188,7 +216,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 6,
+      "rank": 7,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -210,7 +238,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -232,7 +260,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "nick": "MEDVED73_12",
       "tier": 0,
       "officer_tier": 0,
@@ -254,7 +282,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "nick": "Modnui_Guse",
       "tier": 0,
       "officer_tier": 0,
@@ -276,7 +304,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 10,
+      "rank": 11,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -298,7 +326,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "nick": "ATOMiC__51",
       "tier": 0,
       "officer_tier": 0,
