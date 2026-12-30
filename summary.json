@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:05:21.470151+00:00",
+  "updated_at": "2026-12-30T20:06:29.344128+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 4,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 4,
-    "boss_hp": 2693,
+    "boss_hp": 2501,
     "boss_hp_max": 4000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 1307,
-    "participants": 3,
+    "total_damage": 1499,
+    "participants": 4,
     "kills": 0,
     "leader_level": 33,
     "leaders": [
@@ -51,6 +51,21 @@
       },
       {
         "rank": 3,
+        "nick": "Stkhansk1y",
+        "damage": 192,
+        "shots": 1,
+        "ap": 192,
+        "level": 7,
+        "exp": 7,
+        "exp_units": 700,
+        "lag_levels": 26,
+        "lag_bonus_pct": 100,
+        "officer_badge_count": 0,
+        "officer_multiplier": 1.0,
+        "contract": null
+      },
+      {
+        "rank": 4,
         "nick": "Acylut Games",
         "damage": 173,
         "shots": 1,
@@ -113,9 +128,9 @@
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 16676,
-      "earned_stream": 415,
-      "stream_earned": 415,
+      "balance": 16705,
+      "earned_stream": 444,
+      "stream_earned": 444,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -124,11 +139,33 @@
       "referral_code": "RC-Y9PT4X",
       "referral_friends_total": 1,
       "referral_friends_active": 1,
-      "referral_earned_ap": 23,
+      "referral_earned_ap": 52,
       "referral_passive_damage_pct": 5
     },
     {
       "rank": 3,
+      "nick": "Stkhansk1y",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 822,
+      "earned_stream": 192,
+      "stream_earned": 192,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": "",
+      "referral_code": "",
+      "referral_friends_total": 0,
+      "referral_friends_active": 0,
+      "referral_earned_ap": 0,
+      "referral_passive_damage_pct": 0
+    },
+    {
+      "rank": 4,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -150,7 +187,7 @@
       "referral_passive_damage_pct": 5
     },
     {
-      "rank": 4,
+      "rank": 5,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -172,7 +209,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -194,7 +231,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 6,
+      "rank": 7,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -216,7 +253,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -238,7 +275,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "nick": "MEDVED73_12",
       "tier": 0,
       "officer_tier": 0,
@@ -260,7 +297,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "nick": "Modnui_Guse",
       "tier": 0,
       "officer_tier": 0,
@@ -268,28 +305,6 @@
       "officer_rank": "Рядовой",
       "level": 0,
       "balance": 783,
-      "earned_stream": 0,
-      "stream_earned": 0,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": "",
-      "referral_code": "",
-      "referral_friends_total": 0,
-      "referral_friends_active": 0,
-      "referral_earned_ap": 0,
-      "referral_passive_damage_pct": 0
-    },
-    {
-      "rank": 10,
-      "nick": "Stkhansk1y",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 630,
       "earned_stream": 0,
       "stream_earned": 0,
       "zalp_left": 0,
