@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:24:32.317584+00:00",
+  "updated_at": "2026-12-30T20:25:39.895922+00:00",
   "cabinet_url": "https://acylut88.github.io/stream-cabinet/",
   "stream": {
     "id": 4,
@@ -9,13 +9,13 @@
   "raid": {
     "active": true,
     "stream_id": 4,
-    "boss_hp": 1750,
+    "boss_hp": 1533,
     "boss_hp_max": 4000,
     "boss_no": 1,
     "training": false,
     "status": "alive",
-    "total_damage": 2250,
-    "participants": 4,
+    "total_damage": 2467,
+    "participants": 5,
     "kills": 0,
     "leader_level": 33,
     "leaders": [
@@ -78,6 +78,21 @@
         "officer_badge_count": 0,
         "officer_multiplier": 1.0,
         "contract": null
+      },
+      {
+        "rank": 5,
+        "nick": "Эскендер Амиралиев",
+        "damage": 217,
+        "shots": 1,
+        "ap": 217,
+        "level": 5,
+        "exp": 5,
+        "exp_units": 500,
+        "lag_levels": 28,
+        "lag_bonus_pct": 100,
+        "officer_badge_count": 1,
+        "officer_multiplier": 1.05,
+        "contract": null
       }
     ]
   },
@@ -92,6 +107,12 @@
       {
         "viewer_id": 19847703,
         "nick": "Acylut Games",
+        "friends_total": 1,
+        "friends_active": 1
+      },
+      {
+        "viewer_id": 20757018,
+        "nick": "Stkhansk1y",
         "friends_total": 1,
         "friends_active": 1
       }
@@ -122,15 +143,59 @@
     },
     {
       "rank": 2,
+      "nick": "Stkhansk1y",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 1250,
+      "earned_stream": 620,
+      "stream_earned": 620,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": "",
+      "referral_code": "RC-QGZN7C",
+      "referral_friends_total": 1,
+      "referral_friends_active": 1,
+      "referral_earned_ap": 233,
+      "referral_passive_damage_pct": 5
+    },
+    {
+      "rank": 3,
+      "nick": "Эскендер Амиралиев",
+      "tier": 0,
+      "officer_tier": 0,
+      "tier_name": "Рядовой",
+      "officer_rank": "Рядовой",
+      "level": 0,
+      "balance": 617,
+      "earned_stream": 617,
+      "stream_earned": 617,
+      "zalp_left": 0,
+      "zalp_max": 0,
+      "honor_available": false,
+      "valor_points": 0,
+      "valor_title": "",
+      "referral_code": "",
+      "referral_friends_total": 0,
+      "referral_friends_active": 0,
+      "referral_earned_ap": 0,
+      "referral_passive_damage_pct": 0
+    },
+    {
+      "rank": 4,
       "nick": "abdubas44",
       "tier": 0,
       "officer_tier": 0,
       "tier_name": "Рядовой",
       "officer_rank": "Рядовой",
       "level": 0,
-      "balance": 16734,
-      "earned_stream": 473,
-      "stream_earned": 473,
+      "balance": 16756,
+      "earned_stream": 495,
+      "stream_earned": 495,
       "zalp_left": 0,
       "zalp_max": 0,
       "honor_available": false,
@@ -139,33 +204,11 @@
       "referral_code": "RC-Y9PT4X",
       "referral_friends_total": 1,
       "referral_friends_active": 1,
-      "referral_earned_ap": 81,
+      "referral_earned_ap": 103,
       "referral_passive_damage_pct": 5
     },
     {
-      "rank": 3,
-      "nick": "Stkhansk1y",
-      "tier": 0,
-      "officer_tier": 0,
-      "tier_name": "Рядовой",
-      "officer_rank": "Рядовой",
-      "level": 0,
-      "balance": 1017,
-      "earned_stream": 387,
-      "stream_earned": 387,
-      "zalp_left": 0,
-      "zalp_max": 0,
-      "honor_available": false,
-      "valor_points": 0,
-      "valor_title": "",
-      "referral_code": "RC-QGZN7C",
-      "referral_friends_total": 0,
-      "referral_friends_active": 0,
-      "referral_earned_ap": 0,
-      "referral_passive_damage_pct": 0
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -187,7 +230,7 @@
       "referral_passive_damage_pct": 5
     },
     {
-      "rank": 5,
+      "rank": 6,
       "nick": "Indigo_",
       "tier": 0,
       "officer_tier": 0,
@@ -209,7 +252,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 6,
+      "rank": 7,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -231,7 +274,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "nick": "Иван Холодов#3423245",
       "tier": 0,
       "officer_tier": 0,
@@ -253,7 +296,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "nick": "SERAGA_KYBALDA",
       "tier": 0,
       "officer_tier": 0,
@@ -275,7 +318,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "nick": "MEDVED73_12",
       "tier": 0,
       "officer_tier": 0,
@@ -297,7 +340,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 10,
+      "rank": 11,
       "nick": "Modnui_Guse",
       "tier": 0,
       "officer_tier": 0,
@@ -319,7 +362,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 11,
+      "rank": 12,
       "nick": "Acylut Games",
       "tier": 0,
       "officer_tier": 0,
@@ -341,7 +384,7 @@
       "referral_passive_damage_pct": 0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "nick": "ATOMiC__51",
       "tier": 0,
       "officer_tier": 0,
