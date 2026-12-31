@@ -336,6 +336,22 @@
 .rlvl.w3{box-shadow:0 0 12px rgba(255,90,43,.55)}
 .rlvl.w3::before,.rlvl.w3::after{position:absolute;top:50%;transform:translateY(-52%);color:#ff8a5a;font-size:10px;line-height:1;letter-spacing:-2px;text-shadow:0 0 8px rgba(255,90,43,.7)}
 .rlvl.w3::before{content:'‹‹‹';left:-15px}.rlvl.w3::after{content:'›››';right:-15px}
+
+    .site-footer {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .site-footer .ver {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
   </style>
 </head>
 <body>
@@ -348,6 +364,7 @@
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a class="legacy-link info-link" href="raid-formula.html">Формула</a>
         <a class="legacy-link info-link" href="index.html">Кабинет</a>
+        <a class="legacy-link info-link" href="changelog.html">??????????</a>
       </div>
     </div>
 
@@ -689,6 +706,11 @@
       </div>
     </section>
 
+
+    <footer class="site-footer">
+      <span>Acylut Show</span>
+      <span class="ver">?????? v{{VERSION}}</span>
+    </footer>
   </div>
 </body>
 </html>
