@@ -360,6 +360,22 @@
       .title { font-size: 24px; }
       .profile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+
+    .site-footer {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .site-footer .ver {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
   </style>
 </head>
 <body data-page="raid">
@@ -373,6 +389,7 @@
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a class="legacy-link info-link" href="raid-formula.html">Формула</a>
         <a class="legacy-link info-link" href="raid-info.html">Правила рейда</a>
+        <a class="legacy-link info-link" href="changelog.html">??????????</a>
       </div>
     </div>
 
@@ -570,6 +587,11 @@
       <div id="players-empty" class="empty" hidden>Пока нет данных по зрителям</div>
     </section>
   </div>
+
+    <footer class="site-footer">
+      <span>Acylut Show</span>
+      <span class="ver">?????? v{{VERSION}}</span>
+    </footer>
 
   <script>
     (function () {
