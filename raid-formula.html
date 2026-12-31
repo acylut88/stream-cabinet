@@ -187,6 +187,22 @@
       .title { font-size: 24px; }
       .formula { font-size: 13px; padding: 12px; }
     }
+
+    .site-footer {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .site-footer .ver {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+      font-variant-numeric: tabular-nums;
+    }
   </style>
 </head>
 <body>
@@ -199,6 +215,7 @@
       <div class="links">
         <a class="legacy-link" href="raid-info.html">Подробные правила рейда</a>
         <a class="legacy-link" href="index.html">Кабинет (статистика)</a>
+        <a class="legacy-link" href="changelog.html">??????????</a>
       </div>
     </div>
 
@@ -309,6 +326,11 @@
       </div>
     </section>
 
+
+    <footer class="site-footer">
+      <span>Acylut Show</span>
+      <span class="ver">?????? v{{VERSION}}</span>
+    </footer>
   </div>
 </body>
 </html>
